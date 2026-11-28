@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("max-payne-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "max-payne-2-vr",
 	gameIds: {
 		Steam: ["12150"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "evilSheep / betotron",
 	website: "https://github.com/evilSheep/max-payne-2-vr",
 	description: "Max Payne 2 VR mod with full motion controls.",
-});
+}));

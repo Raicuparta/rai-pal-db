@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("road-redemption-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "road-redemption-vr",
 	gameIds: {
 		Steam: [
 			"300380",
@@ -28,4 +27,4 @@ export default defineMod({
 	author: "Astienth",
 	website: "https://github.com/AstienVR/Road_Redemption_VR_bHaptics",
 	description: "Road Redemption VR mod.",
-});
+}));

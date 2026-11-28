@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("jedi-knight-jedi-academy-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "jedi-knight-jedi-academy-vr",
 	gameIds: {
 		Steam: ["6020"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Team Beef Studios",
 	website: "https://github.com/Team-Beef-Studios/JKXR",
 	description: "Jedi Knight: Jedi Academy VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dishonored-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dishonored-vr",
 	gameIds: {
 		Steam: [
 			"205100",
@@ -22,4 +21,4 @@ export default defineMod({
 	author: "VR-Stereo-Hub / BioVRDev and VOID",
 	website: "https://github.com/VR-Stereo-Hub/Dishonored-VR",
 	description: "Dishonored VR mod with full motion controls.",
-});
+}));

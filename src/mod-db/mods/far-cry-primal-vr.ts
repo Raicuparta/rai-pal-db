@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("far-cry-primal-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "far-cry-primal-vr",
 	gameIds: {
 		Steam: ["371660"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Far Cry Primal VR mod.",
-});
+}));

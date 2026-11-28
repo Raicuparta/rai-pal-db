@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("starfield-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "starfield-vr",
 	gameIds: {
 		Steam: ["1716740"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "mutars",
 	website: "https://github.com/mutars/starfield2vr",
 	description: "Starfield VR mod.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("idols-of-ash-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "idols-of-ash-vr",
 	gameIds: {
 		Steam: ["4450800"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "LXE97",
 	website: "https://github.com/LXE97/UGVR-IdolsOfAsh",
 	description: "Idols of Ash VR mod with full motion controls.",
-});
+}));

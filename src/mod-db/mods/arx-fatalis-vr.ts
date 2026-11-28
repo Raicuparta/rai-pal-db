@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("arx-fatalis-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "arx-fatalis-vr",
 	gameIds: {
 		Steam: ["1700"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "cmpayc",
 	website: "https://github.com/cmpayc/ArxLibertatisVR",
 	description: "Arx Fatalis VR mod with full motion controls.",
-});
+}));

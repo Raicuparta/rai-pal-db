@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("cyberpunk-2077", () => ({
 	tags: ["game-specific-vr"],
-	id: "cyberpunk-2077",
 	gameIds: {
 		Steam: ["1091500"],
 		Gog: ["1423049311", "2093619782"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "dariulone",
 	website: "https://github.com/dariulone/cyberpunk-vr-port",
 	description: "Cyberpunk 2077 VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("the-darkness-ii-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "the-darkness-ii-vr",
 	gameIds: {
 		Steam: ["67370"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Trilex",
 	website: "https://github.com/trilex07/TrilexModInstaller",
 	description: "The Darkness II VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("gta-iv-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "gta-iv-vr",
 	gameIds: {
 		Steam: ["12210"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "bordplate / Hochgeschwindigkeitsrennfahrer",
 	website: "https://github.com/bordplate/GTA4VR",
 	description: "GTA IV VR mod.",
-});
+}));

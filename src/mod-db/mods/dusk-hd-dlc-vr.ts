@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dusk-hd-dlc-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dusk-hd-dlc-vr",
 	gameIds: {
 		Steam: ["519860", "994820", "994821", "1846130", "2717300"],
 		Gog: ["1150392214", "1985013742"],
@@ -12,4 +11,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1449484957671227555/1449484957671227555",
 	description: "Dusk HD (DLC) VR mod with full motion controls.",
-});
+}));

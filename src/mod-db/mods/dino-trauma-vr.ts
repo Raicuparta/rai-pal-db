@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dino-trauma-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dino-trauma-vr",
 	gameIds: {
 		Steam: ["2149420"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1362075882042167377/1362075882042167377",
 	description: "Dino Trauma VR mod.",
-});
+}));

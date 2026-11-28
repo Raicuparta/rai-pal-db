@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
 import { uuvrConfig } from "../helpers/uuvr.ts";
 
-export default defineMod(
-	await uuvrConfig({
+export default defineMod("config-uuvr-peak", () =>
+	uuvrConfig({
 		gameSlug: "peak",
 		gameName: "Peak",
 		gameIds: {

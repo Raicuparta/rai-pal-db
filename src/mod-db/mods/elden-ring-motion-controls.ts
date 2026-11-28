@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("elden-ring-motion-controls", () => ({
 	tags: ["game-specific-vr"],
-	id: "elden-ring-motion-controls",
 	gameIds: {
 		Steam: ["1245620"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Hotbite / Ilyamez",
 	website: "https://www.nexusmods.com/eldenring/mods/10659?tab=description",
 	description: "Elden Ring VR mod with full motion controls.",
-});
+}));

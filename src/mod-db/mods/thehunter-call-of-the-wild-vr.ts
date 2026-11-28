@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("thehunter-call-of-the-wild-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "thehunter-call-of-the-wild-vr",
 	gameIds: {
 		Steam: ["518790"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Vaas993",
 	website: "https://github.com/vaas993/theHunterCotW-VR",
 	description: "theHunter: Call of the Wild VR mod.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("forza-horizon-5-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "forza-horizon-5-vr",
 	gameIds: {
 		Steam: ["1551360"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "NALULUNA · lufz",
 	website: "https://ko-fi.com/s/1724b05721",
 	description: "Forza Horizon 5 VR mod.",
-});
+}));

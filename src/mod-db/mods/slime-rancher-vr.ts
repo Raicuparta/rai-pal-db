@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("slime-rancher-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "slime-rancher-vr",
 	gameIds: {
 		Steam: ["433340"],
 		Gog: ["1459259227"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "Atmudia",
 	website: "https://github.com/Atmudia/SRVR",
 	description: "Slime Rancher VR mod with full motion controls.",
-});
+}));

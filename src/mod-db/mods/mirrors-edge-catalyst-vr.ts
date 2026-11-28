@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("mirrors-edge-catalyst-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "mirrors-edge-catalyst-vr",
 	gameIds: {
 		Steam: ["1233570"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "sqofer",
 	website: "https://github.com/sqofer/Mirror-s-Edge-Catalyst-VR",
 	description: "Mirror's Edge Catalyst VR mod.",
-});
+}));

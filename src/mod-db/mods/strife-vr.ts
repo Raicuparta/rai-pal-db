@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("strife-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "strife-vr",
 	gameIds: {
 		Steam: ["317040"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "hh79",
 	website: "https://github.com/hh79/gzdoomvr",
 	description: "Strife VR mod with full motion controls.",
-});
+}));

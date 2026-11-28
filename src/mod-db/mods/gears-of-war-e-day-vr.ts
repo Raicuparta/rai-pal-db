@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("gears-of-war-e-day-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "gears-of-war-e-day-vr",
 	gameIds: {
 		Steam: ["3010850", "4632450", "4637140", "4637200", "5028560"],
 		Xbox: ["9N4PT8HGCDHQ"],
@@ -12,4 +11,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/747967102895390741/1566108844201873458",
 	description: "Gears of War: E-Day VR mod with full motion controls.",
-});
+}));

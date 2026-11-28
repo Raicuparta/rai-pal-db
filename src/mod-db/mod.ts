@@ -283,14 +283,23 @@ export type ModRun = {
 	os?: OperatingSystem;
 };
 
-const definedModBrand = Symbol.for("rai-pal-db.mod");
+export type ModBuilder = () =>
+	Omit<ModBase, "id"> | Promise<Omit<ModBase, "id">>;
 
-export function defineMod(mod: ModBase): ModBase {
-	Object.defineProperty(mod, definedModBrand, { value: true });
-	return mod;
+export interface ModDefinition {
+	id: string;
+	build: ModBuilder;
 }
 
-export function isDefinedMod(value: unknown): value is ModBase {
+const definedModBrand = Symbol.for("rai-pal-db.mod");
+
+export function defineMod(id: string, build: ModBuilder): ModDefinition {
+	const definition: ModDefinition = { id, build };
+	Object.defineProperty(definition, definedModBrand, { value: true });
+	return definition;
+}
+
+export function isDefinedMod(value: unknown): value is ModDefinition {
 	return (
 		typeof value === "object" && value !== null && definedModBrand in value
 	);

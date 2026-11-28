@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("road-to-vostok-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "road-to-vostok-vr",
 	gameIds: {
 		Steam: ["1963610", "2141300"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Blah64",
 	website: "https://github.com/Blah64/Vostok-VR-Mod",
 	description: "Road to Vostok VR mod with full motion controls.",
-});
+}));

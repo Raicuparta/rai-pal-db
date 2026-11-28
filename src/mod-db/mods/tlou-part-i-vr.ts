@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("tlou-part-i-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "tlou-part-i-vr",
 	gameIds: {
 		Steam: ["1888930"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "TLOU Part I VR mod.",
-});
+}));

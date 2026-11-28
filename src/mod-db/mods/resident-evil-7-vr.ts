@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("resident-evil-7-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "resident-evil-7-vr",
 	gameIds: {
 		Steam: ["418370"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://www.biohazardvr.com/re7",
 	description: "Resident Evil 7 VR mod with full motion controls.",
-});
+}));

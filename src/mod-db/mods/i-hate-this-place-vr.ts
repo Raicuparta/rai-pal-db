@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("i-hate-this-place-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "i-hate-this-place-vr",
 	gameIds: {
 		Steam: ["2604490", "4332390", "4354700"],
 		Gog: ["1552308959", "1208784581", "1845203179", "1227565313"],
@@ -13,4 +12,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/747967102895390741/1555744269807915109",
 	description: "I Hate This Place VR mod with full motion controls.",
-});
+}));

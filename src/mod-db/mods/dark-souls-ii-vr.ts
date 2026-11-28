@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dark-souls-ii-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dark-souls-ii-vr",
 	gameIds: {
 		Steam: ["335300"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Dark Souls II VR mod.",
-});
+}));

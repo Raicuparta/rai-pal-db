@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("indiana-jones-great-circle-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "indiana-jones-great-circle-vr",
 	gameIds: {
 		Steam: ["2677660"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Indiana Jones: Great Circle VR mod.",
-});
+}));

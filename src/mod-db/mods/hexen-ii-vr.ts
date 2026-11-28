@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("hexen-ii-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "hexen-ii-vr",
 	gameIds: {
 		Steam: ["9060"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "alexdnax",
 	website: "https://www.moddb.com/mods/hexen-ii-vr/downloads",
 	description: "Hexen II VR mod with full motion controls.",
-});
+}));

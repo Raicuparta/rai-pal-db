@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("cruelty-squad-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "cruelty-squad-vr",
 	gameIds: {
 		Steam: ["1388770"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "teddybear082",
 	website: "https://github.com/teddybear082/CrueltySquadVR-Modloader",
 	description: "Cruelty Squad VR mod with full motion controls.",
-});
+}));

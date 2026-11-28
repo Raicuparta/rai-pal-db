@@ -1,8 +1,11 @@
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { hash } from "canonical-json/hash";
 import { isDefinedMod } from "./mod.ts";
-import type { ModBase } from "./mod.ts";
+import type { Mod, ModBase, ModDefinition } from "./mod.ts";
+import { getPreviousMods } from "./previous-mods.ts";
+import { validateModExtracts } from "./validate-extracts.ts";
 
 const modsFolder = join(import.meta.dirname, "mods");
 
@@ -13,6 +16,11 @@ const requiredStringFields = [
 	"website",
 	"description",
 ] as const;
+
+export type BuiltMods = {
+	mods: Mod[];
+	failedModIds: Set<string>;
+};
 
 function validateMod(mod: ModBase, file: string) {
 	for (const field of requiredStringFields) {
@@ -25,7 +33,7 @@ function validateMod(mod: ModBase, file: string) {
 	}
 }
 
-export async function discoverMods(): Promise<ModBase[]> {
+export async function buildMods(): Promise<BuiltMods> {
 	const entries = await readdir(modsFolder, { withFileTypes: true });
 
 	const subfolders = entries.filter((entry) => entry.isDirectory());
@@ -49,7 +57,7 @@ export async function discoverMods(): Promise<ModBase[]> {
 	}
 
 	const fileNames = entries.map((entry) => entry.name).sort();
-	const mods: ModBase[] = [];
+	const definitions: { file: string; definition: ModDefinition }[] = [];
 	const modIds = new Map<string, string>();
 
 	for (const fileName of fileNames) {
@@ -69,25 +77,62 @@ export async function discoverMods(): Promise<ModBase[]> {
 			);
 		}
 
-		const mod = module.default;
-		if (!isDefinedMod(mod)) {
+		const definition = module.default;
+		if (!isDefinedMod(definition)) {
 			throw new Error(
 				`${fileName}: default export must be wrapped in defineMod()`,
 			);
 		}
 
-		validateMod(mod, fileName);
-
-		const existingFile = modIds.get(mod.id);
+		const existingFile = modIds.get(definition.id);
 		if (existingFile) {
 			throw new Error(
-				`${fileName}: mod id "${mod.id}" is already used by ${existingFile}`,
+				`${fileName}: mod id "${definition.id}" is already used by ${existingFile}`,
 			);
 		}
 
-		modIds.set(mod.id, fileName);
-		mods.push(mod);
+		modIds.set(definition.id, fileName);
+		definitions.push({ file: fileName, definition });
 	}
 
-	return mods;
+	const previousMods = await getPreviousMods();
+	const previousById = new Map(previousMods.map((mod) => [mod.id, mod]));
+	const mods: Mod[] = [];
+	const failedModIds = new Set<string>();
+
+	for (const { file, definition } of definitions) {
+		try {
+			const built = await definition.build();
+			const builtId = (built as { id?: unknown }).id;
+
+			if (builtId !== undefined && builtId !== definition.id) {
+				throw new Error(
+					`mod id mismatch: defineMod id "${definition.id}" but build returned "${String(builtId)}"`,
+				);
+			}
+
+			const mod: ModBase = { ...built, id: definition.id };
+			validateMod(mod, file);
+			await validateModExtracts(mod, previousById.get(definition.id));
+			mods.push({ ...mod, hash: hash(mod) });
+		} catch (error) {
+			failedModIds.add(definition.id);
+			console.error(
+				`Failed to update mod ${definition.id} (${file}): ${error instanceof Error ? error.message : String(error)}`,
+			);
+
+			const previous = previousById.get(definition.id);
+
+			if (previous) {
+				console.warn(`Keeping previous version of mod ${definition.id}`);
+				mods.push(previous);
+			} else {
+				console.warn(
+					`Skipping new mod ${definition.id} because it has no previous version`,
+				);
+			}
+		}
+	}
+
+	return { mods, failedModIds };
 }

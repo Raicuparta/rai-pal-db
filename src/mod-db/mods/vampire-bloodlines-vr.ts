@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("vampire-bloodlines-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "vampire-bloodlines-vr",
 	gameIds: {
 		Steam: ["2600"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website: "https://vtmbvr.atrblizzard.com/",
 	description:
 		"Vampire: The Masquerade - Bloodlines VR mod with full motion controls.",
-});
+}));

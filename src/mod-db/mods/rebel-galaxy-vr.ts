@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("rebel-galaxy-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "rebel-galaxy-vr",
 	gameIds: {
 		Steam: ["290300"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Destroyjevski",
 	website: "https://www.nexusmods.com/rebelgalaxy/mods/11",
 	description: "Rebel Galaxy VR mod.",
-});
+}));

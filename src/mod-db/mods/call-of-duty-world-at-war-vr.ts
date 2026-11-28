@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("call-of-duty-world-at-war-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "call-of-duty-world-at-war-vr",
 	gameIds: {
 		Steam: ["10090"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "RyanCraighead",
 	website: "https://github.com/RyanCraighead/WorldWarVR-Releases",
 	description: "Call of Duty: World at War VR mod with full motion controls.",
-});
+}));

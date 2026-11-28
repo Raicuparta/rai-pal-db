@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("driftwood-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "driftwood-vr",
 	gameIds: {
 		Steam: ["2223700"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Astienth",
 	website: "https://github.com/Astienth/DriftWood_VR_bHaptics",
 	description: "Driftwood VR mod.",
-});
+}));

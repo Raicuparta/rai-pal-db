@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
 import { everyoneConfig } from "../helpers/everyone.ts";
 
-export default defineMod(
-	await everyoneConfig({
+export default defineMod("config-everyone-ittle-dew-2", () =>
+	everyoneConfig({
 		gameSlug: "ittle-dew-2",
 		gameName: "Ittle Dew 2",
 		gameIds: {

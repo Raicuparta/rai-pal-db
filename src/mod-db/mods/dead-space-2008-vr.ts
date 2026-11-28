@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dead-space-2008-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dead-space-2008-vr",
 	gameIds: {
 		Steam: ["17470"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Talemann",
 	website: "https://dspacevr.com/info.html",
 	description: "Dead Space (2008) VR mod with full motion controls.",
-});
+}));

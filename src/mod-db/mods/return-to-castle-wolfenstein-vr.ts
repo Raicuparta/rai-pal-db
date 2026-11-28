@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("return-to-castle-wolfenstein-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "return-to-castle-wolfenstein-vr",
 	gameIds: {
 		Steam: ["9010"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Team Beef Studios",
 	website: "https://github.com/Team-Beef-Studios/RealRTCWXR",
 	description: "Return to Castle Wolfenstein VR mod with full motion controls.",
-});
+}));

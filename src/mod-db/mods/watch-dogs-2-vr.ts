@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("watch-dogs-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "watch-dogs-2-vr",
 	gameIds: {
 		Steam: ["447040"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Watch Dogs 2 VR mod.",
-});
+}));

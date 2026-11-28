@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("shenmue-i-ii", () => ({
 	tags: ["game-specific-vr"],
-	id: "shenmue-i-ii",
 	gameIds: {
 		Steam: ["758330"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Tensai37",
 	website: "https://github.com/Tensai30/ShenmueVR-Downloads",
 	description: "Shenmue I & II VR mod with full motion controls.",
-});
+}));

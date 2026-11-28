@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("gloomhaven-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "gloomhaven-vr",
 	gameIds: {
 		Steam: ["780290", "1809490"],
 		Gog: ["2102122491", "1938055224"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "McFredward",
 	website: "https://github.com/McFredward/GloomhavenVR",
 	description: "Gloomhaven VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("bannerlord-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "bannerlord-vr",
 	gameIds: {
 		Steam: ["261550"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "NotLooky",
 	website: "https://github.com/NotLooky/BannerlordVR",
 	description: "Mount & Blade II: Bannerlord VR mod with full motion controls.",
-});
+}));

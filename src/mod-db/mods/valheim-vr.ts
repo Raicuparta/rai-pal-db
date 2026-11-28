@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("valheim-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "valheim-vr",
 	gameIds: {
 		Steam: ["892970", "1620250"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "brandonmousseau",
 	website: "https://github.com/brandonmousseau/vhvr-mod",
 	description: "Valheim VR mod with full motion controls.",
-});
+}));

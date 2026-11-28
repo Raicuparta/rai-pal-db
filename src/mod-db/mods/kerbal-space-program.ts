@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("kerbal-space-program", () => ({
 	tags: ["game-specific-vr"],
-	id: "kerbal-space-program",
 	gameIds: {
 		Steam: ["220200", "283740"],
 		Gog: ["1429864849", "2092205632", "1506581192"],
@@ -13,4 +12,4 @@ export default defineMod({
 	website:
 		"https://github.com/FirstPersonKSP/Kerbal-VR/wiki/Installation-Guide",
 	description: "Kerbal Space Program VR mod with full motion controls.",
-});
+}));

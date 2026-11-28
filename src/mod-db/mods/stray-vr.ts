@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("stray-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "stray-vr",
 	gameIds: {
 		Steam: ["1332010", "2086160"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Stray VR mod.",
-});
+}));

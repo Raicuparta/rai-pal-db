@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("vampire-hunters-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "vampire-hunters-vr",
 	gameIds: {
 		Steam: ["2206270"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "segadreamcat",
 	website: "https://github.com/segadreamcat/VampireHuntersVR",
 	description: "Vampire Hunters VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("ghost-recon-wildlands-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "ghost-recon-wildlands-vr",
 	gameIds: {
 		Steam: ["460930"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Firejumper93",
 	website: "https://github.com/Firejumper93/GhostReconWildlandsVR",
 	description: "Ghost Recon Wildlands VR mod.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("black-mesa", () => ({
 	tags: ["game-specific-vr"],
-	id: "black-mesa",
 	gameIds: {
 		Steam: ["362890"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Hochgeschwindigkeitsrennfahrer",
 	website: "https://github.com/Hochgeschwindigkeitsrennfahrer/black-mesa-vr",
 	description: "Black Mesa VR mod with full motion controls.",
-});
+}));

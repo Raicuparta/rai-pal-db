@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("powerslave-exhumed-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "powerslave-exhumed-vr",
 	gameIds: {
 		Steam: ["1260020"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Game Or Die",
 	website: "https://github.com/GameOrDie007/RazeXR-PCVR",
 	description: "PowerSlave / Exhumed VR mod with full motion controls.",
-});
+}));

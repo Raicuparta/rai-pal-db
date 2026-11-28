@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("hitman-contracts-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "hitman-contracts-vr",
 	gameIds: {
 		Steam: ["247430"],
 		Gog: ["1207660853"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "andreystashev",
 	website: "https://github.com/andreystashev/hitman-contracts-vr-showcase",
 	description: "Hitman: Contracts VR mod with full motion controls.",
-});
+}));

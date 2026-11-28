@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("daggerfall-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "daggerfall-vr",
 	gameIds: {
 		Steam: ["1812390"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "LokiusV",
 	website: "https://www.nexusmods.com/daggerfallunity/mods/979",
 	description: "Daggerfall VR mod with full motion controls.",
-});
+}));

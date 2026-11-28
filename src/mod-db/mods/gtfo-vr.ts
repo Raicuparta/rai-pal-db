@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("gtfo-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "gtfo-vr",
 	gameIds: {
 		Steam: ["493520"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "DSprtn",
 	website: "https://github.com/DSprtn/GTFO_VR_Plugin",
 	description: "GTFO VR mod with full motion controls.",
-});
+}));

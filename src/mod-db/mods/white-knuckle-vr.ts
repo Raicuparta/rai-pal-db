@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("white-knuckle-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "white-knuckle-vr",
 	gameIds: {
 		Steam: ["3195790"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "kyanite-rock",
 	website: "https://github.com/kyanite-rock/White_Knuckle_VR",
 	description: "White Knuckle VR mod with full motion controls.",
-});
+}));

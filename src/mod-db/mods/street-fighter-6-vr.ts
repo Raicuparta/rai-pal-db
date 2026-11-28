@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("street-fighter-6-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "street-fighter-6-vr",
 	gameIds: {
 		Steam: ["1364780"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://github.com/praydog/REFramework",
 	description: "Street Fighter 6 VR mod.",
-});
+}));

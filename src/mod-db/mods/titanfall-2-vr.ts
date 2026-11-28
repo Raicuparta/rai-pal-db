@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("titanfall-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "titanfall-2-vr",
 	gameIds: {
 		Steam: ["1237970"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "CircuitLord",
 	website: "https://github.com/CircuitLord/CircuitLordVRModInstaller",
 	description: "Titanfall 2 VR mod with full motion controls.",
-});
+}));

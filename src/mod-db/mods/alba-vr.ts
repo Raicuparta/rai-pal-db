@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("alba-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "alba-vr",
 	gameIds: {
 		Steam: ["1337010"],
 		Gog: ["1892014768"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "wouterpleizier",
 	website: "https://github.com/wouterpleizier/AlbaVR",
 	description: "Alba VR mod.",
-});
+}));

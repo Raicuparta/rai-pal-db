@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
 import { everyoneConfig } from "../helpers/everyone.ts";
 
-export default defineMod(
-	await everyoneConfig({
+export default defineMod("config-everyone-kentucky-route-zero", () =>
+	everyoneConfig({
 		gameSlug: "kentucky-route-zero",
 		gameName: "Kentucky Route Zero",
 		gameIds: {

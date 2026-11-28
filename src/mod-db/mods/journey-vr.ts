@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("journey-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "journey-vr",
 	gameIds: {
 		Steam: ["638230"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "jeffMeador",
 	website: "https://github.com/jeffMeador/flower_vr#journey-alpha",
 	description: "Journey VR mod with full motion controls.",
-});
+}));

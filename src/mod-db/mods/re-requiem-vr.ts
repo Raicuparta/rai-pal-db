@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("re-requiem-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "re-requiem-vr",
 	gameIds: {
 		Steam: ["3764200"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog + Talemann",
 	website: "https://www.biohazardvr.com/re9",
 	description: "RE Requiem VR mod with full motion controls.",
-});
+}));

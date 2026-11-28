@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("saints-row-the-third-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "saints-row-the-third-vr",
 	gameIds: {
 		Steam: ["55230"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "zolika1351",
 	website: "https://zolika1351.pages.dev/mods/sr3menu",
 	description: "Saints Row: The Third VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
 import { everyoneConfig } from "../helpers/everyone.ts";
 
-export default defineMod(
-	await everyoneConfig({
+export default defineMod("config-everyone-else-heart-break", () =>
+	everyoneConfig({
 		gameSlug: "else-heart-break",
 		gameName: "Else Heart.Break()",
 		gameIds: {

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("ghosts-n-goblins-resurrection-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "ghosts-n-goblins-resurrection-vr",
 	gameIds: {
 		Steam: ["1375400"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://github.com/praydog/REFramework",
 	description: "Ghosts n Goblins Resurrection VR mod.",
-});
+}));

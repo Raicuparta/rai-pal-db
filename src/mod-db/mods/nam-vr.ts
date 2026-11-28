@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("nam-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "nam-vr",
 	gameIds: {
 		Steam: ["329650"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Game Or Die",
 	website: "https://github.com/GameOrDie007/RazeXR-PCVR",
 	description: "NAM VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("aliens-versus-predator-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "aliens-versus-predator-vr",
 	gameIds: {
 		Steam: ["3730"],
 		Gog: ["1207665883"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "Bassquake",
 	website: "https://github.com/Bassquake/Aliens-Versus-Predator-VR",
 	description: "Aliens versus Predator VR mod with full motion controls.",
-});
+}));

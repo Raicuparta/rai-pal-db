@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("half-life-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "half-life-vr",
 	gameIds: {
 		Steam: ["1908720"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Max Vollmer",
 	website: "https://store.steampowered.com/app/1908720/HalfLife_VR_Mod/",
 	description: "Half-Life VR mod with full motion controls.",
-});
+}));

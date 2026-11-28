@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("rustler-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "rustler-vr",
 	gameIds: {
 		Steam: ["844260"],
 		Gog: ["2058719826"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "King-EJ",
 	website: "https://github.com/King-EJ/Rustler-VR",
 	description: "Rustler VR mod with full motion controls.",
-});
+}));

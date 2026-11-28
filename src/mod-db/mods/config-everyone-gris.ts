@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
 import { everyoneConfig } from "../helpers/everyone.ts";
 
-export default defineMod(
-	await everyoneConfig({
+export default defineMod("config-everyone-gris", () =>
+	everyoneConfig({
 		gameSlug: "gris",
 		gameName: "Gris",
 		gameIds: {

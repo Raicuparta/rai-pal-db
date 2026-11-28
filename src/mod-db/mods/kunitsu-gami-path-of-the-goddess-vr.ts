@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("kunitsu-gami-path-of-the-goddess-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "kunitsu-gami-path-of-the-goddess-vr",
 	gameIds: {
 		Steam: ["2510710"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://github.com/praydog/REFramework",
 	description: "Kunitsu-Gami: Path of the Goddess VR mod.",
-});
+}));

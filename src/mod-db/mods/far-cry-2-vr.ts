@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("far-cry-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "far-cry-2-vr",
 	gameIds: {
 		Steam: ["19900"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Braxus",
 	website: "https://github.com/Braxusx/FarCry2VR",
 	description: "Far Cry 2 VR mod with full motion controls.",
-});
+}));

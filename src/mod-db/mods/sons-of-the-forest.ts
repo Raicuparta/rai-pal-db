@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("sons-of-the-forest", () => ({
 	tags: ["game-specific-vr"],
-	id: "sons-of-the-forest",
 	gameIds: {
 		Steam: ["1326470"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Anthony",
 	website: "https://github.com/iPowerTech/SonsVR_Mod",
 	description: "Sons of the Forest VR mod with full motion controls.",
-});
+}));

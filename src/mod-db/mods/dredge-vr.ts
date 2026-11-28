@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("dredge-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "dredge-vr",
 	gameIds: {
 		Steam: ["1562430", "2104240", "2198600", "2198610", "2561440", "2561450"],
 		Gog: [
@@ -20,4 +19,4 @@ export default defineMod({
 	author: "xen-42",
 	website: "https://github.com/xen-42/DredgeVR",
 	description: "Dredge VR mod with full motion controls.",
-});
+}));

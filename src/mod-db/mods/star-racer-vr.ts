@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("star-racer-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "star-racer-vr",
 	gameIds: {
 		Steam: ["2626120"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1424109526621360240/1424109638558679142",
 	description: "Star Racer VR mod.",
-});
+}));

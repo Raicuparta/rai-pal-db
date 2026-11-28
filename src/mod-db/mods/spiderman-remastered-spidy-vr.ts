@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("spiderman-remastered-spidy-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "spiderman-remastered-spidy-vr",
 	gameIds: {
 		Steam: ["1817070"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Ilya Mezerowsky",
 	website: "https://github.com/IlyaMez/SpidyVR",
 	description: "Spider-Man Remastered VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("receiver-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "receiver-vr",
 	gameIds: {
 		Steam: ["234190"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "ShadowBrian",
 	website: "https://github.com/ShadowBrian/7DFPS",
 	description: "Receiver VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("teardown-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "teardown-vr",
 	gameIds: {
 		Steam: ["1167630"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://www.patreon.com/VRGamesForAll/posts/teardown-vr-v1-1-172191906",
 	description: "Teardown VR mod with full motion controls.",
-});
+}));

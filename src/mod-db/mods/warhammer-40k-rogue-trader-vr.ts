@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("warhammer-40k-rogue-trader-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "warhammer-40k-rogue-trader-vr",
 	gameIds: {
 		Steam: [
 			"2186680",
@@ -36,4 +35,4 @@ export default defineMod({
 	author: "Beren5556 / SolemnScribe",
 	website: "https://github.com/Beren5556/W40KRT_VR-Downloads",
 	description: "Warhammer 40K: Rogue Trader VR mod.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("judgment-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "judgment-vr",
 	gameIds: {
 		Steam: ["2058180"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Tensai37",
 	website: "https://github.com/Tensai30/judgmentvr_1.1",
 	description: "Judgment VR mod with full motion controls.",
-});
+}));

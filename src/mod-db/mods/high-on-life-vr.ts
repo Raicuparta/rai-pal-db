@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("high-on-life-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "high-on-life-vr",
 	gameIds: {
 		Steam: ["1583230", "2447000"],
 		Gog: ["2040120327"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "High on Life VR mod.",
-});
+}));

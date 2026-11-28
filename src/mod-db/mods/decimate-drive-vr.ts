@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("decimate-drive-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "decimate-drive-vr",
 	gameIds: {
 		Steam: ["2427950"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1442488939050176583/1442488939050176583",
 	description: "Decimate Drive VR mod.",
-});
+}));

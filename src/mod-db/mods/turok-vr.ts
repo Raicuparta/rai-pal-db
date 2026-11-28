@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("turok-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "turok-vr",
 	gameIds: {
 		Steam: ["405820"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/747967102895390741/1103720023379410974/threads/1552423429104345108",
 	description: "Turok VR mod with full motion controls.",
-});
+}));

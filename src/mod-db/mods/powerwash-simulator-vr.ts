@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("powerwash-simulator-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "powerwash-simulator-vr",
 	gameIds: {
 		Steam: [
 			"1290000",
@@ -29,4 +28,4 @@ export default defineMod({
 	author: "onetin84",
 	website: "https://github.com/onetin84/Wet-Reality-XR-PWS1",
 	description: "PowerWash Simulator VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("sin-episodes-emergence", () => ({
 	tags: ["game-specific-vr"],
-	id: "sin-episodes-emergence",
 	gameIds: {
 		Steam: ["1300"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "RototRobot",
 	website: "https://github.com/RototRobot/Sin-Episodes-VR-Port",
 	description: "SiN Episodes: Emergence VR mod with full motion controls.",
-});
+}));

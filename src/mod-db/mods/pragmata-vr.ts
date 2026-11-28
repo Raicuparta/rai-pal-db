@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("pragmata-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "pragmata-vr",
 	gameIds: {
 		Steam: ["3357650"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "scubasteve / praydog",
 	website: "https://github.com/scubasteve2365/Pragmata-VR",
 	description: "Pragmata VR mod.",
-});
+}));

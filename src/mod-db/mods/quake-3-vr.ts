@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("quake-3-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "quake-3-vr",
 	gameIds: {
 		Steam: ["2200"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "RippeR37",
 	website: "https://ripper37.github.io/q3vr/",
 	description: "Quake 3 VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("how-to-fish-xr", () => ({
 	tags: ["game-specific-vr"],
-	id: "how-to-fish-xr",
 	gameIds: {
 		Steam: ["4001890", "4539520"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "J_axon",
 	website: "https://thunderstore.io/c/how-to-fish/p/J_axon/HowToFishXR/",
 	description: "How to Fish XR VR mod with full motion controls.",
-});
+}));

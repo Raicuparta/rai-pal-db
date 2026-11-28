@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("halo-3-mcc-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "halo-3-mcc-vr",
 	gameIds: {
 		Steam: ["976730"],
 		Xbox: ["9NTM9HXNLSZX"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "moistman42069",
 	website: "https://github.com/moistman42069/MCCVR-Halo-Build",
 	description: "Halo Master Chief Collection VR mod with full motion controls.",
-});
+}));

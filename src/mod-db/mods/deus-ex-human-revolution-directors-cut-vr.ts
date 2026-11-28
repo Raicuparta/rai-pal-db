@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("deus-ex-human-revolution-directors-cut-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "deus-ex-human-revolution-directors-cut-vr",
 	gameIds: {
 		Steam: ["238010"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website: "https://github.com/farmerarmor/DeusExHRVR",
 	description:
 		"Deus Ex: Human Revolution - DC VR mod with full motion controls.",
-});
+}));

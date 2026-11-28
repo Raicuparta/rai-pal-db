@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("star-trucker-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "star-trucker-vr",
 	gameIds: {
 		Steam: ["2380050", "2738410", "2873570", "3218640", "3285520", "3088950"],
 		Gog: [
@@ -20,4 +19,4 @@ export default defineMod({
 	author: "Destroyjevski",
 	website: "https://www.nexusmods.com/startrucker/mods/17",
 	description: "Star Trucker VR mod.",
-});
+}));

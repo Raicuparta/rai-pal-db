@@ -68,10 +68,7 @@ async function reusePreviousContents(
 	const normalizedDestination = normalizePath(destination);
 
 	for (const mod of previousMods) {
-		if (
-			mod.download?.id !== download.id ||
-			mod.download.url !== download.url
-		) {
+		if (mod.download?.id !== download.id || mod.download.url !== download.url) {
 			continue;
 		}
 

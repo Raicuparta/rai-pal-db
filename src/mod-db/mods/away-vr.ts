@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("away-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "away-vr",
 	gameIds: {
 		Steam: ["573110"],
 		Gog: ["2049669635"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "Pk-c",
 	website: "https://github.com/Pk-c/AwayVR",
 	description: "AWAY VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("atomic-heart-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "atomic-heart-vr",
 	gameIds: {
 		Steam: [
 			"668580",
@@ -20,4 +19,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Atomic Heart VR mod.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("bioshock-remastered", () => ({
 	tags: ["game-specific-vr"],
-	id: "bioshock-remastered",
 	gameIds: {
 		Steam: ["409710", "7670", "7710"],
 		Gog: ["1269268081"],
@@ -11,4 +10,4 @@ export default defineMod({
 	author: "balouza / BioVRDev",
 	website: "https://github.com/mohamad-balouza/bioshock-vr",
 	description: "BioShock Remastered VR mod with full motion controls.",
-});
+}));

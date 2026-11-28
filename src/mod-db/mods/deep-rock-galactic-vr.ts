@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("deep-rock-galactic-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "deep-rock-galactic-vr",
 	gameIds: {
 		Steam: [
 			"548430",
@@ -23,4 +22,4 @@ export default defineMod({
 	author: "Kosro, HerrFristi, Alch3m1st",
 	website: "https://mod.io/g/drg/m/vrg",
 	description: "Deep Rock Galactic VR mod with full motion controls.",
-});
+}));

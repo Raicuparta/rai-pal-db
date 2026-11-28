@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("r-e-p-o-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "r-e-p-o-vr",
 	gameIds: {
 		Steam: ["3241660"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "DaXcess",
 	website: "https://github.com/DaXcess/RepoXR",
 	description: "R.E.P.O. VR mod with full motion controls.",
-});
+}));

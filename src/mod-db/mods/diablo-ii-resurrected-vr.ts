@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("diablo-ii-resurrected-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "diablo-ii-resurrected-vr",
 	gameIds: {
 		Steam: ["2536520"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "natpoh / BodyWalkVR",
 	website: "https://github.com/natpoh/diablo2-vr-port",
 	description: "Diablo II: Resurrected VR mod with full motion controls.",
-});
+}));

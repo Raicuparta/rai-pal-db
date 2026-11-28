@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("onimusha-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "onimusha-2-vr",
 	gameIds: {
 		Steam: ["3046600"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://github.com/praydog/REFramework",
 	description: "Onimusha 2 VR mod.",
-});
+}));

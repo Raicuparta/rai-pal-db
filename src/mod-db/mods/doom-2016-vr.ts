@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("doom-2016-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "doom-2016-vr",
 	gameIds: {
 		Steam: ["379720"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "CactusVRStudios",
 	website: "https://github.com/CactusVRStudios/KHARVOX",
 	description: "DOOM (2016) VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("wwii-gi-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "wwii-gi-vr",
 	gameIds: {
 		Steam: ["376750"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Game Or Die",
 	website: "https://github.com/GameOrDie007/RazeXR-PCVR",
 	description: "World War II GI VR mod with full motion controls.",
-});
+}));

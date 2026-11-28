@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("x4-foundations-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "x4-foundations-vr",
 	gameIds: {
 		Steam: ["392160"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "ToffelsKater",
 	website: "https://github.com/ToffelsKater/X4_VR",
 	description: "X4: Foundations VR mod.",
-});
+}));

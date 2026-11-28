@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("wolfenstein-3d-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "wolfenstein-3d-vr",
 	gameIds: {
 		Steam: ["2270"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Ben McLean",
 	website: "https://benmclean.itch.io/wolfsharp",
 	description: "Wolfenstein 3D VR mod with full motion controls.",
-});
+}));

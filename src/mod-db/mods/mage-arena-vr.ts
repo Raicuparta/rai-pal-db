@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("mage-arena-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "mage-arena-vr",
 	gameIds: {
 		Steam: ["3716600"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "J_axon",
 	website: "https://thunderstore.io/c/mage-arena/p/J_axon/MAVR/",
 	description: "Mage Arena VR mod with full motion controls.",
-});
+}));

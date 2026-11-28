@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("spiderman-remastered", () => ({
 	tags: ["game-specific-vr"],
-	id: "spiderman-remastered",
 	gameIds: {
 		Steam: ["1817070"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Spiderman Remastered VR mod.",
-});
+}));

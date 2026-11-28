@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("freespace-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "freespace-2-vr",
 	gameIds: {
 		Steam: ["273620"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "FreeSpace Open / Knossos",
 	website: "https://github.com/KnossosNET/Knossos.NET",
 	description: "Freespace 2 VR mod.",
-});
+}));

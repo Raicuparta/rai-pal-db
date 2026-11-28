@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("garry-s-mod-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "garry-s-mod-vr",
 	gameIds: {
 		Steam: ["4000"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Abyss-c0re / Doom Slayer",
 	website: "https://steamcommunity.com/sharedfiles/filedetails/?id=3442302711",
 	description: "Garry's Mod VR mod with full motion controls.",
-});
+}));

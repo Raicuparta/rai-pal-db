@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("descent-2-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "descent-2-vr",
 	gameIds: {
 		Steam: ["273580"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Game Or Die",
 	website: "https://github.com/GameOrDie007/Descent-1-and-2-VR",
 	description: "Descent 2 VR mod with full motion controls.",
-});
+}));

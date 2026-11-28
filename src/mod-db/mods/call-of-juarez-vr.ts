@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("call-of-juarez-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "call-of-juarez-vr",
 	gameIds: {
 		Steam: ["3020"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "rubocopter",
 	website: "https://github.com/rubocopter/call_of_juarez_vr",
 	description: "Call of Juarez VR mod with full motion controls.",
-});
+}));

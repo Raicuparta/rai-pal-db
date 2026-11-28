@@ -26,9 +26,21 @@ jobs:
         run: npm ci
 
       - name: Run update-mod-db task
-        run: npm run update-mod-db
+        id: update
+        run: |
+          set +e
+          npm run update-mod-db
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          exit 0
 
       - name: Commit and push changes
+        if: steps.update.outputs.exit_code == '0' || steps.update.outputs.exit_code == '2'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "auto-update mod db"
+
+      - name: Fail if update or validation failed
+        if: steps.update.outputs.exit_code != '0'
+        run: |
+          echo "update-mod-db exited with ${{ steps.update.outputs.exit_code }}"
+          exit 1

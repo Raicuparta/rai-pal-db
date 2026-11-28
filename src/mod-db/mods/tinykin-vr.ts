@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("tinykin-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "tinykin-vr",
 	gameIds: {
 		Steam: ["1599020", "2110960", "2110850"],
 		Gog: ["1129992472"],
@@ -13,4 +12,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1276919154678693908/1276919154678693908",
 	description: "Tinykin VR mod.",
-});
+}));

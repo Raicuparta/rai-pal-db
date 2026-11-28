@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("penumbra-requiem-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "penumbra-requiem-vr",
 	gameIds: {
 		Steam: ["22140"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "rubocopter",
 	website: "https://github.com/rubocopter/penumbra_vr_framework",
 	description: "Penumbra: Requiem VR mod with full motion controls.",
-});
+}));

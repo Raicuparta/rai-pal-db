@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("black-mesa-source-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "black-mesa-source-vr",
 	gameIds: {
 		Steam: ["2177750"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Ashok",
 	website: "https://www.nexusmods.com/halflife2episode2/mods/4",
 	description: "Black Mesa Source VR mod with full motion controls.",
-});
+}));

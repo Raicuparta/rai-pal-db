@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("monster-hunter-stories-3-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "monster-hunter-stories-3-vr",
 	gameIds: {
 		Steam: ["2852190"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog",
 	website: "https://github.com/praydog/REFramework",
 	description: "Monster Hunter Stories 3 VR mod.",
-});
+}));

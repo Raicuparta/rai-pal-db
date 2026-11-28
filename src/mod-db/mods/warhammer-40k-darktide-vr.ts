@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("warhammer-40k-darktide-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "warhammer-40k-darktide-vr",
 	gameIds: {
 		Steam: ["1361210"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Brobert-in-aus",
 	website: "https://github.com/Brobert-in-aus/darktide-vr",
 	description: "Warhammer 40K: Darktide VR mod with full motion controls.",
-});
+}));

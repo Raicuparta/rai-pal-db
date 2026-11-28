@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("paperklay-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "paperklay-vr",
 	gameIds: {
 		Steam: ["1350720"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/1001138422972432597/1380447945215836261/1380447945215836261",
 	description: "Paperklay VR mod.",
-});
+}));

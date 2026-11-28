@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("star-wars-x-wing-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "star-wars-x-wing-vr",
 	gameIds: {
 		Steam: ["354430"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "XWVM Team",
 	website: "https://www.moddb.com/mods/xwvm/downloads",
 	description: "Star Wars: X-Wing VR mod.",
-});
+}));

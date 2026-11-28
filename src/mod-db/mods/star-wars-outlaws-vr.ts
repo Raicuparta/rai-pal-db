@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("star-wars-outlaws-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "star-wars-outlaws-vr",
 	gameIds: {
 		Steam: ["2842040"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Star Wars Outlaws VR mod.",
-});
+}));

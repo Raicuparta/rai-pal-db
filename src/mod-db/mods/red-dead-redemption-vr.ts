@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("red-dead-redemption-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "red-dead-redemption-vr",
 	gameIds: {
 		Steam: ["2668510"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Disonomouss",
 	website: "https://github.com/Disonomouss/RDRVR",
 	description: "Red Dead Redemption VR mod with full motion controls.",
-});
+}));

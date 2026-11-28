@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("prey-2006-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "prey-2006-vr",
 	gameIds: {
 		Steam: ["3970"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "GameOrDie007 / lvonasek",
 	website: "https://github.com/GameOrDie007/Prey-2006-VR",
 	description: "Prey (2006) VR mod with full motion controls.",
-});
+}));

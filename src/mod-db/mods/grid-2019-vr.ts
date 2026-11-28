@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("grid-2019-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "grid-2019-vr",
 	gameIds: {
 		Steam: ["703860"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "drowhunter",
 	website: "https://github.com/drowhunter/CodiesVR",
 	description: "GRID (2019) VR mod.",
-});
+}));

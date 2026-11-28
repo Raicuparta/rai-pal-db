@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("kingdom-come-deliverance-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "kingdom-come-deliverance-vr",
 	gameIds: {
 		Steam: ["379430"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "farmerarmor",
 	website: "https://github.com/farmerarmor/KCD1VR",
 	description: "Kingdom Come: Deliverance VR mod.",
-});
+}));

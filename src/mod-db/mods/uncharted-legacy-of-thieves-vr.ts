@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("uncharted-legacy-of-thieves-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "uncharted-legacy-of-thieves-vr",
 	gameIds: {
 		Steam: ["1659420"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Uncharted: Legacy of Thieves VR mod.",
-});
+}));

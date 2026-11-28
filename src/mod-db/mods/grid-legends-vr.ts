@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("grid-legends-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "grid-legends-vr",
 	gameIds: {
 		Steam: ["1307710"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "drowhunter",
 	website: "https://github.com/drowhunter/CodiesVR",
 	description: "GRID Legends VR mod.",
-});
+}));

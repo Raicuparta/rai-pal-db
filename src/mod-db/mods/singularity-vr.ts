@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("singularity-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "singularity-vr",
 	gameIds: {
 		Steam: ["42670"],
 		Gog: ["1207659239"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "letsgosportsteam / Trilex",
 	website: "https://github.com/letsgosportsteam/singularity-vr-mod",
 	description: "Singularity VR mod with full motion controls.",
-});
+}));

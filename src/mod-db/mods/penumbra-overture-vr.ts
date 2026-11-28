@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("penumbra-overture-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "penumbra-overture-vr",
 	gameIds: {
 		Steam: ["22180"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "rubocopter / simply-jos",
 	website: "https://github.com/rubocopter/penumbra_vr_framework",
 	description: "Penumbra: Overture VR mod with full motion controls.",
-});
+}));

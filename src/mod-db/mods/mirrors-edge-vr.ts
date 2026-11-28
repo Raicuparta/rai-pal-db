@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("mirrors-edge-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "mirrors-edge-vr",
 	gameIds: {
 		Steam: ["17410"],
 		Gog: ["1893001152"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "LetsGoSportsTeam",
 	website: "https://github.com/letsgosportsteam/mirrors-edge-vr-mod",
 	description: "Mirror's Edge VR mod with full motion controls.",
-});
+}));

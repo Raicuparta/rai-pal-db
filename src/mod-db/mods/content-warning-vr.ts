@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("content-warning-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "content-warning-vr",
 	gameIds: {
 		Steam: ["2881650"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "DaXcess",
 	website: "https://github.com/DaXcess/CWVR",
 	description: "Content Warning VR mod with full motion controls.",
-});
+}));

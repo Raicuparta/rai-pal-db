@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("resident-evil-4r-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "resident-evil-4r-vr",
 	gameIds: {
 		Steam: ["2050650"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "praydog + Talemann",
 	website: "https://www.biohazardvr.com/re4",
 	description: "Resident Evil 4R VR mod with full motion controls.",
-});
+}));

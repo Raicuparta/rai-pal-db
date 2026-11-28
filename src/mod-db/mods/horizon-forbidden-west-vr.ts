@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("horizon-forbidden-west-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "horizon-forbidden-west-vr",
 	gameIds: {
 		Steam: ["2420110"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Horizon Forbidden West VR mod.",
-});
+}));

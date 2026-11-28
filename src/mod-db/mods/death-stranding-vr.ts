@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("death-stranding-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "death-stranding-vr",
 	gameIds: {
 		Steam: ["1850570"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Death Stranding VR mod.",
-});
+}));

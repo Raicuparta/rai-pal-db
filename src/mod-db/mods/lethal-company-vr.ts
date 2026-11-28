@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("lethal-company-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "lethal-company-vr",
 	gameIds: {
 		Steam: ["1966720"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://thunderstore.io/c/lethal-company/p/DaXcess/LethalCompanyVR/",
 	description: "Lethal Company VR mod with full motion controls.",
-});
+}));

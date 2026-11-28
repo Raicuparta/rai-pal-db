@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("snowrunner-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "snowrunner-vr",
 	gameIds: {
 		Steam: ["1465360"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Timguin-87",
 	website: "https://github.com/Timguin-87/Snowrunner-VR",
 	description: "SnowRunner VR mod.",
-});
+}));

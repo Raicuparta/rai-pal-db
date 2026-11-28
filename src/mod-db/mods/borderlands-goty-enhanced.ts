@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("borderlands-goty-enhanced", () => ({
 	tags: ["game-specific-vr"],
-	id: "borderlands-goty-enhanced",
 	gameIds: {
 		Steam: ["729040"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Mastersellz",
 	website: "https://github.com/Mastersellz/BL1GOTYVR",
 	description: "Borderlands GOTY Enhanced VR mod with full motion controls.",
-});
+}));

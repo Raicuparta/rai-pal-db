@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("assassin-s-creed-mirage-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "assassin-s-creed-mirage-vr",
 	gameIds: {
 		Steam: ["3035570"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "mutars",
 	website: "https://github.com/mutars/anvilengine2vr",
 	description: "Assassin's Creed Mirage VR mod.",
-});
+}));

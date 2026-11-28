@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("gta-vice-city-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "gta-vice-city-vr",
 	gameIds: {
 		Steam: ["12110"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "#yevhen4817",
 	website: "https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr",
 	description: "GTA Vice City VR mod with full motion controls.",
-});
+}));

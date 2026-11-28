@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("arma-3-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "arma-3-vr",
 	gameIds: {
 		Steam: ["107410"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "gborgogno",
 	website: "https://github.com/gborgogno/a3vr-arma3",
 	description: "Arma 3 VR mod with full motion controls.",
-});
+}));

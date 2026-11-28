@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("blur-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "blur-vr",
 	gameIds: {
 		Steam: ["42640"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "TwoAyEm",
 	website: "https://github.com/TwoAyEm/BlurVR",
 	description: "Blur VR mod.",
-});
+}));

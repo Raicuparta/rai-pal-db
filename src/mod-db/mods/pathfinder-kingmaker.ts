@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("pathfinder-kingmaker", () => ({
 	tags: ["game-specific-vr"],
-	id: "pathfinder-kingmaker",
 	gameIds: {
 		Steam: [
 			"640820",
@@ -31,4 +30,4 @@ export default defineMod({
 	author: "PinkMilkProductions",
 	website: "https://github.com/PinkMilkProductions/VRMaker",
 	description: "Pathfinder: Kingmaker VR mod with full motion controls.",
-});
+}));

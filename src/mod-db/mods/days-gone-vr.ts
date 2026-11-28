@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("days-gone-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "days-gone-vr",
 	gameIds: {
 		Steam: ["1259420", "3238470"],
 		Gog: ["1127395101", "1183726056"],
@@ -12,4 +11,4 @@ export default defineMod({
 	author: "Luke Ross",
 	website: "https://www.patreon.com/realvr",
 	description: "Days Gone VR mod.",
-});
+}));

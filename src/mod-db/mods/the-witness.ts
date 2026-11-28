@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("the-witness", () => ({
 	tags: ["game-specific-vr"],
-	id: "the-witness",
 	gameIds: {
 		Steam: ["210970"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website:
 		"https://discord.com/channels/747967102895390741/1532163496899248198",
 	description: "The Witness VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("oblivion-2006-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "oblivion-2006-vr",
 	gameIds: {
 		Steam: ["22330"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Naragorn",
 	website: "https://github.com/Naragorn/OBVR",
 	description: "Oblivion (2006) VR mod.",
-});
+}));

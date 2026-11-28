@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("outward-de-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "outward-de-vr",
 	gameIds: {
 		Steam: ["794260", "983420"],
 		Gog: [
@@ -19,4 +18,4 @@ export default defineMod({
 	author: "CompoundVR / cybensis",
 	website: "https://compoundvr.com/games/outward/",
 	description: "Outward DE VR mod with full motion controls.",
-});
+}));

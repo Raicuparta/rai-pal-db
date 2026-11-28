@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("tomb-raider-1-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "tomb-raider-1-vr",
 	gameIds: {
 		Steam: ["224960", "2478970"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Team Beef Studios",
 	website: "https://github.com/Team-Beef-Studios/BeefRaiderXR",
 	description: "Tomb Raider 1 VR mod with full motion controls.",
-});
+}));

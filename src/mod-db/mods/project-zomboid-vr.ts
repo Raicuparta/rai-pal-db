@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("project-zomboid-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "project-zomboid-vr",
 	gameIds: {
 		Steam: ["108600"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "axizt / GingasVR",
 	website: "https://steamcommunity.com/sharedfiles/filedetails/?id=3816830877",
 	description: "Project Zomboid VR mod with full motion controls.",
-});
+}));

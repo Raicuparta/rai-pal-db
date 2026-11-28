@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("call-of-duty-united-offensive-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "call-of-duty-united-offensive-vr",
 	gameIds: {
 		Steam: ["2640"],
 	},
@@ -11,4 +10,4 @@ export default defineMod({
 	website: "https://github.com/lambda-gab/cod1-vr",
 	description:
 		"Call of Duty: United Offensive VR mod with full motion controls.",
-});
+}));

@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("stardew-valley-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "stardew-valley-vr",
 	gameIds: {
 		Steam: ["413150"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "GingasVR",
 	website: "https://www.nexusmods.com/stardewvalley/mods/49812",
 	description: "Stardew Valley VR mod with full motion controls.",
-});
+}));

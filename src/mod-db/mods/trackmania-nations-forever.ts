@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("trackmania-nations-forever", () => ({
 	tags: ["game-specific-vr"],
-	id: "trackmania-nations-forever",
 	gameIds: {
 		Steam: ["11020"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "jiink",
 	website: "https://github.com/jiink/TrackManiaForeverOpenXR#usage",
 	description: "TrackMania Nations Forever VR mod.",
-});
+}));

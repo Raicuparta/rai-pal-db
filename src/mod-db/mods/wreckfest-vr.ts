@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("wreckfest-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "wreckfest-vr",
 	gameIds: {
 		Steam: ["228380"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "SQOFER",
 	website: "https://github.com/sqofer/WREACKFEST-VR",
 	description: "Wreckfest VR mod.",
-});
+}));

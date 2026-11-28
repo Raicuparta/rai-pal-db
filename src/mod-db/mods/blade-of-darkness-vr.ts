@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("blade-of-darkness-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "blade-of-darkness-vr",
 	gameIds: {
 		Steam: ["1710170"],
 	},
@@ -10,4 +9,4 @@ export default defineMod({
 	author: "Efraim2704",
 	website: "https://github.com/Efraim2704/BladeOfDarknessVR",
 	description: "Blade of Darkness VR mod.",
-});
+}));

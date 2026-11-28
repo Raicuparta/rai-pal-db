@@ -1,8 +1,7 @@
 import { defineMod } from "../mod.ts";
 
-export default defineMod({
+export default defineMod("thief-2014-vr", () => ({
 	tags: ["game-specific-vr"],
-	id: "thief-2014-vr",
 	gameIds: {
 		Steam: [
 			"239160",
@@ -20,4 +19,4 @@ export default defineMod({
 	author: "farmerarmor",
 	website: "https://github.com/farmerarmor/ThiefVR",
 	description: "Thief (2014) VR mod.",
-});
+}));
