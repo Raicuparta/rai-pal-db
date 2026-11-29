@@ -229,15 +229,47 @@ function getProviderIds(game: PCGamingWikiGame): IdMap {
 	return result;
 }
 
-function getEngineVersion(game: PCGamingWikiGame): string | undefined {
-	if (game.engineVersion) return game.engineVersion;
+function parseVersion(version: string | undefined): number[] {
+	if (!version) return [];
 
-	if (game.engineBrand) {
-		// Some engines in PCGamingWiki have the version number in the brand,
-		// like "Unreal Engine 4".
-		const versionMatch = game.engineBrand.match(/\d+(\.\d+)*/);
-		if (versionMatch) return versionMatch[0];
+	const versionMatch = version.match(/\d+(\.\d+)*/);
+	if (!versionMatch) return [];
+
+	return versionMatch[0].split(".").map(Number);
+}
+
+function getEngineVersion(
+	game: PCGamingWikiGame,
+	brand: EngineBrand,
+): string | undefined {
+	// Some engines in PCGamingWiki have the version number in the brand,
+	// like "Unreal Engine 4" or "Unreal Engine 2.5".
+	const brandVersion = parseVersion(game.engineBrand);
+	const buildVersion = parseVersion(game.engineVersion);
+
+	if (brand === "Unreal") {
+		// PCGamingWiki's build field is unreliable for Unreal's major version:
+		// UE3 rows often contain a build number like "12046" instead of a
+		// version. The brand is the source of truth for the major version.
+		if (brandVersion.length > 0) {
+			if (buildVersion[0] === brandVersion[0]) {
+				return buildVersion.join(".");
+			}
+
+			return brandVersion.join(".");
+		}
+
+		// Without a numbered brand, only trust a plausible engine major from
+		// the build field, so UE3 build numbers are not mistaken for versions.
+		if (buildVersion[0] >= 1 && buildVersion[0] <= 9) {
+			return buildVersion.join(".");
+		}
+
+		return undefined;
 	}
+
+	if (game.engineVersion) return game.engineVersion;
+	if (brandVersion.length > 0) return brandVersion.join(".");
 
 	return undefined;
 }
@@ -250,7 +282,7 @@ function getEngine(game: PCGamingWikiGame): Engine | undefined {
 
 	return {
 		brand,
-		version: getEngineVersion(game),
+		version: getEngineVersion(game, brand),
 	};
 }
 
