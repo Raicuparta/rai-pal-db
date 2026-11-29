@@ -6,7 +6,7 @@ import stringify from "canonical-json";
 import { buildMods } from "./build-mods.ts";
 import { tags } from "./tags.ts";
 
-const validationFailureExitCode = 2;
+const partialFailureExitCode = 2;
 
 const { mods, failedModIds } = await buildMods();
 
@@ -31,8 +31,8 @@ await writeFile(join(targetFolder, "mods.json"), json);
 
 if (failedModIds.size > 0) {
 	console.error(
-		`Extract validation failed for ${failedModIds.size} mod(s): ${[...failedModIds].join(", ")}`,
+		`Failed to update ${failedModIds.size} mod(s): ${[...failedModIds].join(", ")}`,
 	);
 }
 
-process.exit(failedModIds.size > 0 ? validationFailureExitCode : 0);
+process.exit(failedModIds.size > 0 ? partialFailureExitCode : 0);

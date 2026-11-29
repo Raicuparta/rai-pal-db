@@ -1,4 +1,4 @@
-import type { ModBase } from "../mod.ts";
+import type { ModBase, ModData } from "../mod.ts";
 import { bepinexConfigPath } from "./bepinex-paths.ts";
 import { configDownload, type ConfigModOptions } from "./config-database.ts";
 
@@ -18,12 +18,10 @@ export async function everyoneConfig({
 	gameSlug,
 	gameName,
 	gameIds,
-}: ConfigModOptions): Promise<ModBase> {
-	const id = `config-everyone-${gameSlug}`;
+}: ConfigModOptions): Promise<ModData> {
 	const destination = bepinexConfigPath("raicuparta.everyone.json");
 
 	return {
-		id,
 		...everyoneBase,
 		tags: ["everyone-config"],
 		gameIds,

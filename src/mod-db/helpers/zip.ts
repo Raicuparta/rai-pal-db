@@ -2,12 +2,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ArrayBufferReader, HTTPRangeReader, unzip } from "unzipit";
 import { publicFolder } from "../../common/paths.ts";
-import type { ModBase, ModDownload } from "../mod.ts";
+import type { ModDownload, ModExtract } from "../mod.ts";
 import { getPreviousMods } from "../previous-mods.ts";
-
-export type ExtractEntry = NonNullable<
-	NonNullable<ModBase["install"]>["extract"]
->[number];
 
 const localUrlPrefix = "{{DatabaseUrlBase}}/";
 const zipEntryCache = new Map<string, Promise<Set<string>>>();
@@ -17,7 +13,8 @@ function normalizePath(path: string): string {
 }
 
 function joinPath(base: string, child: string): string {
-	return `${normalizePath(base)}/${child}`;
+	const normalizedBase = normalizePath(base);
+	return normalizedBase === "." ? child : `${normalizedBase}/${child}`;
 }
 
 function comparePaths(a: string, b: string): number {
@@ -61,7 +58,7 @@ async function reusePreviousContents(
 	download: ModDownload,
 	source: string,
 	destination: string,
-): Promise<ExtractEntry[] | undefined> {
+): Promise<ModExtract[] | undefined> {
 	const previousMods = await getPreviousMods();
 	const normalizedSource = normalizePath(source);
 	const prefix = normalizedSource === "." ? "" : `${normalizedSource}/`;
@@ -72,7 +69,7 @@ async function reusePreviousContents(
 			continue;
 		}
 
-		const reused: ExtractEntry[] = [];
+		const reused: ModExtract[] = [];
 
 		for (const extract of mod.install?.extract ?? []) {
 			const previousSource = normalizePath(extract.source);
@@ -107,11 +104,11 @@ async function reusePreviousContents(
 	return undefined;
 }
 
-export async function extractZipContents(
+export async function zipFolderExtractEntries(
 	download: ModDownload,
 	source: string,
 	destination: string,
-): Promise<ExtractEntry[]> {
+): Promise<ModExtract[]> {
 	const reused = await reusePreviousContents(download, source, destination);
 	if (reused) {
 		return reused;

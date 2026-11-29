@@ -2,48 +2,20 @@ import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { hash } from "canonical-json/hash";
-import { isDefinedMod } from "./mod.ts";
+import { isModDefinition } from "./mod.ts";
 import type { Mod, ModBase, ModDefinition } from "./mod.ts";
 import { getPreviousMods } from "./previous-mods.ts";
 import { validateModExtracts } from "./validate-extracts.ts";
 
 const modsFolder = join(import.meta.dirname, "mods");
 
-const requiredStringFields = [
-	"id",
-	"title",
-	"author",
-	"website",
-	"description",
-] as const;
-
-export type BuiltMods = {
+type BuiltMods = {
 	mods: Mod[];
 	failedModIds: Set<string>;
 };
 
-function validateMod(mod: ModBase, file: string) {
-	for (const field of requiredStringFields) {
-		const value = mod[field];
-		if (typeof value !== "string" || value.length === 0) {
-			throw new Error(
-				`${file}: mod field "${field}" must be a non-empty string`,
-			);
-		}
-	}
-}
-
 export async function buildMods(): Promise<BuiltMods> {
 	const entries = await readdir(modsFolder, { withFileTypes: true });
-
-	const subfolders = entries.filter((entry) => entry.isDirectory());
-	if (subfolders.length > 0) {
-		throw new Error(
-			`Mod files must be flat in ${modsFolder}, found subfolders: ${subfolders
-				.map((entry) => entry.name)
-				.join(", ")}`,
-		);
-	}
 
 	const unexpectedFiles = entries.filter(
 		(entry) => !entry.isFile() || !entry.name.endsWith(".ts"),
@@ -57,8 +29,10 @@ export async function buildMods(): Promise<BuiltMods> {
 	}
 
 	const fileNames = entries.map((entry) => entry.name).sort();
-	const definitions: { file: string; definition: ModDefinition }[] = [];
-	const modIds = new Map<string, string>();
+	const definitions = new Map<
+		string,
+		{ file: string; definition: ModDefinition }
+	>();
 
 	for (const fileName of fileNames) {
 		const modUrl = pathToFileURL(join(modsFolder, fileName));
@@ -78,41 +52,34 @@ export async function buildMods(): Promise<BuiltMods> {
 		}
 
 		const definition = module.default;
-		if (!isDefinedMod(definition)) {
+		if (!isModDefinition(definition)) {
 			throw new Error(
 				`${fileName}: default export must be wrapped in defineMod()`,
 			);
 		}
 
-		const existingFile = modIds.get(definition.id);
-		if (existingFile) {
+		const existing = definitions.get(definition.id);
+		if (existing) {
 			throw new Error(
-				`${fileName}: mod id "${definition.id}" is already used by ${existingFile}`,
+				`${fileName}: mod id "${definition.id}" is already used by ${existing.file}`,
 			);
 		}
 
-		modIds.set(definition.id, fileName);
-		definitions.push({ file: fileName, definition });
+		definitions.set(definition.id, { file: fileName, definition });
 	}
 
-	const previousMods = await getPreviousMods();
-	const previousById = new Map(previousMods.map((mod) => [mod.id, mod]));
+	const previousById = new Map(
+		(await getPreviousMods()).map((mod) => [mod.id, mod]),
+	);
 	const mods: Mod[] = [];
 	const failedModIds = new Set<string>();
 
-	for (const { file, definition } of definitions) {
+	for (const { file, definition } of definitions.values()) {
 		try {
-			const built = await definition.build();
-			const builtId = (built as { id?: unknown }).id;
-
-			if (builtId !== undefined && builtId !== definition.id) {
-				throw new Error(
-					`mod id mismatch: defineMod id "${definition.id}" but build returned "${String(builtId)}"`,
-				);
-			}
-
-			const mod: ModBase = { ...built, id: definition.id };
-			validateMod(mod, file);
+			const mod: ModBase = {
+				...(await definition.build()),
+				id: definition.id,
+			};
 			await validateModExtracts(mod, previousById.get(definition.id));
 			mods.push({ ...mod, hash: hash(mod) });
 		} catch (error) {

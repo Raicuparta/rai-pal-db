@@ -17,8 +17,11 @@ async function readPreviousMods(): Promise<Mod[]> {
 	try {
 		const contents = await readFile(path, "utf8");
 		return (JSON.parse(contents) as { mods: Mod[] }).mods;
-	} catch {
-		return [];
+	} catch (error) {
+		if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+			return [];
+		}
+		throw error;
 	}
 }
 

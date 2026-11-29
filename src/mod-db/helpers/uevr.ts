@@ -1,4 +1,4 @@
-import type { ModBase, ModRun } from "../mod.ts";
+import type { ModData, ModRun } from "../mod.ts";
 import { token } from "../replacement-tokens.ts";
 import { sharedModFolder } from "../paths.ts";
 
@@ -9,7 +9,7 @@ export function uevrConfigPath(): string {
 export function uevrBase(
 	id: string,
 	zipRoot = ".",
-): Omit<ModBase, "title" | "description" | "download"> {
+): Omit<ModData, "title" | "description" | "download"> {
 	const folder = sharedModFolder(id);
 	const runBase: ModRun = {
 		path: `${folder}/UEVRInjector.exe`,
@@ -20,7 +20,6 @@ export function uevrBase(
 	};
 
 	return {
-		id,
 		tags: ["uevr"],
 		author: "praydog",
 		engine: "Unreal",

@@ -1,4 +1,4 @@
-import type { ModBase } from "../mod.ts";
+import type { ModBase, ModData } from "../mod.ts";
 import { bepinexConfigPath } from "./bepinex-paths.ts";
 import { configDownload, type ConfigModOptions } from "./config-database.ts";
 
@@ -38,12 +38,10 @@ export async function uuvrConfig({
 	gameSlug,
 	gameName,
 	gameIds,
-}: ConfigModOptions): Promise<ModBase> {
-	const id = `config-uuvr-${gameSlug}`;
+}: ConfigModOptions): Promise<ModData> {
 	const destination = bepinexConfigPath("raicuparta.uuvr-modern.cfg");
 
 	return {
-		id,
 		tags: ["uuvr-config"],
 		gameIds,
 		title: `UUVR Config for ${gameName}`,

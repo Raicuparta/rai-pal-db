@@ -3,6 +3,7 @@ import { isArchitecture } from "../mod.ts";
 import type {
 	Architecture,
 	ModBase,
+	ModData,
 	ModDownload,
 	OperatingSystem,
 	UnityBackend,
@@ -120,11 +121,6 @@ function pickLatest(
 		);
 	}
 	return download;
-}
-
-function modIdSuffix(platform: Platform): string {
-	const osPrefix = platform.os === "Linux" ? "linux-" : "";
-	return `${osPrefix}${platform.architecture.toLocaleLowerCase()}`;
 }
 
 function asArchitecture(archMatch: string): Architecture | null {
@@ -319,14 +315,13 @@ function getIl2cppDownloads(): Promise<PlatformDownloads> {
 export async function bepinexLoader({
 	backend,
 	...platform
-}: Platform & { backend: UnityBackend }): Promise<ModBase> {
+}: Platform & { backend: UnityBackend }): Promise<ModData> {
 	const spec = backendSpecs[backend];
 	const download =
 		backend === "Mono"
 			? pickLatest(await getMonoDownloads(), platform, "BepInEx Mono")
 			: pickLatest(await getIl2cppDownloads(), platform, "BepInEx IL2CPP");
 
-	const id = `bepinex-${spec.idPart}-${modIdSuffix(platform)}`;
 	const extract: ModInstallExtract[] = [
 		{ source: "BepInEx/core", destination: `${bepinexFolder}/core` },
 		...spec.extraExtract,
@@ -363,7 +358,6 @@ export async function bepinexLoader({
 				};
 
 	return {
-		id,
 		tags: ["bepinex"],
 		title: "BepInEx",
 		author: "BepInEx",

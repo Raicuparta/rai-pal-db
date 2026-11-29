@@ -2,7 +2,7 @@ import {
 	getCachedZipEntries,
 	getZipEntries,
 	zipHasSource,
-} from "./helpers/zip-extracts.ts";
+} from "./helpers/zip.ts";
 import type { Mod, ModBase } from "./mod.ts";
 
 export async function validateModExtracts(

@@ -1,4 +1,4 @@
-import type { ModBase } from "../mod.ts";
+import type { ModBase, ModData } from "../mod.ts";
 import {
 	bepinexConfigFolder,
 	bepinexFolder,
@@ -14,7 +14,6 @@ export function bepinexModBase(id: string) {
 	const patcherFolder = `${bepinexFolder}/patchers/${id}`;
 
 	return {
-		id,
 		base: {
 			engine: "Unity",
 			requiredDependencies: [{ tag: "bepinex" }],
@@ -54,20 +53,17 @@ export function bepinexModBase(id: string) {
 }
 
 export function bepinexConfig({
-	id,
 	title,
 	engineVersionRange,
 	content,
 }: {
-	id: string;
 	title: string;
 	engineVersionRange: ModBase["engineVersionRange"];
 	content: string;
-}): ModBase {
+}): ModData {
 	const configPath = `${bepinexConfigFolder}/BepInEx.cfg`;
 
 	return {
-		id,
 		tags: ["bepinex-config"],
 		title,
 		author: "BepInEx",

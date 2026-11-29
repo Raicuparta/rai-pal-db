@@ -3,7 +3,6 @@ import { defineMod } from "../mod.ts";
 
 export default defineMod("bepinex-config-modern", () =>
 	bepinexConfig({
-		id: "bepinex-config-modern",
 		title: "BepInEx Config (Modern)",
 		engineVersionRange: {
 			minimum: {

@@ -1,4 +1,4 @@
-import type { ModBase } from "../mod.ts";
+import type { ModData } from "../mod.ts";
 import { token } from "../replacement-tokens.ts";
 
 const website = "https://github.com/Raicuparta/gdscript-loader";
@@ -8,13 +8,12 @@ const website = "https://github.com/Raicuparta/gdscript-loader";
 const downloadBase =
 	"https://github.com/Raicuparta/gdscript-loader/releases/download/v0.1.0";
 
-export function godotLoader(major: 3 | 4): ModBase {
+export function godotLoader(major: 3 | 4): ModData {
 	const id = `godot-loader-${major}`;
 	const modFolder = `${token.GameInstalledModsPath}/${id}`;
 	const scriptLoaderGdPath = `${modFolder}/script-loader.gd`;
 
 	return {
-		id,
 		tags: ["godot-loader"],
 		engine: "Godot",
 		engineVersionRange: {

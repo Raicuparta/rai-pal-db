@@ -3,7 +3,6 @@ import { defineMod } from "../mod.ts";
 
 export default defineMod("bepinex-config-legacy", () =>
 	bepinexConfig({
-		id: "bepinex-config-legacy",
 		title: "BepInEx Config (Legacy)",
 		engineVersionRange: {
 			maximum: {

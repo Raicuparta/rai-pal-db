@@ -1,5 +1,5 @@
 import { createOctokit } from "../helpers/github.ts";
-import { extractZipContents } from "../helpers/zip-extracts.ts";
+import { zipFolderExtractEntries } from "../helpers/zip.ts";
 import type { ModDownload } from "../mod.ts";
 import { defineMod } from "../mod.ts";
 import { token } from "../replacement-tokens.ts";
@@ -85,7 +85,7 @@ export default defineMod("ue4ss", async () => {
 					source: "ue4ss/LICENSE",
 					destination: `${ue4ssFolder}/LICENSE`,
 				},
-				...(await extractZipContents(
+				...(await zipFolderExtractEntries(
 					download,
 					"ue4ss/Mods",
 					`${ue4ssFolder}/Mods`,
