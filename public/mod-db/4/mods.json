@@ -3881,7 +3881,7 @@
       "download": {
         "id": "v0.5.0",
         "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/Raicuparta/everyone-client/releases/download/v0.5.0/everyone-godot-3.zip"
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -3892,7 +3892,7 @@
           "major": 3
         }
       },
-      "hash": "16b71e2107141f79ac77d8afebbc073d8fdbf6552b14cefffa8a45d848230923",
+      "hash": "8e21ac9a3c657b7202a8bdfce6c189b0fd75d96b6322fd61e0813e1f8798781c",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -3926,7 +3926,7 @@
       "download": {
         "id": "v0.5.0",
         "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/Raicuparta/everyone-client/releases/download/v0.5.0/everyone-godot-4.zip"
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -3934,7 +3934,7 @@
           "major": 4
         }
       },
-      "hash": "96086152afefff3e699d9f51c02684fc0cb07a408eb6c8d4b67c138c4e1debf2",
+      "hash": "0593b39a25bf66fe776b53713702124f5f310b3f4ad850a02a07bedd7c72afc3",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -3968,10 +3968,10 @@
       "download": {
         "id": "v0.5.0",
         "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/Raicuparta/everyone-client/releases/download/v0.5.0/everyone-unity-il2cpp.zip"
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "c32bef0ef39b90e6e5a321d7ea4a7389acfd320f4f25b668c2744afbb83a530c",
+      "hash": "a136382c021fcca0e95a7319dc07669df19f259b6cda3c087009014b5fe9d983",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -4019,10 +4019,10 @@
       "download": {
         "id": "v0.5.0",
         "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/Raicuparta/everyone-client/releases/download/v0.5.0/everyone-unity-mono.zip"
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "fd29fc02c7d5d08759b37b9da2e039d0eda70f8aa14988c1ef97021013704bb8",
+      "hash": "6fc8b626518dae1f4a6b6a01664e1b3a6663c228d8dc1cb6c896e405515888c4",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -4070,10 +4070,10 @@
       "download": {
         "id": "v0.5.0",
         "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/Raicuparta/everyone-client/releases/download/v0.5.0/everyone-unreal.zip"
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "72078add9ea9d84f148c637c9fee56c05503aa391c9e0b6664bb7222ab1fcf2d",
+      "hash": "5340f48119e0ac0c17e3adbd3153c83c8105478908ceeb08e51e1d02a15d2514",
       "id": "everyone-ue",
       "install": {
         "extract": [
