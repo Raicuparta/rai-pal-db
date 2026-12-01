@@ -2911,6 +2911,2907 @@
       "website": "https://github.com/sinai-dev/BepInExConfigManager"
     },
     {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Abiotic Factor.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "427410",
+          "3018120",
+          "3641780",
+          "4687390"
+        ],
+        "Xbox": [
+          "9P4NV23Q6QC2"
+        ]
+      },
+      "hash": "76bdf26e8045d53a23359989cec2b7f1688ec4f07cef4fea92cb33f68e77f52e",
+      "id": "config-ue4ss-abiotic-factor",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Abiotic Factor/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Abiotic Factor/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Abiotic Factor",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Atomic Heart.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "668580",
+          "2214820",
+          "2214821",
+          "2214822",
+          "2214823",
+          "2214825",
+          "2214826",
+          "2214830",
+          "2214824"
+        ]
+      },
+      "hash": "6d836f7f23accd772cfc2c7ea1c3af7f525175947f885fb0ce91ffaec22fcf12",
+      "id": "config-ue4ss-atomic-heart",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Atomic Heart/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Atomic Heart/UE4SS-settings.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Atomic Heart",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Avowed.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2457220"
+        ],
+        "Xbox": [
+          "9MSVPJCHHRPR"
+        ]
+      },
+      "hash": "34f62c6a40a11b13f4bb3039c4524ce6b80c23b227caf7e5423850d1a2b1332d",
+      "id": "config-ue4ss-avowed",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Avowed/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Avowed/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Avowed/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Avowed",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Black Myth: Wukong.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "a3a81029d0a947bfb81055b9eda2c1ff",
+          "4711fc03ba854459a0a14865e4169b21",
+          "4759142cd1f844f1960cb09ea6d3cd45",
+          "f0edfab4917c4fcf90e78d93c6c51445"
+        ],
+        "Steam": [
+          "2358720",
+          "2672610",
+          "3132990"
+        ]
+      },
+      "hash": "7ddfa66d9101b991dc61dcab7c63a3681d0e7bfa26bef2a2ffc3d6e1fb8a7d27",
+      "id": "config-ue4ss-black-myth-wukong",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Wukong/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Wukong/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Black Myth: Wukong",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Borderlands 3.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "5cf86732e2744fec98a1c8a077d9f3a8",
+          "1740410901da40578aa96d5e856bc1c6",
+          "c204662afac64acd8a2117590be477da"
+        ],
+        "Steam": [
+          "397540",
+          "1232240",
+          "1232250",
+          "1232251",
+          "1232252",
+          "1232253",
+          "1232254",
+          "1232255",
+          "1232256",
+          "1232257",
+          "1233060",
+          "1233061",
+          "1233062",
+          "1256890"
+        ]
+      },
+      "hash": "9772b70f888ff61b1a08442a31ae840e3ec2dd751e0bc5ca0b2566193c67196b",
+      "id": "config-ue4ss-borderlands-3",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Borderlands 3/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Borderlands 3/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Borderlands 3",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Conan Exiles.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "9506c92959b746f5b368510eefcc32ca",
+          "58f6418842a842bfb0a01ef135ae464a"
+        ],
+        "Steam": [
+          "440900"
+        ]
+      },
+      "hash": "ee443979b3b5067721efccdf4226a966d20bd91a7b15c055f63e23d0e1d4ae8e",
+      "id": "config-ue4ss-conan-exiles",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Conan Exiles Enhanced/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Conan Exiles Enhanced/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Conan Exiles",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Crash Bandicoot 4: It's About Time.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1378990"
+        ]
+      },
+      "hash": "e3fe214afdd738de4909df83c702ec757dbf03670919972029c333e2f6029f89",
+      "id": "config-ue4ss-crash-bandicoot-4-its-about-time",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Crash Bandicoot 4/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Crash Bandicoot 4/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Crash Bandicoot 4: It's About Time",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Cthulhu: The Cosmic Abyss.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Gog": [
+          "2077051779",
+          "1170508859",
+          "1261330744",
+          "1269334466",
+          "1846917175",
+          "2090461456"
+        ],
+        "Steam": [
+          "2760560",
+          "4277070",
+          "4277080",
+          "4338990",
+          "4339000",
+          "4339020"
+        ]
+      },
+      "hash": "270564f6093696471133257a004e1a9ee3a2ba97b7261a1883b6dae2170a803f",
+      "id": "config-ue4ss-cthulhu-the-cosmic-abyss",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "CthulhuTCA/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "CthulhuTCA/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Cthulhu: The Cosmic Abyss",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Deadly Days: Roadtrip.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "3026450",
+          "3883820",
+          "3883810"
+        ]
+      },
+      "hash": "52277c4b30c2494e5ec126c0eb0f67b1d58bbcf4d91e6a04903c7b295a5a9039",
+      "id": "config-ue4ss-deadly-days-roadtrip",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Deadly Days Roadtrip/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Deadly Days Roadtrip/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Deadly Days: Roadtrip",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with DrainSim.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2963800",
+          "4075050",
+          "4188470"
+        ]
+      },
+      "hash": "f5230ef52bb01a8df8f6bb3c2dd6819173a811467f7c6a424c87738a379b29f7",
+      "id": "config-ue4ss-drainsim",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Drainsim/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Drainsim/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for DrainSim",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Dune: Awakening.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1172710",
+          "3596810",
+          "3596920",
+          "3596930",
+          "4156640",
+          "3604200",
+          "3596900"
+        ],
+        "Xbox": [
+          "9PJ6FV3130QZ"
+        ]
+      },
+      "hash": "b0f16b8e8aa349ee49191c740d25729cf0f82346fd615d5c292159c179651159",
+      "id": "config-ue4ss-dune-awakening",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "DuneAwakening/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "DuneAwakening/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "DuneAwakening/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Dune: Awakening",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Far Far West.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "3124540"
+        ]
+      },
+      "hash": "25fd08b8d05be71207be36538b65b1ef81b1b1ac85b217559259d30e856e5f7c",
+      "id": "config-ue4ss-far-far-west",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Far Far West/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Far Far West/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Far Far West",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Fatekeeper.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2186990"
+        ]
+      },
+      "hash": "ff6b27219a310413cf1d355756084fdd6def9b594563f6413a112d2c629736a8",
+      "id": "config-ue4ss-fatekeeper",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Fatekeeper/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Fatekeeper/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Fatekeeper",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Final Fantasy VII Rebirth.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2909400",
+          "1186130",
+          "1186125",
+          "1186112"
+        ]
+      },
+      "hash": "d6a11e6c0d98f05749885fc3e6315e22bd26055e48d4cbc24c79925e589f9088",
+      "id": "config-ue4ss-final-fantasy-vii-rebirth",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Final Fantasy 7 Rebirth/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Final Fantasy 7 Rebirth/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Final Fantasy 7 Rebirth/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Final Fantasy 7 Rebirth/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Final Fantasy VII Rebirth",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Final Fantasy VII Remake Intergrade.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1462040"
+        ],
+        "Xbox": [
+          "9NRQVQ7ZRM7Z"
+        ]
+      },
+      "hash": "692ea2eacda7e426939a3a486e144d3d43b972e956d5fd67d091cc75cce7e3f3",
+      "id": "config-ue4ss-final-fantasy-vii-remake-intergrade",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Final Fantasy 7 Remake/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Final Fantasy 7 Remake/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Final Fantasy 7 Remake/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Final Fantasy 7 Remake/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Final Fantasy VII Remake Intergrade",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Fuser.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "6f8da58694dc4624876024ccc91b1c54"
+        ],
+        "Steam": [
+          "1331440"
+        ]
+      },
+      "hash": "b52cf40ec3c010958e840f3691917c130790714f68eac999315cd7672fdc532a",
+      "id": "config-ue4ss-fuser",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Fuser/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Fuser",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Ghostwire: Tokyo.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "d0083c0713b140709d92ac02b179cbf2"
+        ],
+        "Gog": [
+          "1180670910",
+          "1772404570",
+          "1486490536",
+          "1203320424",
+          "1383417467"
+        ],
+        "Steam": [
+          "1475810",
+          "1702820",
+          "1702821",
+          "1944840",
+          "2650130"
+        ],
+        "Xbox": [
+          "9PKP39CL0C8D"
+        ]
+      },
+      "hash": "9067d1d3bf7cf1949e255e485d2e8f63d306918f54ac7ad37477a37b8a66357d",
+      "id": "config-ue4ss-ghostwire-tokyo",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Ghost Wire Tokyo/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Ghostwire: Tokyo",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Gothic 1 Remake.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Gog": [
+          "1537831577",
+          "1913243335"
+        ],
+        "Steam": [
+          "1297900",
+          "3448280",
+          "2671240"
+        ]
+      },
+      "hash": "45f9bdd86bc9a0f63cb507fed8f0d4e82df3d1fbf58bdfc62039d8097cb30253",
+      "id": "config-ue4ss-gothic-1-remake",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Gothic1Remake/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Gothic1Remake/UE4SS-settings.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Gothic 1 Remake",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Grounded 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2661300",
+          "3784940",
+          "3788090"
+        ],
+        "Xbox": [
+          "9P77PG7DK0W2"
+        ]
+      },
+      "hash": "2153180a9e3a71c976f24a518d1a9941c7c79f36a4581e715afbf448a09d6013",
+      "id": "config-ue4ss-grounded-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Grounded2/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Grounded2/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Grounded 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Grounded.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "962130",
+          "2161390"
+        ],
+        "Xbox": [
+          "9PJTHRNVH62H"
+        ]
+      },
+      "hash": "79618e948a140a95dc81c2d20ab17d775c20d77a1bdb7caf9be7d16e05fbf9f6",
+      "id": "config-ue4ss-grounded",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Grounded/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Grounded/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Grounded/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Grounded",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Halo: Campaign Evolved (Game Pass).",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Xbox": [
+          "9N6J4RNFPKKL"
+        ]
+      },
+      "hash": "aff958152733647dcc976be57236c195caeac578a91251c75358f5658a226332",
+      "id": "config-ue4ss-halo-campaign-evolved-game-pass",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Halo Campaign Evolved/gamepass/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Halo Campaign Evolved/gamepass/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Halo: Campaign Evolved (Game Pass)",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Halo: Campaign Evolved (Steam).",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2806050",
+          "4073600",
+          "4192200",
+          "4485640"
+        ]
+      },
+      "hash": "94f8143622587b47a0bb1e40cf9ffeda7291dc7c99ff3fc2b00e58d8ee3e6ecc",
+      "id": "config-ue4ss-halo-campaign-evolved-steam",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Halo Campaign Evolved/steam/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Halo Campaign Evolved/steam/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Halo: Campaign Evolved (Steam)",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Industria 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "6ab5bea549b9476caa2af8e4ee9a0dd0"
+        ],
+        "Gog": [
+          "2085256842"
+        ],
+        "Steam": [
+          "2154070",
+          "4063300"
+        ]
+      },
+      "hash": "4be76b72cbad12e5e5ed32b35070efb6db81271fadfebbfdc460c1ee49123b17",
+      "id": "config-ue4ss-industria-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "INDUSTRIA2/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "INDUSTRIA2/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Industria 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Kingdom Hearts III.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2552450"
+        ]
+      },
+      "hash": "8a94ffb329a8c7dab70af31d448d8681231e2b8f22520e95c77d3131dd3849d2",
+      "id": "config-ue4ss-kingdom-hearts-iii",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Kingdom Hearts 3/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Kingdom Hearts 3/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Kingdom Hearts 3/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Kingdom Hearts 3/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Kingdom Hearts III",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Lies of P.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1627720",
+          "2325281",
+          "1938420",
+          "2848330"
+        ]
+      },
+      "hash": "cad36b15a96439260cc54236cacf77b60e299d8d51c69554f067f94e1af47c6c",
+      "id": "config-ue4ss-lies-of-p",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Lies of P/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Lies of P/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Lies of P",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Metal Gear Solid Δ: Snake Eater.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2417610",
+          "3364840"
+        ]
+      },
+      "hash": "c444781287934c0cb52a07d5de7e83dc287dec0ae4afeac342c372e2037adf28",
+      "id": "config-ue4ss-metal-gear-solid-snake-eater",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "MetalGearSolidDelta/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "MetalGearSolidDelta/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Metal Gear Solid Δ: Snake Eater",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Mortal Shell II.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2584270",
+          "4711740",
+          "4711720"
+        ]
+      },
+      "hash": "252332176c8f562961774da8b255cc8d4fc24f4a590b89b24facdfbc7773216e",
+      "id": "config-ue4ss-mortal-shell-ii",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "MortalShell2/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "MortalShell2/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Mortal Shell II",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Project Silverfish.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2941710"
+        ]
+      },
+      "hash": "b828d5ed5e5920646c23192011c05e1136cb495f53bfa2f341ad291bc713d355",
+      "id": "config-ue4ss-project-silverfish",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Project Silverfish/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Project Silverfish/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Project Silverfish",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Psychonauts 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Gog": [
+          "1508046796",
+          "1731504234"
+        ],
+        "Steam": [
+          "607080"
+        ],
+        "Xbox": [
+          "9NBR2VXT87SJ"
+        ]
+      },
+      "hash": "ad1fbc3ae0925849011846ac31a4af0c3d6714fa378eeb7625883193bd1d4ef3",
+      "id": "config-ue4ss-psychonauts-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Psychonauts 2/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Psychonauts 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Returnal.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1649240"
+        ]
+      },
+      "hash": "597cce496c6bf7b370f0946f3909d3f30e90eb0ad385a5bfecee47e71b71e537",
+      "id": "config-ue4ss-returnal",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Returnal/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Returnal/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Returnal",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Romeo Is a Dead Man.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "3050900"
+        ]
+      },
+      "hash": "934e88010cfa0dfa5f9882ec60debe0f877e708d988c17776aa28b1cdd7a7230",
+      "id": "config-ue4ss-romeo-is-a-dead-man",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "RomeoIsADeadMan/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "RomeoIsADeadMan/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Romeo Is a Dead Man",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Samson.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "3634520",
+          "4540000",
+          "4540060"
+        ]
+      },
+      "hash": "acaa428cd3066d3c95b33f21b83b3568efa333937f735d8269f82b1da616b375",
+      "id": "config-ue4ss-samson",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Samson/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Samson/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Samson",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Satisfactory.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "b915dfe8dcf74770841c82a4162dc954"
+        ],
+        "Steam": [
+          "526870"
+        ]
+      },
+      "hash": "27db9e0e86e42fb60789f76daae0e53fab5528dc01ce6654d1d59cc6aaa38b78",
+      "id": "config-ue4ss-satisfactory",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Satisfactory/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Satisfactory/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Satisfactory/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Satisfactory/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Satisfactory",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with SCP: 5K.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "872670"
+        ]
+      },
+      "hash": "8acdeaf10719ea44e22f54b8031fc203f7c0837ed808a9752ac2a74de01f3349",
+      "id": "config-ue4ss-scp-5k",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "SCP 5K/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for SCP: 5K",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Silent Hill f.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "4b7caabaef724da78f1ce32772ea1639",
+          "5cc1049c68ce49beaae489c09aac03f4"
+        ],
+        "Gog": [
+          "1901861030",
+          "1763303612",
+          "1662307978"
+        ],
+        "Steam": [
+          "2947440"
+        ]
+      },
+      "hash": "a0762fda5396d3eab3cd5f7e9761c1ad2f958ef08b9a196fb4067ab2c5fc04ae",
+      "id": "config-ue4ss-silent-hill-f",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Silent Hill F/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Silent Hill F/UE4SS-settings.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Silent Hill f",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Silent Hill: Townfall.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Gog": [
+          "1777950599",
+          "1613417652",
+          "1834248788",
+          "1792007056"
+        ],
+        "Steam": [
+          "1636440"
+        ]
+      },
+      "hash": "cb991b2113329b67ab84950b79c018c9b04991d7fefcf4856662cda1b700103e",
+      "id": "config-ue4ss-silent-hill-townfall",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "SilentHillTownfall/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Silent Hill: Townfall",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Species: Unknown.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2747330",
+          "4030870"
+        ]
+      },
+      "hash": "7af3193f1159912b69a05bec0620ff5d71a5b49770ba9fabb15bbcee8be2ce2d",
+      "id": "config-ue4ss-species-unknown",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "SpeciesUnknown/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "SpeciesUnknown/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Species: Unknown",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Split Fiction.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2001120",
+          "3052150",
+          "4110950"
+        ]
+      },
+      "hash": "16c02813d8b25d35cbb124e62b2d5049ba78d8b127927646a8120a9057c6d533",
+      "id": "config-ue4ss-split-fiction",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Split Fiction/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Split Fiction/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Split Fiction/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Split Fiction/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Split Fiction",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with S.T.A.L.K.E.R. 2: Heart of Chornobyl (Game Pass).",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Xbox": [
+          "9N3D6V4N58JR"
+        ]
+      },
+      "hash": "b60f46e15e5070cd74d60f50dab3b7d0b48e048da0f9b5cd7fdfcc45bf21981d",
+      "id": "config-ue4ss-stalker-2-heart-of-chornobyl-game-pass",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Stalker2/gamepass/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Stalker2/gamepass/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Stalker2/gamepass/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for S.T.A.L.K.E.R. 2: Heart of Chornobyl (Game Pass)",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with S.T.A.L.K.E.R. 2: Heart of Chornobyl (Steam).",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1643320"
+        ]
+      },
+      "hash": "7d97051fd48dd31d1e04a2787420ab202759fbf1f0c63e7712591d3eaf57fb9b",
+      "id": "config-ue4ss-stalker-2-heart-of-chornobyl-steam",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Stalker2/steam/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Stalker2/steam/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Stalker2/steam/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for S.T.A.L.K.E.R. 2: Heart of Chornobyl (Steam)",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Star Wars Jedi: Fallen Order.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "90b0009374c14ce18caa3f193aeee861"
+        ],
+        "Steam": [
+          "1172380",
+          "1178730",
+          "1179140",
+          "1179141",
+          "1179142",
+          "1179200",
+          "1192320"
+        ]
+      },
+      "hash": "607af452c521ef29b803a631bff39b4983c996f3b1b0669b33114e2686194759",
+      "id": "config-ue4ss-star-wars-jedi-fallen-order",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Star Wars Jedi Fallen Order/MemberVariableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Star Wars Jedi: Fallen Order",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Star Wars Jedi: Survivor.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1774580"
+        ]
+      },
+      "hash": "f79032eeaa841f61b08a24b8b3e313f9be32397052f17bb5ab23d0dfc4a1793a",
+      "id": "config-ue4ss-star-wars-jedi-survivor",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Star Wars Jedi Survivor/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Star Wars Jedi Survivor/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Star Wars Jedi Survivor/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Star Wars Jedi: Survivor",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Star Wars: Zero Company.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2075800",
+          "3701350"
+        ]
+      },
+      "hash": "29f51a45cc40779147635f6b0ae4701b9e66c5d1eb44af3b23dfec76989b4710",
+      "id": "config-ue4ss-star-wars-zero-company",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "StarWarsZeroCompany/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "StarWarsZeroCompany/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Star Wars: Zero Company",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with StarRupture.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1631270"
+        ]
+      },
+      "hash": "3627c430f85d4de3055e4ec43bc43e531f1bda14dbe7716b790db1b50207f9c5",
+      "id": "config-ue4ss-starrupture",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "StarRupture/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "StarRupture/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for StarRupture",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Blood of Dawnwalker.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Gog": [
+          "1889754300",
+          "1117162862",
+          "1760234784",
+          "2108573629"
+        ],
+        "Steam": [
+          "3751260",
+          "4417550"
+        ]
+      },
+      "hash": "c1c7b68f88e0e2eed3e7f8b621682e5317a8ac575afbb86fdb8316edeca101e4",
+      "id": "config-ue4ss-the-blood-of-dawnwalker",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "TheBloodOfDawnwalker/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "TheBloodOfDawnwalker/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Blood of Dawnwalker",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Outer Worlds 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1449110"
+        ],
+        "Xbox": [
+          "9P8RMKXRML7D"
+        ]
+      },
+      "hash": "f96e83f8aac35763e194850637f36f1d80fa153da8956f665aeef084f69b9a13",
+      "id": "config-ue4ss-the-outer-worlds-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "The Outer Worlds 2/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "The Outer Worlds 2/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Outer Worlds 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Outer Worlds.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "fa16dbd78e2147179dae12e04afa3d95",
+          "fcf496d7382341fcaf3c2b583f116e2c"
+        ],
+        "Gog": [
+          "1242541569",
+          "2139865411",
+          "1745362009",
+          "1413082838",
+          "2085332045",
+          "1986509485",
+          "1719376839"
+        ],
+        "Steam": [
+          "578650",
+          "1425450",
+          "1393110",
+          "1393111",
+          "1920490"
+        ],
+        "Xbox": [
+          "9NG2F1Q062VV"
+        ]
+      },
+      "hash": "1872c97a6c1eb9c38bcf34f0c588a1255857d5eb73ce6c8483f7dd5888e89cb0",
+      "id": "config-ue4ss-the-outer-worlds",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "The Outer Worlds Spacer's Choice/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "The Outer Worlds Spacer's Choice/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "The Outer Worlds Spacer's Choice/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "The Outer Worlds Spacer's Choice/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Outer Worlds",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Pathless.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "5acc7a7675aa4d2786d6bfaad1920b60"
+        ],
+        "Steam": [
+          "1492680"
+        ]
+      },
+      "hash": "1b15063afeff86cc9e426684a00d339c904c70c91e041eeb8d468fa2918f9738",
+      "id": "config-ue4ss-the-pathless",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "The Pathless/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "The Pathless/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "The Pathless/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Pathless",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Quarry.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1577120",
+          "1877110",
+          "1877111",
+          "1891950",
+          "2101870"
+        ]
+      },
+      "hash": "a838377c061bb04afa4ec685db68b6bf1beb656b4be6e14762393818758c5011",
+      "id": "config-ue4ss-the-quarry",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "The Quarry/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "The Quarry/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "The Quarry/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Quarry",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Sinking City 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "ba10966009334ab1b14502b6370c4d0e",
+          "84fc53693e2642c5804c7481e093feb6"
+        ],
+        "Gog": [
+          "1653226562",
+          "1207836582",
+          "1310231644",
+          "1320520340",
+          "1571927298",
+          "2062079148"
+        ],
+        "Steam": [
+          "2825860",
+          "4684710",
+          "4265340",
+          "4265420",
+          "4265460"
+        ]
+      },
+      "hash": "8c9f324361a5c4faefa174cebbe20cfaeb4dc0c9da70181c042575e1fce01cda",
+      "id": "config-ue4ss-the-sinking-city-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "TheSinkingCity2/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Sinking City 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Talos Principle 2.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "77989f91c0224710a88aa4b0f0d1dbfc",
+          "8ea86ba72d304e39954ac0d76b5180ad",
+          "c56f3be550a2436995f6d5f077f25598"
+        ],
+        "Gog": [
+          "2069406260",
+          "1544796469",
+          "1583544229",
+          "1476747546",
+          "1760189681"
+        ],
+        "Steam": [
+          "835960",
+          "2312690",
+          "2676320",
+          "2981410"
+        ],
+        "Xbox": [
+          "9N7P8GVMF6SS"
+        ]
+      },
+      "hash": "04175dbb9b238a7b33c2cfe661f0d4fa41d14dc08f9feed1af7e53b4a956511d",
+      "id": "config-ue4ss-the-talos-principle-2",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "The Talos Principle 2/MemberVariableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Talos Principle 2",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with The Walking Dead: Saints & Sinners.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "916840",
+          "1237830"
+        ]
+      },
+      "hash": "e912b3ad7218cf24226832981077dac21b7ff376608b3ade315f68940d4343b7",
+      "id": "config-ue4ss-the-walking-dead-saints-sinners",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Walking Dead Saints & Sinners/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for The Walking Dead: Saints & Sinners",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Titan Quest II.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Epic": [
+          "3a0b586d9a3f4a0aa96dcc602b23b491"
+        ],
+        "Steam": [
+          "1154030"
+        ]
+      },
+      "hash": "5e61d6be0b9082a345e4cceb01f7f0f95896fcad431cb36de0e87beb85ddd40f",
+      "id": "config-ue4ss-titan-quest-ii",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "TitanQuest2/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "TitanQuest2/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "TitanQuest2/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Titan Quest II",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Tokyo Xtreme Racer.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2634950",
+          "3959440",
+          "3959450",
+          "4781590"
+        ]
+      },
+      "hash": "a9215e98575488bf254e0a05cd5d24638c6f58b5ffa0055d38f4fb0bedec879b",
+      "id": "config-ue4ss-tokyo-xtreme-racer",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Tokyo Xtreme Racer/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Tokyo Xtreme Racer",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with VEIN.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "1857950"
+        ]
+      },
+      "hash": "6b317d6c2a42c1e0e4421a72b4ba0e87ce1c1d9acb10d8f6b690ef1e6b09637c",
+      "id": "config-ue4ss-vein",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+            "source": "Vein/MemberVariableLayout.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+            "source": "Vein/UE4SS-settings.ini"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Vein/UE4SS_Signatures"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+            "source": "Vein/VTableLayout.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS-settings.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/MemberVariableLayout.ini",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/VTableLayout.ini",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for VEIN",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Voidling Bound.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2004680"
+        ]
+      },
+      "hash": "325fc3f808434f656112661cda4faf091c231e2242378822967ba05b0fb38625",
+      "id": "config-ue4ss-voidling-bound",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "VoidlingBound/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Voidling Bound",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
+      "author": "UE4SS-RE",
+      "description": "Game-specific UE4SS settings, layouts and signatures needed to make UE4SS work with Whiskerwood.",
+      "download": {
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
+      },
+      "gameIds": {
+        "Steam": [
+          "2489330"
+        ]
+      },
+      "hash": "a64a654064a10fc2a550a1bf7c839e04eeab0d3b3c3afda488e772d60beb1ff5",
+      "id": "config-ue4ss-whiskerwood",
+      "install": {
+        "dependencyOnly": true,
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+            "source": "Whiskerwood/UE4SS_Signatures"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/UE4SS_Signatures",
+          "type": "Folder"
+        }
+      ],
+      "tags": [
+        "ue4ss-config"
+      ],
+      "title": "UE4SS Config for Whiskerwood",
+      "website": "https://github.com/UE4SS-RE/RE-UE4SS"
+    },
+    {
       "author": "praydog",
       "description": "Recommended UEVR config for Abzû.",
       "download": {
@@ -6232,7 +9133,7 @@
     {
       "architecture": "X64",
       "author": "BrianGilbert",
-      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unity game BepInEx injects (IL2CPP / BepInEx 6).",
+      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs.",
       "download": {
         "id": "v2026.11.27",
         "releaseDate": "2026-11-27T00:31:55Z",
@@ -6240,7 +9141,7 @@
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "dce69e128d2656f467d8722787d5ff903203ebaf02e03ffd0fb5b7eb0889168a",
+      "hash": "0e794e15847820ddc2540c5a5dd3b1b58c0ba61318b2fe184098e6eef1a8dc9a",
       "id": "ogs-bepinex-il2cpp",
       "install": {
         "extract": [
@@ -6273,14 +9174,14 @@
       "tags": [
         "ogs"
       ],
-      "title": "OGS Telemetry (BepInEx)",
+      "title": "OGS Telemetry",
       "unityBackend": "Il2Cpp",
       "website": "https://github.com/BrianGilbert/bepinex-ogs-ts"
     },
     {
       "architecture": "X64",
       "author": "BrianGilbert",
-      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unity game BepInEx injects (Mono / BepInEx 5).",
+      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs.",
       "download": {
         "id": "v2026.11.27",
         "releaseDate": "2026-11-27T00:31:55Z",
@@ -6288,7 +9189,7 @@
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "8134cce293b28ab4d039d8b55c454b4988e7e3f57fb66d21291104f5161e5a49",
+      "hash": "b77b68b420fc519fe5a3606d9164c35577b14e0217333b99ce8dd10452206752",
       "id": "ogs-bepinex-mono",
       "install": {
         "extract": [
@@ -6321,14 +9222,14 @@
       "tags": [
         "ogs"
       ],
-      "title": "OGS Telemetry (BepInEx)",
+      "title": "OGS Telemetry",
       "unityBackend": "Mono",
       "website": "https://github.com/BrianGilbert/bepinex-ogs-ts"
     },
     {
       "architecture": "X64",
       "author": "BrianGilbert",
-      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UE4SS injects. Requires UE4SS experimental (the runtime Rai Pal installs).",
+      "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UE4SS injects.",
       "download": {
         "id": "v2026.11.27",
         "releaseDate": "2026-11-27T00:32:42Z",
@@ -6336,7 +9237,7 @@
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "9bcacb702bf74de17b06008132ab775eb30f54d5422ce85fb7ada53d1a1803cc",
+      "hash": "2c75321bc88d1cee014c7b449341094be2edc4f3f74879ed7c31a3ca2d88c97c",
       "id": "ogs-ue4ss",
       "install": {
         "extract": [
@@ -8384,7 +11285,7 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip"
       },
       "engine": "Unreal",
-      "hash": "2f8cc3302fb8b8b597d617f47735ca7d6503778bd0ec00f4fe1cb8739e4ab3b0",
+      "hash": "ed04a46a6857ee825309cd83ef43df60c743a5dcc0556ca78fad6276b0979b5a",
       "id": "ue4ss",
       "install": {
         "extract": [
@@ -8460,6 +11361,11 @@
           }
         ]
       },
+      "optionalDependencies": [
+        {
+          "tag": "ue4ss-config"
+        }
+      ],
       "paths": [
         {
           "path": "{{GameInstalledModsPath}}/ue4ss",
@@ -9531,6 +12437,10 @@
     "ue4ss": {
       "description": "Scripting and modding framework for Unreal Engine games.",
       "title": "UE4SS"
+    },
+    "ue4ss-config": {
+      "description": "Recommended UE4SS config for a specific game.",
+      "title": "UE4SS Config"
     },
     "uevr": {
       "description": "Universal VR mod for Unreal Engine games",

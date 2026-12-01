@@ -57,6 +57,10 @@ export const tags = {
 		title: "UEVR Config",
 		description: "Recommended UEVR config for a specific game.",
 	},
+	"ue4ss-config": {
+		title: "UE4SS Config",
+		description: "Recommended UE4SS config for a specific game.",
+	},
 	"unity-config-manager": {
 		title: "Unity Config Manager",
 		description: "In-game UI for changing BepInEx mod settings.",

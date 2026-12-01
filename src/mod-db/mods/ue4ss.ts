@@ -26,6 +26,7 @@ export default defineMod("ue4ss", async () => {
 		author: "UE4SS-RE",
 		website: "https://github.com/UE4SS-RE/RE-UE4SS",
 		description: "Scripting and modding framework for Unreal Engine games.",
+		optionalDependencies: [{ tag: "ue4ss-config" }],
 		download,
 		install: {
 			installKind: "PerGame",
