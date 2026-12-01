@@ -6974,9 +6974,9 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.5.0",
-        "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-godot-3.zip"
+        "id": "v0.6.0",
+        "releaseDate": "2026-12-01T17:42:03Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "8e21ac9a3c657b7202a8bdfce6c189b0fd75d96b6322fd61e0813e1f8798781c",
+      "hash": "363d71b61781aabd57253ade5aba3422c591ddc44527bbe4a9fc757b82291be6",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7019,9 +7019,9 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.5.0",
-        "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-godot-4.zip"
+        "id": "v0.6.0",
+        "releaseDate": "2026-12-01T17:42:03Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -7029,7 +7029,7 @@
           "major": 4
         }
       },
-      "hash": "0593b39a25bf66fe776b53713702124f5f310b3f4ad850a02a07bedd7c72afc3",
+      "hash": "a722dc7dededd1d93e7cfca020f5516bd74d95da7028e5387be130b02bce9893",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7061,12 +7061,12 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.5.0",
-        "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-il2cpp.zip"
+        "id": "v0.6.0",
+        "releaseDate": "2026-12-01T17:42:03Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "a136382c021fcca0e95a7319dc07669df19f259b6cda3c087009014b5fe9d983",
+      "hash": "d783319bbf59f17a4e46bae5b998528a7aca8afe11729c609cb0ae67be393ffa",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7112,12 +7112,12 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.5.0",
-        "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-mono.zip"
+        "id": "v0.6.0",
+        "releaseDate": "2026-12-01T17:42:03Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "6fc8b626518dae1f4a6b6a01664e1b3a6663c228d8dc1cb6c896e405515888c4",
+      "hash": "1d43778d7f1e6db624f835db65e9aa642979c0d11297f08e5afe643feebf80d7",
       "id": "everyone-mono",
       "install": {
         "extract": [
