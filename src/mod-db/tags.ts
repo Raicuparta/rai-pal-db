@@ -27,7 +27,6 @@ export const tags = {
 	"everyone-players": {
 		title: "Everyone Players",
 		description: "Games with active Everyone players.",
-		filterable: true,
 		dynamic: {
 			url: "https://everyone-status.raicuparta.com/sessions",
 			perHour: 60,

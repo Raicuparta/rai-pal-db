@@ -12622,7 +12622,6 @@
         "perHour": 60,
         "url": "https://everyone-status.raicuparta.com/sessions"
       },
-      "filterable": true,
       "title": "Everyone Players"
     },
     "game-specific-vr": {
