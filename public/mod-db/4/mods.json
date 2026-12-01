@@ -8379,11 +8379,12 @@
       "author": "UE4SS-RE",
       "description": "Scripting and modding framework for Unreal Engine games.",
       "download": {
-        "id": "v3.0.1-1208",
-        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/UE4SS_v3.0.1-1208-g6f8dc3cc.zip"
+        "id": "v4.0.0",
+        "releaseDate": "2026-11-12T01:50:16Z",
+        "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip"
       },
       "engine": "Unreal",
-      "hash": "3a69d5117e605a9c1beaaa8990b2ee0fef29eb963695bffb0aef148d80e8fb27",
+      "hash": "2f8cc3302fb8b8b597d617f47735ca7d6503778bd0ec00f4fe1cb8739e4ab3b0",
       "id": "ue4ss",
       "install": {
         "extract": [
@@ -8434,10 +8435,6 @@
           {
             "destination": "{{GameInstalledModsPath}}/ue4ss/Mods/SplitScreenMod",
             "source": "ue4ss/Mods/SplitScreenMod"
-          },
-          {
-            "destination": "{{GameInstalledModsPath}}/ue4ss/Mods/mods.json",
-            "source": "ue4ss/Mods/mods.json"
           },
           {
             "destination": "{{GameInstalledModsPath}}/ue4ss/Mods/mods.txt",

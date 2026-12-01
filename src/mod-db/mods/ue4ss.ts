@@ -1,4 +1,4 @@
-import { createOctokit } from "../helpers/github.ts";
+import { getLatestFromGitHub } from "../helpers/github.ts";
 import { zipFolderExtractEntries } from "../helpers/zip.ts";
 import type { ModDownload } from "../mod.ts";
 import { defineMod } from "../mod.ts";
@@ -6,57 +6,18 @@ import { token } from "../replacement-tokens.ts";
 
 export default defineMod("ue4ss", async () => {
 	const ue4ssFolder = `${token.GameInstalledModsPath}/ue4ss`;
-	const octokit = createOctokit();
-	const VERSION_PATTERN = /^UE4SS_(v[\d.]+\-\d+)[\-\w]*\.zip$/;
 
-	async function getLatestUe4ss(): Promise<ModDownload> {
-		const response = await octokit.rest.repos.getReleaseByTag({
+	const { download } = await getLatestFromGitHub(
+		{
 			owner: "UE4SS-RE",
 			repo: "RE-UE4SS",
-			tag: "experimental",
-		});
-
-		const gitHubRelease = response.data;
-
-		if (!gitHubRelease.assets || gitHubRelease.assets.length === 0) {
-			throw new Error("No assets found for UE4SS experimental release");
-		}
-
-		let latest: {
-			version: string;
-			timestamp: number;
-			downloadUrl: string;
-		} | null = null;
-
-		for (const asset of gitHubRelease.assets) {
-			const match = asset.name.match(VERSION_PATTERN);
-			if (!match) {
-				continue;
-			}
-
-			const version = match[1];
-			const timestamp = new Date(asset.updated_at).getTime();
-
-			if (!latest || timestamp > latest.timestamp) {
-				latest = {
-					version,
-					timestamp,
-					downloadUrl: asset.browser_download_url,
-				};
-			}
-		}
-
-		if (!latest) {
-			throw new Error("No matching UE4SS release assets found");
-		}
-
-		return {
-			id: latest.version,
-			url: latest.downloadUrl,
-		};
-	}
-
-	const download = await getLatestUe4ss();
+		},
+		{
+			download: (assetName) => {
+				return assetName.startsWith("UE4SS_v");
+			},
+		},
+	);
 
 	return {
 		tags: ["ue4ss"],
