@@ -22,7 +22,7 @@ export default defineMod("ogs-ue4ss", async () => {
 		author: "BrianGilbert",
 		website: `https://github.com/BrianGilbert/${repo}`,
 		description:
-			"Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UE4SS injects. Requires UE4SS experimental (the runtime Rai Pal installs).",
+			"Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UE4SS injects.",
 		download: ue4ss,
 		engine: "Unreal",
 		architecture: "X64",

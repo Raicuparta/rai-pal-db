@@ -20,11 +20,11 @@ export default defineMod("ogs-bepinex-mono", async () => {
 		...base.base,
 		unityBackend: "Mono",
 		tags: ["ogs"],
-		title: "OGS Telemetry (BepInEx)",
+		title: "OGS Telemetry",
 		author: "BrianGilbert",
 		website: `https://github.com/BrianGilbert/${repo}`,
 		description:
-			"Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unity game BepInEx injects (Mono / BepInEx 5).",
+			"Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs.",
 		download: bepinex,
 		architecture: "X64",
 		gameOs: "Windows",
