@@ -3,7 +3,7 @@ import { bepinexConfigPath } from "./bepinex-paths.ts";
 import { configDownload, type ConfigModOptions } from "./config-database.ts";
 
 export const everyoneBase = {
-	tags: ["everyone"],
+	tags: ["everyone", "everyone-players"],
 	title: "Everyone",
 	author: "Raicuparta",
 	website: "https://github.com/Raicuparta/everyone-client",

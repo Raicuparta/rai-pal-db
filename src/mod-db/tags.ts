@@ -2,6 +2,10 @@ interface Tag {
 	title: string;
 	description: string;
 	filterable?: boolean;
+	dynamic?: {
+		url: string;
+		perHour: number;
+	};
 }
 
 export const tags = {
@@ -19,6 +23,15 @@ export const tags = {
 		title: "Everyone",
 		description: "Adds multiplayerish features.",
 		filterable: true,
+	},
+	"everyone-players": {
+		title: "Everyone Players",
+		description: "Games with active Everyone players.",
+		filterable: true,
+		dynamic: {
+			url: "https://everyone-status.raicuparta.com/sessions",
+			perHour: 60,
+		},
 	},
 	bepinex: {
 		title: "BepInEx",

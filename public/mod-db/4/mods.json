@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "8e21ac9a3c657b7202a8bdfce6c189b0fd75d96b6322fd61e0813e1f8798781c",
+      "hash": "5f13535474e8eab173ef641167bbf0fc47859c0a8817dd889d2bc509e183933a",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7010,7 +7010,8 @@
         }
       ],
       "tags": [
-        "everyone"
+        "everyone",
+        "everyone-players"
       ],
       "title": "Everyone",
       "website": "https://github.com/Raicuparta/everyone-client"
@@ -7029,7 +7030,7 @@
           "major": 4
         }
       },
-      "hash": "0593b39a25bf66fe776b53713702124f5f310b3f4ad850a02a07bedd7c72afc3",
+      "hash": "003af88fd0d8b34df484904ce1fc39698fcafa619ae3a6c099b725f2077f93e0",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7052,7 +7053,8 @@
         }
       ],
       "tags": [
-        "everyone"
+        "everyone",
+        "everyone-players"
       ],
       "title": "Everyone",
       "website": "https://github.com/Raicuparta/everyone-client"
@@ -7066,7 +7068,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "a136382c021fcca0e95a7319dc07669df19f259b6cda3c087009014b5fe9d983",
+      "hash": "a23b871c06bbfc9a05f45c9771460f58eb9dcc7ca328f276bb7854c364fb7657",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7102,7 +7104,8 @@
         }
       ],
       "tags": [
-        "everyone"
+        "everyone",
+        "everyone-players"
       ],
       "title": "Everyone",
       "unityBackend": "Il2Cpp",
@@ -7117,7 +7120,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "6fc8b626518dae1f4a6b6a01664e1b3a6663c228d8dc1cb6c896e405515888c4",
+      "hash": "ff5f8b7a9edad293d61af5306638e0e46d667950106fec190fd0a31c0319bd7b",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7153,7 +7156,8 @@
         }
       ],
       "tags": [
-        "everyone"
+        "everyone",
+        "everyone-players"
       ],
       "title": "Everyone",
       "unityBackend": "Mono",
@@ -7168,7 +7172,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "5340f48119e0ac0c17e3adbd3153c83c8105478908ceeb08e51e1d02a15d2514",
+      "hash": "13e7490455db0506631623cbdddf17b3f0723749aa557fd3fec91a9ccd345844",
       "id": "everyone-ue",
       "install": {
         "extract": [
@@ -7197,7 +7201,8 @@
         }
       ],
       "tags": [
-        "everyone"
+        "everyone",
+        "everyone-players"
       ],
       "title": "Everyone",
       "website": "https://github.com/Raicuparta/everyone-client"
@@ -12610,6 +12615,15 @@
     "everyone-config": {
       "description": "Recommended Everyone config for a specific game.",
       "title": "Everyone Config"
+    },
+    "everyone-players": {
+      "description": "Games with active Everyone players.",
+      "dynamic": {
+        "perHour": 60,
+        "url": "https://everyone-status.raicuparta.com/sessions"
+      },
+      "filterable": true,
+      "title": "Everyone Players"
     },
     "game-specific-vr": {
       "description": "Mods made for specific games",
