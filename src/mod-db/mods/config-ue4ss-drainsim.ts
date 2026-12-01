@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-drainsim", () =>
 		configFolder: "Drainsim",
 		gameIds: {
 			Steam: ["2963800", "4075050", "4188470"],
+			NormalizedTitle: ["drainsim"],
 		},
 	}),
 );

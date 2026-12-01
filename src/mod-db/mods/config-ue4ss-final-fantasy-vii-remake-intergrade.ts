@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-final-fantasy-vii-remake-intergrade", () 
 		gameIds: {
 			Steam: ["1462040"],
 			Xbox: ["9NRQVQ7ZRM7Z"],
+			NormalizedTitle: ["finalfantasyviiremakeintergrade"],
 		},
 	}),
 );

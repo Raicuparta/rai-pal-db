@@ -2919,6 +2919,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "abioticfactor"
+        ],
         "Steam": [
           "427410",
           "3018120",
@@ -2929,7 +2932,7 @@
           "9P4NV23Q6QC2"
         ]
       },
-      "hash": "76bdf26e8045d53a23359989cec2b7f1688ec4f07cef4fea92cb33f68e77f52e",
+      "hash": "87a9967f7b30c32b1f9629cdb9ef54c38e069d2fe8d07987f3294da4096af640",
       "id": "config-ue4ss-abiotic-factor",
       "install": {
         "dependencyOnly": true,
@@ -2970,6 +2973,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "atomicheart"
+        ],
         "Steam": [
           "668580",
           "2214820",
@@ -2982,7 +2988,7 @@
           "2214824"
         ]
       },
-      "hash": "6d836f7f23accd772cfc2c7ea1c3af7f525175947f885fb0ce91ffaec22fcf12",
+      "hash": "2e97f77609dd3396e56bd54bb532611199f9bfe4f84e49d4067627bd9938408e",
       "id": "config-ue4ss-atomic-heart",
       "install": {
         "dependencyOnly": true,
@@ -3023,6 +3029,10 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "avowed",
+          "avowedstandardedition"
+        ],
         "Steam": [
           "2457220"
         ],
@@ -3030,7 +3040,7 @@
           "9MSVPJCHHRPR"
         ]
       },
-      "hash": "34f62c6a40a11b13f4bb3039c4524ce6b80c23b227caf7e5423850d1a2b1332d",
+      "hash": "3ccc677ef6f010d97c0f6de8ded41fff2a72388649cc32e4955a845de5ebcae4",
       "id": "config-ue4ss-avowed",
       "install": {
         "dependencyOnly": true,
@@ -3083,7 +3093,15 @@
           "a3a81029d0a947bfb81055b9eda2c1ff",
           "4711fc03ba854459a0a14865e4169b21",
           "4759142cd1f844f1960cb09ea6d3cd45",
-          "f0edfab4917c4fcf90e78d93c6c51445"
+          "f0edfab4917c4fcf90e78d93c6c51445",
+          "f53c5471fd0e47619e72b6d21a527abe",
+          "3f390b9040be445d9ff5aa6bbcfc5cf3"
+        ],
+        "NormalizedTitle": [
+          "blackmythwukong",
+          "blackmythwukongdeluxeeditionupgradeseasonpassaudience",
+          "blackmythwukongdeluxeeditioneditionaudience",
+          "blackmythwukongdeluxeeditionupgrade"
         ],
         "Steam": [
           "2358720",
@@ -3091,7 +3109,7 @@
           "3132990"
         ]
       },
-      "hash": "7ddfa66d9101b991dc61dcab7c63a3681d0e7bfa26bef2a2ffc3d6e1fb8a7d27",
+      "hash": "a36e16b17648b565f07365970eb2f8b8ea252f4f3b0adc9f7ead50629f7a33ad",
       "id": "config-ue4ss-black-myth-wukong",
       "install": {
         "dependencyOnly": true,
@@ -3135,7 +3153,13 @@
         "Epic": [
           "5cf86732e2744fec98a1c8a077d9f3a8",
           "1740410901da40578aa96d5e856bc1c6",
-          "c204662afac64acd8a2117590be477da"
+          "c204662afac64acd8a2117590be477da",
+          "Catnip"
+        ],
+        "NormalizedTitle": [
+          "borderlands3",
+          "borderlands3deluxeeditionaudience",
+          "borderlands3standardeditionaudience"
         ],
         "Steam": [
           "397540",
@@ -3154,7 +3178,7 @@
           "1256890"
         ]
       },
-      "hash": "9772b70f888ff61b1a08442a31ae840e3ec2dd751e0bc5ca0b2566193c67196b",
+      "hash": "9c901d471c0a103fbd0e02d0b87a106eafba9fb94e01205f2dfd41a646b5b718",
       "id": "config-ue4ss-borderlands-3",
       "install": {
         "dependencyOnly": true,
@@ -3197,13 +3221,19 @@
       "gameIds": {
         "Epic": [
           "9506c92959b746f5b368510eefcc32ca",
-          "58f6418842a842bfb0a01ef135ae464a"
+          "58f6418842a842bfb0a01ef135ae464a",
+          "a767a15fafc74c569ffa6ab759a7eae9",
+          "8efabb9c553b4a43a7ec95d452307429"
+        ],
+        "NormalizedTitle": [
+          "conanexiles",
+          "conanexilesdedicatedserver"
         ],
         "Steam": [
           "440900"
         ]
       },
-      "hash": "ee443979b3b5067721efccdf4226a966d20bd91a7b15c055f63e23d0e1d4ae8e",
+      "hash": "0c4c8773bb5f81d757032c0840cf2f877daec9fda529d545df770735caa31a6f",
       "id": "config-ue4ss-conan-exiles",
       "install": {
         "dependencyOnly": true,
@@ -3244,11 +3274,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "crashbandicoot4itsabouttime"
+        ],
         "Steam": [
           "1378990"
         ]
       },
-      "hash": "e3fe214afdd738de4909df83c702ec757dbf03670919972029c333e2f6029f89",
+      "hash": "8731990081a9c284320f6c4dfe3caa23cd68afa88d18680c73b5909c67de933e",
       "id": "config-ue4ss-crash-bandicoot-4-its-about-time",
       "install": {
         "dependencyOnly": true,
@@ -3297,6 +3330,9 @@
           "1846917175",
           "2090461456"
         ],
+        "NormalizedTitle": [
+          "cthulhuthecosmicabyss"
+        ],
         "Steam": [
           "2760560",
           "4277070",
@@ -3306,7 +3342,7 @@
           "4339020"
         ]
       },
-      "hash": "270564f6093696471133257a004e1a9ee3a2ba97b7261a1883b6dae2170a803f",
+      "hash": "3e18fdeefcf42d175316bb54162c82d421dc17179bae7a78fc066b17a3f25668",
       "id": "config-ue4ss-cthulhu-the-cosmic-abyss",
       "install": {
         "dependencyOnly": true,
@@ -3347,13 +3383,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "deadlydaysroadtrip"
+        ],
         "Steam": [
           "3026450",
           "3883820",
           "3883810"
         ]
       },
-      "hash": "52277c4b30c2494e5ec126c0eb0f67b1d58bbcf4d91e6a04903c7b295a5a9039",
+      "hash": "8f0222dda0f88e5c2599b54edb17174d305f88eae34cfbc9b4b77a40a1641d22",
       "id": "config-ue4ss-deadly-days-roadtrip",
       "install": {
         "dependencyOnly": true,
@@ -3394,13 +3433,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "drainsim"
+        ],
         "Steam": [
           "2963800",
           "4075050",
           "4188470"
         ]
       },
-      "hash": "f5230ef52bb01a8df8f6bb3c2dd6819173a811467f7c6a424c87738a379b29f7",
+      "hash": "9ab64d889a5d30fcf655ca697db85a2c52d83e4816b8235a7b12ad740aa2200f",
       "id": "config-ue4ss-drainsim",
       "install": {
         "dependencyOnly": true,
@@ -3441,6 +3483,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "duneawakening"
+        ],
         "Steam": [
           "1172710",
           "3596810",
@@ -3454,7 +3499,7 @@
           "9PJ6FV3130QZ"
         ]
       },
-      "hash": "b0f16b8e8aa349ee49191c740d25729cf0f82346fd615d5c292159c179651159",
+      "hash": "d47cee61de7c03e6773dfcfc9dc542cfe766f2ad4dabd05f013c95829be5de5e",
       "id": "config-ue4ss-dune-awakening",
       "install": {
         "dependencyOnly": true,
@@ -3503,11 +3548,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "farfarwest"
+        ],
         "Steam": [
           "3124540"
         ]
       },
-      "hash": "25fd08b8d05be71207be36538b65b1ef81b1b1ac85b217559259d30e856e5f7c",
+      "hash": "7ce0f4a2fe311121087476f626b691a4a890d70675c9e06352dd3a1362beb772",
       "id": "config-ue4ss-far-far-west",
       "install": {
         "dependencyOnly": true,
@@ -3548,11 +3596,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "fatekeeper"
+        ],
         "Steam": [
           "2186990"
         ]
       },
-      "hash": "ff6b27219a310413cf1d355756084fdd6def9b594563f6413a112d2c629736a8",
+      "hash": "5aa0a3546aa818a4016555e3368be175b8214958225109ad34e8090c688e2d42",
       "id": "config-ue4ss-fatekeeper",
       "install": {
         "dependencyOnly": true,
@@ -3593,6 +3644,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "finalfantasyviirebirth"
+        ],
         "Steam": [
           "2909400",
           "1186130",
@@ -3600,7 +3654,7 @@
           "1186112"
         ]
       },
-      "hash": "d6a11e6c0d98f05749885fc3e6315e22bd26055e48d4cbc24c79925e589f9088",
+      "hash": "de165fdd7abeed437338e744cb0ec42db0a8bef46e26eb54c51481ee486b272f",
       "id": "config-ue4ss-final-fantasy-vii-rebirth",
       "install": {
         "dependencyOnly": true,
@@ -3657,6 +3711,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "finalfantasyviiremakeintergrade"
+        ],
         "Steam": [
           "1462040"
         ],
@@ -3664,7 +3721,7 @@
           "9NRQVQ7ZRM7Z"
         ]
       },
-      "hash": "692ea2eacda7e426939a3a486e144d3d43b972e956d5fd67d091cc75cce7e3f3",
+      "hash": "081833c9f77ae86552fdcc85d740704ac501ad87b3a619d84a6d86ec1545f589",
       "id": "config-ue4ss-final-fantasy-vii-remake-intergrade",
       "install": {
         "dependencyOnly": true,
@@ -3722,13 +3779,17 @@
       },
       "gameIds": {
         "Epic": [
-          "6f8da58694dc4624876024ccc91b1c54"
+          "6f8da58694dc4624876024ccc91b1c54",
+          "2939f4752d4b4ace95a8e1b16e79d3f5"
+        ],
+        "NormalizedTitle": [
+          "fuser"
         ],
         "Steam": [
           "1331440"
         ]
       },
-      "hash": "b52cf40ec3c010958e840f3691917c130790714f68eac999315cd7672fdc532a",
+      "hash": "0cf776dc9728c8ea74a09c99d955b9de629890b1f99f931a0b9120764e612ef6",
       "id": "config-ue4ss-fuser",
       "install": {
         "dependencyOnly": true,
@@ -3762,7 +3823,8 @@
       },
       "gameIds": {
         "Epic": [
-          "d0083c0713b140709d92ac02b179cbf2"
+          "d0083c0713b140709d92ac02b179cbf2",
+          "007ff8f4e30845a687e66aa77eb3e965"
         ],
         "Gog": [
           "1180670910",
@@ -3770,6 +3832,9 @@
           "1486490536",
           "1203320424",
           "1383417467"
+        ],
+        "NormalizedTitle": [
+          "ghostwiretokyo"
         ],
         "Steam": [
           "1475810",
@@ -3782,7 +3847,7 @@
           "9PKP39CL0C8D"
         ]
       },
-      "hash": "9067d1d3bf7cf1949e255e485d2e8f63d306918f54ac7ad37477a37b8a66357d",
+      "hash": "88c775bc5c347f13fb778f4693a0a37cf20dfd41de89c4a6a54f82316e95d997",
       "id": "config-ue4ss-ghostwire-tokyo",
       "install": {
         "dependencyOnly": true,
@@ -3819,13 +3884,16 @@
           "1537831577",
           "1913243335"
         ],
+        "NormalizedTitle": [
+          "gothic1remake"
+        ],
         "Steam": [
           "1297900",
           "3448280",
           "2671240"
         ]
       },
-      "hash": "45f9bdd86bc9a0f63cb507fed8f0d4e82df3d1fbf58bdfc62039d8097cb30253",
+      "hash": "5da06ccf46474f776bd96fde6ff18c8bcdd47a46a0d365f257f785aafd0fe651",
       "id": "config-ue4ss-gothic-1-remake",
       "install": {
         "dependencyOnly": true,
@@ -3866,6 +3934,10 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "grounded2",
+          "grounded2gamepreview"
+        ],
         "Steam": [
           "2661300",
           "3784940",
@@ -3875,7 +3947,7 @@
           "9P77PG7DK0W2"
         ]
       },
-      "hash": "2153180a9e3a71c976f24a518d1a9941c7c79f36a4581e715afbf448a09d6013",
+      "hash": "796022e6b05a506ac1a0137654ea73e3697f91e6d9e1a06b62c2b72122906e13",
       "id": "config-ue4ss-grounded-2",
       "install": {
         "dependencyOnly": true,
@@ -3916,6 +3988,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "grounded"
+        ],
         "Steam": [
           "962130",
           "2161390"
@@ -3924,7 +3999,7 @@
           "9PJTHRNVH62H"
         ]
       },
-      "hash": "79618e948a140a95dc81c2d20ab17d775c20d77a1bdb7caf9be7d16e05fbf9f6",
+      "hash": "c8c5c4961d4ca9f36744bb28ac5a12d9f00758e66f8996bba004a7fcb5726cd1",
       "id": "config-ue4ss-grounded",
       "install": {
         "dependencyOnly": true,
@@ -4067,17 +4142,21 @@
       },
       "gameIds": {
         "Epic": [
-          "6ab5bea549b9476caa2af8e4ee9a0dd0"
+          "6ab5bea549b9476caa2af8e4ee9a0dd0",
+          "6dd00fe0955d4ea2ae2ef83cfd4e5f89"
         ],
         "Gog": [
           "2085256842"
+        ],
+        "NormalizedTitle": [
+          "industria2"
         ],
         "Steam": [
           "2154070",
           "4063300"
         ]
       },
-      "hash": "4be76b72cbad12e5e5ed32b35070efb6db81271fadfebbfdc460c1ee49123b17",
+      "hash": "d4bdfc7d2dc162b9cbaf2f1f66723bffa1a4f361f9ffe34dcb1bfccc8ac2b72f",
       "id": "config-ue4ss-industria-2",
       "install": {
         "dependencyOnly": true,
@@ -4118,11 +4197,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "kingdomheartsiii"
+        ],
         "Steam": [
           "2552450"
         ]
       },
-      "hash": "8a94ffb329a8c7dab70af31d448d8681231e2b8f22520e95c77d3131dd3849d2",
+      "hash": "3e2b802d4ebfbe08b3aeb7a2931d56aac040b91bd96303c4b32c6b99f59a5a03",
       "id": "config-ue4ss-kingdom-hearts-iii",
       "install": {
         "dependencyOnly": true,
@@ -4179,6 +4261,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "liesofp"
+        ],
         "Steam": [
           "1627720",
           "2325281",
@@ -4186,7 +4271,7 @@
           "2848330"
         ]
       },
-      "hash": "cad36b15a96439260cc54236cacf77b60e299d8d51c69554f067f94e1af47c6c",
+      "hash": "ebcfa23a6512b27795fecd43731e9a54c56c00d3f305dab7a42f59759025a5c2",
       "id": "config-ue4ss-lies-of-p",
       "install": {
         "dependencyOnly": true,
@@ -4227,12 +4312,15 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "metalgearsolidδsnakeeater"
+        ],
         "Steam": [
           "2417610",
           "3364840"
         ]
       },
-      "hash": "c444781287934c0cb52a07d5de7e83dc287dec0ae4afeac342c372e2037adf28",
+      "hash": "3d61dfe745306654b49dcee0cb1768a233dde7682d9c0c017b7f0cc1969c3798",
       "id": "config-ue4ss-metal-gear-solid-snake-eater",
       "install": {
         "dependencyOnly": true,
@@ -4273,13 +4361,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "mortalshellii"
+        ],
         "Steam": [
           "2584270",
           "4711740",
           "4711720"
         ]
       },
-      "hash": "252332176c8f562961774da8b255cc8d4fc24f4a590b89b24facdfbc7773216e",
+      "hash": "3fbdfeac0715d0eb33904ae9448d4836ef66a0d5d5b1fb387cc0f6df94ae9e5b",
       "id": "config-ue4ss-mortal-shell-ii",
       "install": {
         "dependencyOnly": true,
@@ -4320,11 +4411,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "projectsilverfish"
+        ],
         "Steam": [
           "2941710"
         ]
       },
-      "hash": "b828d5ed5e5920646c23192011c05e1136cb495f53bfa2f341ad291bc713d355",
+      "hash": "9b4b1cf8ed92274fdcd22f238e9f7b7fd11c451d68598b17c8589117ba1a74c1",
       "id": "config-ue4ss-project-silverfish",
       "install": {
         "dependencyOnly": true,
@@ -4369,6 +4463,9 @@
           "1508046796",
           "1731504234"
         ],
+        "NormalizedTitle": [
+          "psychonauts2"
+        ],
         "Steam": [
           "607080"
         ],
@@ -4376,7 +4473,7 @@
           "9NBR2VXT87SJ"
         ]
       },
-      "hash": "ad1fbc3ae0925849011846ac31a4af0c3d6714fa378eeb7625883193bd1d4ef3",
+      "hash": "e98f7147fbfed6e02ed005334bb1eb06179d2098281e27b8290d61ab91978fdc",
       "id": "config-ue4ss-psychonauts-2",
       "install": {
         "dependencyOnly": true,
@@ -4409,11 +4506,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "returnal"
+        ],
         "Steam": [
           "1649240"
         ]
       },
-      "hash": "597cce496c6bf7b370f0946f3909d3f30e90eb0ad385a5bfecee47e71b71e537",
+      "hash": "2fe559163827f2c2f33d58e0e6b62118d10f9a2c50c64fedc1b82379fc5aff65",
       "id": "config-ue4ss-returnal",
       "install": {
         "dependencyOnly": true,
@@ -4454,11 +4554,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "romeoisadeadman"
+        ],
         "Steam": [
           "3050900"
         ]
       },
-      "hash": "934e88010cfa0dfa5f9882ec60debe0f877e708d988c17776aa28b1cdd7a7230",
+      "hash": "ddd7211a8b2c467bd1f88dcb4b279ab522d618ca6725c57e250ffa83b8be84ab",
       "id": "config-ue4ss-romeo-is-a-dead-man",
       "install": {
         "dependencyOnly": true,
@@ -4499,13 +4602,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "samson"
+        ],
         "Steam": [
           "3634520",
           "4540000",
           "4540060"
         ]
       },
-      "hash": "acaa428cd3066d3c95b33f21b83b3568efa333937f735d8269f82b1da616b375",
+      "hash": "24af7482c63a317ff783cc3a86cfec28a1024e6f258021e168b74cf6f312b7f7",
       "id": "config-ue4ss-samson",
       "install": {
         "dependencyOnly": true,
@@ -4547,13 +4653,17 @@
       },
       "gameIds": {
         "Epic": [
-          "b915dfe8dcf74770841c82a4162dc954"
+          "b915dfe8dcf74770841c82a4162dc954",
+          "CrabEA"
+        ],
+        "NormalizedTitle": [
+          "satisfactory"
         ],
         "Steam": [
           "526870"
         ]
       },
-      "hash": "27db9e0e86e42fb60789f76daae0e53fab5528dc01ce6654d1d59cc6aaa38b78",
+      "hash": "50c689316ae2145e928c3355db0f6a5555cace724ef4bdead52f9b2cca2def1e",
       "id": "config-ue4ss-satisfactory",
       "install": {
         "dependencyOnly": true,
@@ -4610,11 +4720,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "scp5k"
+        ],
         "Steam": [
           "872670"
         ]
       },
-      "hash": "8acdeaf10719ea44e22f54b8031fc203f7c0837ed808a9752ac2a74de01f3349",
+      "hash": "a58c55207e1cef93887bc0e70355e8d984349c79f5fab8d13682db1eadf1d533",
       "id": "config-ue4ss-scp-5k",
       "install": {
         "dependencyOnly": true,
@@ -4649,18 +4762,24 @@
       "gameIds": {
         "Epic": [
           "4b7caabaef724da78f1ce32772ea1639",
-          "5cc1049c68ce49beaae489c09aac03f4"
+          "5cc1049c68ce49beaae489c09aac03f4",
+          "dc2af50022074452a20293a88da9940f",
+          "baf6b1ea04a84fb58411bff61b343b11"
         ],
         "Gog": [
           "1901861030",
           "1763303612",
           "1662307978"
         ],
+        "NormalizedTitle": [
+          "silenthillf",
+          "silenthillfbonuscontent"
+        ],
         "Steam": [
           "2947440"
         ]
       },
-      "hash": "a0762fda5396d3eab3cd5f7e9761c1ad2f958ef08b9a196fb4067ab2c5fc04ae",
+      "hash": "06c3d3572664dbbcf557f4e53f18f6bed14d9b598bb8378e9fefb3b228ae0f6b",
       "id": "config-ue4ss-silent-hill-f",
       "install": {
         "dependencyOnly": true,
@@ -4707,11 +4826,14 @@
           "1834248788",
           "1792007056"
         ],
+        "NormalizedTitle": [
+          "silenthilltownfall"
+        ],
         "Steam": [
           "1636440"
         ]
       },
-      "hash": "cb991b2113329b67ab84950b79c018c9b04991d7fefcf4856662cda1b700103e",
+      "hash": "0d010e3a34ca89d895b3e74f382a05bae66fb7f1fcf3eff2490a3ee90a1d5f41",
       "id": "config-ue4ss-silent-hill-townfall",
       "install": {
         "dependencyOnly": true,
@@ -4744,12 +4866,15 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "speciesunknown"
+        ],
         "Steam": [
           "2747330",
           "4030870"
         ]
       },
-      "hash": "7af3193f1159912b69a05bec0620ff5d71a5b49770ba9fabb15bbcee8be2ce2d",
+      "hash": "3eed6bea4ace95b39d515d5ac20f51aaa9adb671a306914b1206d02ac4a56a52",
       "id": "config-ue4ss-species-unknown",
       "install": {
         "dependencyOnly": true,
@@ -4790,13 +4915,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "splitfiction"
+        ],
         "Steam": [
           "2001120",
           "3052150",
           "4110950"
         ]
       },
-      "hash": "16c02813d8b25d35cbb124e62b2d5049ba78d8b127927646a8120a9057c6d533",
+      "hash": "26b8666c3414fe85c111c178f1b40742bf856f331a0fb2873837737681ed9895",
       "id": "config-ue4ss-split-fiction",
       "install": {
         "dependencyOnly": true,
@@ -4906,11 +5034,16 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "Gog": [
+          "1848734189",
+          "1630445267",
+          "1769087520"
+        ],
         "Steam": [
           "1643320"
         ]
       },
-      "hash": "7d97051fd48dd31d1e04a2787420ab202759fbf1f0c63e7712591d3eaf57fb9b",
+      "hash": "3286068e5ca6c4972f3b5b48c87c145c2dba23bc05e21a29d4bb36cae66998d7",
       "id": "config-ue4ss-stalker-2-heart-of-chornobyl-steam",
       "install": {
         "dependencyOnly": true,
@@ -4960,7 +5093,11 @@
       },
       "gameIds": {
         "Epic": [
-          "90b0009374c14ce18caa3f193aeee861"
+          "90b0009374c14ce18caa3f193aeee861",
+          "shoebill"
+        ],
+        "NormalizedTitle": [
+          "starwarsjedifallenorder"
         ],
         "Steam": [
           "1172380",
@@ -4972,7 +5109,7 @@
           "1192320"
         ]
       },
-      "hash": "607af452c521ef29b803a631bff39b4983c996f3b1b0669b33114e2686194759",
+      "hash": "bab36c9bfbba3175ce42e1d28a81d7c8a3c25478374f2f02cd0edc3c3b6a6c34",
       "id": "config-ue4ss-star-wars-jedi-fallen-order",
       "install": {
         "dependencyOnly": true,
@@ -5005,11 +5142,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "starwarsjedisurvivor"
+        ],
         "Steam": [
           "1774580"
         ]
       },
-      "hash": "f79032eeaa841f61b08a24b8b3e313f9be32397052f17bb5ab23d0dfc4a1793a",
+      "hash": "8869818ba52e5124d5446c3d3a613fefd7bda258beaacc72c71352a90f73bb5b",
       "id": "config-ue4ss-star-wars-jedi-survivor",
       "install": {
         "dependencyOnly": true,
@@ -5058,12 +5198,15 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "starwarszerocompany"
+        ],
         "Steam": [
           "2075800",
           "3701350"
         ]
       },
-      "hash": "29f51a45cc40779147635f6b0ae4701b9e66c5d1eb44af3b23dfec76989b4710",
+      "hash": "39da68209ef5d596946340a3172b6fb50ece29ae53f934811dbf4028787544a7",
       "id": "config-ue4ss-star-wars-zero-company",
       "install": {
         "dependencyOnly": true,
@@ -5104,11 +5247,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "starrupture"
+        ],
         "Steam": [
           "1631270"
         ]
       },
-      "hash": "3627c430f85d4de3055e4ec43bc43e531f1bda14dbe7716b790db1b50207f9c5",
+      "hash": "1727fe7f018a377c6bb609944046e82b7fe483959b55ad99b2431e144e6eeb3a",
       "id": "config-ue4ss-starrupture",
       "install": {
         "dependencyOnly": true,
@@ -5155,12 +5301,15 @@
           "1760234784",
           "2108573629"
         ],
+        "NormalizedTitle": [
+          "thebloodofdawnwalker"
+        ],
         "Steam": [
           "3751260",
           "4417550"
         ]
       },
-      "hash": "c1c7b68f88e0e2eed3e7f8b621682e5317a8ac575afbb86fdb8316edeca101e4",
+      "hash": "dc022c783419ff522c144b6e7160854b720f2852c02b34720154f71f7d5387a9",
       "id": "config-ue4ss-the-blood-of-dawnwalker",
       "install": {
         "dependencyOnly": true,
@@ -5201,6 +5350,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "theouterworlds2"
+        ],
         "Steam": [
           "1449110"
         ],
@@ -5208,7 +5360,7 @@
           "9P8RMKXRML7D"
         ]
       },
-      "hash": "f96e83f8aac35763e194850637f36f1d80fa153da8956f665aeef084f69b9a13",
+      "hash": "a81cd70843c44a2ef57f47d28633221aeff5bd8a09abd06654f5e24fea56adbb",
       "id": "config-ue4ss-the-outer-worlds-2",
       "install": {
         "dependencyOnly": true,
@@ -5251,7 +5403,8 @@
       "gameIds": {
         "Epic": [
           "fa16dbd78e2147179dae12e04afa3d95",
-          "fcf496d7382341fcaf3c2b583f116e2c"
+          "fcf496d7382341fcaf3c2b583f116e2c",
+          "Rosemallow"
         ],
         "Gog": [
           "1242541569",
@@ -5261,6 +5414,10 @@
           "2085332045",
           "1986509485",
           "1719376839"
+        ],
+        "NormalizedTitle": [
+          "theouterworlds",
+          "theouterworldsspacerschoiceedition"
         ],
         "Steam": [
           "578650",
@@ -5273,7 +5430,7 @@
           "9NG2F1Q062VV"
         ]
       },
-      "hash": "1872c97a6c1eb9c38bcf34f0c588a1255857d5eb73ce6c8483f7dd5888e89cb0",
+      "hash": "760a3dcacebfffafbda8c017aa9663948f48ce32c2a521ecf89707bf1a981d10",
       "id": "config-ue4ss-the-outer-worlds",
       "install": {
         "dependencyOnly": true,
@@ -5331,13 +5488,17 @@
       },
       "gameIds": {
         "Epic": [
-          "5acc7a7675aa4d2786d6bfaad1920b60"
+          "5acc7a7675aa4d2786d6bfaad1920b60",
+          "geum"
+        ],
+        "NormalizedTitle": [
+          "thepathless"
         ],
         "Steam": [
           "1492680"
         ]
       },
-      "hash": "1b15063afeff86cc9e426684a00d339c904c70c91e041eeb8d468fa2918f9738",
+      "hash": "840701d7175d44f6d6f1384fc1b9947822741542ad0d1f4ef3013b8ca8b3298b",
       "id": "config-ue4ss-the-pathless",
       "install": {
         "dependencyOnly": true,
@@ -5386,6 +5547,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "thequarry"
+        ],
         "Steam": [
           "1577120",
           "1877110",
@@ -5394,7 +5558,7 @@
           "2101870"
         ]
       },
-      "hash": "a838377c061bb04afa4ec685db68b6bf1beb656b4be6e14762393818758c5011",
+      "hash": "73514248006c38a874a46b940bc4e696a0823d6883cecd23057fba094e4d7603",
       "id": "config-ue4ss-the-quarry",
       "install": {
         "dependencyOnly": true,
@@ -5445,7 +5609,8 @@
       "gameIds": {
         "Epic": [
           "ba10966009334ab1b14502b6370c4d0e",
-          "84fc53693e2642c5804c7481e093feb6"
+          "84fc53693e2642c5804c7481e093feb6",
+          "b428ed1a4519414faa04ba26ee058058"
         ],
         "Gog": [
           "1653226562",
@@ -5455,6 +5620,10 @@
           "1571927298",
           "2062079148"
         ],
+        "NormalizedTitle": [
+          "thesinkingcity2",
+          "thesinkingcity2deluxeeditioneditionaudience"
+        ],
         "Steam": [
           "2825860",
           "4684710",
@@ -5463,7 +5632,7 @@
           "4265460"
         ]
       },
-      "hash": "8c9f324361a5c4faefa174cebbe20cfaeb4dc0c9da70181c042575e1fce01cda",
+      "hash": "b9c6003a4e3dc9ba798a939b331560a4eadcf89c9f2f8998bb8e43565df09be4",
       "id": "config-ue4ss-the-sinking-city-2",
       "install": {
         "dependencyOnly": true,
@@ -5499,7 +5668,8 @@
         "Epic": [
           "77989f91c0224710a88aa4b0f0d1dbfc",
           "8ea86ba72d304e39954ac0d76b5180ad",
-          "c56f3be550a2436995f6d5f077f25598"
+          "c56f3be550a2436995f6d5f077f25598",
+          "677565d027be4b98998c39a35e31767a"
         ],
         "Gog": [
           "2069406260",
@@ -5507,6 +5677,11 @@
           "1583544229",
           "1476747546",
           "1760189681"
+        ],
+        "NormalizedTitle": [
+          "thetalosprinciple2",
+          "thetalosprinciple2roadtoelysiumaddonaudience",
+          "thetalosprinciple2roadtoelysium"
         ],
         "Steam": [
           "835960",
@@ -5518,7 +5693,7 @@
           "9N7P8GVMF6SS"
         ]
       },
-      "hash": "04175dbb9b238a7b33c2cfe661f0d4fa41d14dc08f9feed1af7e53b4a956511d",
+      "hash": "a8e1b6fc87c422100812473c05c8ac4a1894347637ddf1837b21de281e8cd989",
       "id": "config-ue4ss-the-talos-principle-2",
       "install": {
         "dependencyOnly": true,
@@ -5551,12 +5726,15 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "thewalkingdeadsaintssinners"
+        ],
         "Steam": [
           "916840",
           "1237830"
         ]
       },
-      "hash": "e912b3ad7218cf24226832981077dac21b7ff376608b3ade315f68940d4343b7",
+      "hash": "f4fa717c47c570bd6e6e5cc489d8df2f3755f360c39e0ddc78175522b768c63f",
       "id": "config-ue4ss-the-walking-dead-saints-sinners",
       "install": {
         "dependencyOnly": true,
@@ -5590,13 +5768,17 @@
       },
       "gameIds": {
         "Epic": [
-          "3a0b586d9a3f4a0aa96dcc602b23b491"
+          "3a0b586d9a3f4a0aa96dcc602b23b491",
+          "84f9595192cb492dbf122e014a6b33f4"
+        ],
+        "NormalizedTitle": [
+          "titanquestii"
         ],
         "Steam": [
           "1154030"
         ]
       },
-      "hash": "5e61d6be0b9082a345e4cceb01f7f0f95896fcad431cb36de0e87beb85ddd40f",
+      "hash": "a1ccca6f73b16fe5aaa6a3cd14de21e0314f5ced0f8d9da58934c0ff72410e27",
       "id": "config-ue4ss-titan-quest-ii",
       "install": {
         "dependencyOnly": true,
@@ -5645,6 +5827,9 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "tokyoxtremeracer"
+        ],
         "Steam": [
           "2634950",
           "3959440",
@@ -5652,7 +5837,7 @@
           "4781590"
         ]
       },
-      "hash": "a9215e98575488bf254e0a05cd5d24638c6f58b5ffa0055d38f4fb0bedec879b",
+      "hash": "d6f46fd0ff916e41f4653b37044c75bf1a91cdf96f8fbc1225a00b21797e0301",
       "id": "config-ue4ss-tokyo-xtreme-racer",
       "install": {
         "dependencyOnly": true,
@@ -5685,11 +5870,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "vein"
+        ],
         "Steam": [
           "1857950"
         ]
       },
-      "hash": "6b317d6c2a42c1e0e4421a72b4ba0e87ce1c1d9acb10d8f6b690ef1e6b09637c",
+      "hash": "626e1b93e822eeb6a35d0aec2cd75eb7321d41a584ee90952650116e979194ba",
       "id": "config-ue4ss-vein",
       "install": {
         "dependencyOnly": true,
@@ -5746,11 +5934,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "voidlingbound"
+        ],
         "Steam": [
           "2004680"
         ]
       },
-      "hash": "325fc3f808434f656112661cda4faf091c231e2242378822967ba05b0fb38625",
+      "hash": "b80d87e90a0e0d0f271f4a87fc53b8263a350ca355d4f8b51cf258aa792c5821",
       "id": "config-ue4ss-voidling-bound",
       "install": {
         "dependencyOnly": true,
@@ -5783,11 +5974,14 @@
         "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/zCustomGameConfigs.zip"
       },
       "gameIds": {
+        "NormalizedTitle": [
+          "whiskerwood"
+        ],
         "Steam": [
           "2489330"
         ]
       },
-      "hash": "a64a654064a10fc2a550a1bf7c839e04eeab0d3b3c3afda488e772d60beb1ff5",
+      "hash": "2d7daadb9396a4a0b2947f89097fccb2a2f5d3ac7f81638b8909cd97b9b13f71",
       "id": "config-ue4ss-whiskerwood",
       "install": {
         "dependencyOnly": true,

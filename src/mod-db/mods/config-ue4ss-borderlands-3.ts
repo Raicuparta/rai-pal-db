@@ -26,6 +26,12 @@ export default defineMod("config-ue4ss-borderlands-3", () =>
 				"5cf86732e2744fec98a1c8a077d9f3a8",
 				"1740410901da40578aa96d5e856bc1c6",
 				"c204662afac64acd8a2117590be477da",
+				"Catnip",
+			],
+			NormalizedTitle: [
+				"borderlands3",
+				"borderlands3deluxeeditionaudience",
+				"borderlands3standardeditionaudience",
 			],
 		},
 	}),

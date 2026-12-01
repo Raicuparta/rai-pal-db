@@ -7,7 +7,8 @@ export default defineMod("config-ue4ss-the-pathless", () =>
 		configFolder: "The Pathless",
 		gameIds: {
 			Steam: ["1492680"],
-			Epic: ["5acc7a7675aa4d2786d6bfaad1920b60"],
+			Epic: ["5acc7a7675aa4d2786d6bfaad1920b60", "geum"],
+			NormalizedTitle: ["thepathless"],
 		},
 	}),
 );

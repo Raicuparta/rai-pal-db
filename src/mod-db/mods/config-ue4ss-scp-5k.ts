@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-scp-5k", () =>
 		configFolder: "SCP 5K",
 		gameIds: {
 			Steam: ["872670"],
+			NormalizedTitle: ["scp5k"],
 		},
 	}),
 );

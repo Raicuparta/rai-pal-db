@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-the-quarry", () =>
 		configFolder: "The Quarry",
 		gameIds: {
 			Steam: ["1577120", "1877110", "1877111", "1891950", "2101870"],
+			NormalizedTitle: ["thequarry"],
 		},
 	}),
 );

@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-final-fantasy-vii-rebirth", () =>
 		configFolder: "Final Fantasy 7 Rebirth",
 		gameIds: {
 			Steam: ["2909400", "1186130", "1186125", "1186112"],
+			NormalizedTitle: ["finalfantasyviirebirth"],
 		},
 	}),
 );

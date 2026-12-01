@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-avowed", () =>
 		gameIds: {
 			Steam: ["2457220"],
 			Xbox: ["9MSVPJCHHRPR"],
+			NormalizedTitle: ["avowed", "avowedstandardedition"],
 		},
 	}),
 );

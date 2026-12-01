@@ -16,6 +16,7 @@ export default defineMod("config-ue4ss-dune-awakening", () =>
 				"3596900",
 			],
 			Xbox: ["9PJ6FV3130QZ"],
+			NormalizedTitle: ["duneawakening"],
 		},
 	}),
 );

@@ -9,6 +9,7 @@ export default defineMod("config-ue4ss-psychonauts-2", () =>
 			Steam: ["607080"],
 			Gog: ["1508046796", "1731504234"],
 			Xbox: ["9NBR2VXT87SJ"],
+			NormalizedTitle: ["psychonauts2"],
 		},
 	}),
 );

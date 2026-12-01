@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-deadly-days-roadtrip", () =>
 		configFolder: "Deadly Days Roadtrip",
 		gameIds: {
 			Steam: ["3026450", "3883820", "3883810"],
+			NormalizedTitle: ["deadlydaysroadtrip"],
 		},
 	}),
 );

@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-romeo-is-a-dead-man", () =>
 		configFolder: "RomeoIsADeadMan",
 		gameIds: {
 			Steam: ["3050900"],
+			NormalizedTitle: ["romeoisadeadman"],
 		},
 	}),
 );

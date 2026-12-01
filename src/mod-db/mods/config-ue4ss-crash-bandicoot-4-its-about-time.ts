@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-crash-bandicoot-4-its-about-time", () =>
 		configFolder: "Crash Bandicoot 4",
 		gameIds: {
 			Steam: ["1378990"],
+			NormalizedTitle: ["crashbandicoot4itsabouttime"],
 		},
 	}),
 );

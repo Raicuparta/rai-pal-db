@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-star-wars-zero-company", () =>
 		configFolder: "StarWarsZeroCompany",
 		gameIds: {
 			Steam: ["2075800", "3701350"],
+			NormalizedTitle: ["starwarszerocompany"],
 		},
 	}),
 );

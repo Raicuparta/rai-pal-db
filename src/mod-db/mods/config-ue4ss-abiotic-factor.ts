@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-abiotic-factor", () =>
 		gameIds: {
 			Steam: ["427410", "3018120", "3641780", "4687390"],
 			Xbox: ["9P4NV23Q6QC2"],
+			NormalizedTitle: ["abioticfactor"],
 		},
 	}),
 );

@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-fatekeeper", () =>
 		configFolder: "Fatekeeper",
 		gameIds: {
 			Steam: ["2186990"],
+			NormalizedTitle: ["fatekeeper"],
 		},
 	}),
 );

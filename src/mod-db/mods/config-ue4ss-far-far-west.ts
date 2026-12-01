@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-far-far-west", () =>
 		configFolder: "Far Far West",
 		gameIds: {
 			Steam: ["3124540"],
+			NormalizedTitle: ["farfarwest"],
 		},
 	}),
 );

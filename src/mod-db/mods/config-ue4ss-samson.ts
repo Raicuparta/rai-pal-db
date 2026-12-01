@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-samson", () =>
 		configFolder: "Samson",
 		gameIds: {
 			Steam: ["3634520", "4540000", "4540060"],
+			NormalizedTitle: ["samson"],
 		},
 	}),
 );

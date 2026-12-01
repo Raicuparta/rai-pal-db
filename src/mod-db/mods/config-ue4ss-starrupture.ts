@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-starrupture", () =>
 		configFolder: "StarRupture",
 		gameIds: {
 			Steam: ["1631270"],
+			NormalizedTitle: ["starrupture"],
 		},
 	}),
 );

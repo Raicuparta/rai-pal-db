@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-split-fiction", () =>
 		configFolder: "Split Fiction",
 		gameIds: {
 			Steam: ["2001120", "3052150", "4110950"],
+			NormalizedTitle: ["splitfiction"],
 		},
 	}),
 );

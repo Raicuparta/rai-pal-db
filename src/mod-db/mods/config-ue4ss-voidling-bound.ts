@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-voidling-bound", () =>
 		configFolder: "VoidlingBound",
 		gameIds: {
 			Steam: ["2004680"],
+			NormalizedTitle: ["voidlingbound"],
 		},
 	}),
 );

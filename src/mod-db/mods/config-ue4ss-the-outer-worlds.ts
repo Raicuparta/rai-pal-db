@@ -10,6 +10,7 @@ export default defineMod("config-ue4ss-the-outer-worlds", () =>
 			Epic: [
 				"fa16dbd78e2147179dae12e04afa3d95",
 				"fcf496d7382341fcaf3c2b583f116e2c",
+				"Rosemallow",
 			],
 			Gog: [
 				"1242541569",
@@ -21,6 +22,7 @@ export default defineMod("config-ue4ss-the-outer-worlds", () =>
 				"1719376839",
 			],
 			Xbox: ["9NG2F1Q062VV"],
+			NormalizedTitle: ["theouterworlds", "theouterworldsspacerschoiceedition"],
 		},
 	}),
 );

@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-tokyo-xtreme-racer", () =>
 		configFolder: "Tokyo Xtreme Racer",
 		gameIds: {
 			Steam: ["2634950", "3959440", "3959450", "4781590"],
+			NormalizedTitle: ["tokyoxtremeracer"],
 		},
 	}),
 );

@@ -17,6 +17,7 @@ export default defineMod("config-ue4ss-atomic-heart", () =>
 				"2214830",
 				"2214824",
 			],
+			NormalizedTitle: ["atomicheart"],
 		},
 	}),
 );

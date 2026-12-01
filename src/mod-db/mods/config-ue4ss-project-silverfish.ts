@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-project-silverfish", () =>
 		configFolder: "Project Silverfish",
 		gameIds: {
 			Steam: ["2941710"],
+			NormalizedTitle: ["projectsilverfish"],
 		},
 	}),
 );

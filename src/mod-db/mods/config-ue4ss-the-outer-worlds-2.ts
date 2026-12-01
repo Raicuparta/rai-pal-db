@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-the-outer-worlds-2", () =>
 		gameIds: {
 			Steam: ["1449110"],
 			Xbox: ["9P8RMKXRML7D"],
+			NormalizedTitle: ["theouterworlds2"],
 		},
 	}),
 );

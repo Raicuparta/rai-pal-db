@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-star-wars-jedi-survivor", () =>
 		configFolder: "Star Wars Jedi Survivor",
 		gameIds: {
 			Steam: ["1774580"],
+			NormalizedTitle: ["starwarsjedisurvivor"],
 		},
 	}),
 );

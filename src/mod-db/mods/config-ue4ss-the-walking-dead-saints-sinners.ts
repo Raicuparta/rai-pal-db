@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-the-walking-dead-saints-sinners", () =>
 		configFolder: "Walking Dead Saints & Sinners",
 		gameIds: {
 			Steam: ["916840", "1237830"],
+			NormalizedTitle: ["thewalkingdeadsaintssinners"],
 		},
 	}),
 );

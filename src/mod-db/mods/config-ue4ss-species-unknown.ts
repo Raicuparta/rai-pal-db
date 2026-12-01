@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-species-unknown", () =>
 		configFolder: "SpeciesUnknown",
 		gameIds: {
 			Steam: ["2747330", "4030870"],
+			NormalizedTitle: ["speciesunknown"],
 		},
 	}),
 );

@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-vein", () =>
 		configFolder: "Vein",
 		gameIds: {
 			Steam: ["1857950"],
+			NormalizedTitle: ["vein"],
 		},
 	}),
 );

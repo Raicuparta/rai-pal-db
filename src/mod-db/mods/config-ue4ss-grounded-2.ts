@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-grounded-2", () =>
 		gameIds: {
 			Steam: ["2661300", "3784940", "3788090"],
 			Xbox: ["9P77PG7DK0W2"],
+			NormalizedTitle: ["grounded2", "grounded2gamepreview"],
 		},
 	}),
 );

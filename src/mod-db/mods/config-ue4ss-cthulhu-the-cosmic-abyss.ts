@@ -15,6 +15,7 @@ export default defineMod("config-ue4ss-cthulhu-the-cosmic-abyss", () =>
 				"1846917175",
 				"2090461456",
 			],
+			NormalizedTitle: ["cthulhuthecosmicabyss"],
 		},
 	}),
 );

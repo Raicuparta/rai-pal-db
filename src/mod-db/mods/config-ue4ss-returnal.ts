@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-returnal", () =>
 		configFolder: "Returnal",
 		gameIds: {
 			Steam: ["1649240"],
+			NormalizedTitle: ["returnal"],
 		},
 	}),
 );

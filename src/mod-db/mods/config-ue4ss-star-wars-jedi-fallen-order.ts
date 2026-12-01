@@ -15,7 +15,8 @@ export default defineMod("config-ue4ss-star-wars-jedi-fallen-order", () =>
 				"1179200",
 				"1192320",
 			],
-			Epic: ["90b0009374c14ce18caa3f193aeee861"],
+			Epic: ["90b0009374c14ce18caa3f193aeee861", "shoebill"],
+			NormalizedTitle: ["starwarsjedifallenorder"],
 		},
 	}),
 );

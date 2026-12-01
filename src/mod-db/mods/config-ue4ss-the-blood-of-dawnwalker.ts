@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-the-blood-of-dawnwalker", () =>
 		gameIds: {
 			Steam: ["3751260", "4417550"],
 			Gog: ["1889754300", "1117162862", "1760234784", "2108573629"],
+			NormalizedTitle: ["thebloodofdawnwalker"],
 		},
 	}),
 );

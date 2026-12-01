@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-kingdom-hearts-iii", () =>
 		configFolder: "Kingdom Hearts 3",
 		gameIds: {
 			Steam: ["2552450"],
+			NormalizedTitle: ["kingdomheartsiii"],
 		},
 	}),
 );

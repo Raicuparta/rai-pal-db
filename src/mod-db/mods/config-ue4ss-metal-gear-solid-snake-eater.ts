@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-metal-gear-solid-snake-eater", () =>
 		configFolder: "MetalGearSolidDelta",
 		gameIds: {
 			Steam: ["2417610", "3364840"],
+			NormalizedTitle: ["metalgearsolidδsnakeeater"],
 		},
 	}),
 );

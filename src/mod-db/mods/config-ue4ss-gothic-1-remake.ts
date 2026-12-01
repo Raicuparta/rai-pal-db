@@ -8,6 +8,7 @@ export default defineMod("config-ue4ss-gothic-1-remake", () =>
 		gameIds: {
 			Steam: ["1297900", "3448280", "2671240"],
 			Gog: ["1537831577", "1913243335"],
+			NormalizedTitle: ["gothic1remake"],
 		},
 	}),
 );

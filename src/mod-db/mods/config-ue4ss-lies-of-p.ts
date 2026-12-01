@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-lies-of-p", () =>
 		configFolder: "Lies of P",
 		gameIds: {
 			Steam: ["1627720", "2325281", "1938420", "2848330"],
+			NormalizedTitle: ["liesofp"],
 		},
 	}),
 );

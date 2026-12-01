@@ -7,6 +7,7 @@ export default defineMod("config-ue4ss-whiskerwood", () =>
 		configFolder: "Whiskerwood",
 		gameIds: {
 			Steam: ["2489330"],
+			NormalizedTitle: ["whiskerwood"],
 		},
 	}),
 );

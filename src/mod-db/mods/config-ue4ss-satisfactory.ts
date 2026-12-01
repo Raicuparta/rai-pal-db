@@ -7,7 +7,8 @@ export default defineMod("config-ue4ss-satisfactory", () =>
 		configFolder: "Satisfactory",
 		gameIds: {
 			Steam: ["526870"],
-			Epic: ["b915dfe8dcf74770841c82a4162dc954"],
+			Epic: ["b915dfe8dcf74770841c82a4162dc954", "CrabEA"],
+			NormalizedTitle: ["satisfactory"],
 		},
 	}),
 );
