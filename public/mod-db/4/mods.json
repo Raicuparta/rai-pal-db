@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "5f13535474e8eab173ef641167bbf0fc47859c0a8817dd889d2bc509e183933a",
+      "hash": "ff20b33ea69da602e6e3659ff425db9e07fe77bdf1dbe4b59e7fddb00007320a",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7030,7 +7030,7 @@
           "major": 4
         }
       },
-      "hash": "003af88fd0d8b34df484904ce1fc39698fcafa619ae3a6c099b725f2077f93e0",
+      "hash": "33eec714ec805be93b655b0fb00f93378e8f3b14c76680f2206d6b5eebd8b419",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7068,7 +7068,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "a23b871c06bbfc9a05f45c9771460f58eb9dcc7ca328f276bb7854c364fb7657",
+      "hash": "06433e7a0160dd39bddb28befda146f69bce871b4191cb81a48cfd006233cb42",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7120,7 +7120,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "ff5f8b7a9edad293d61af5306638e0e46d667950106fec190fd0a31c0319bd7b",
+      "hash": "b519ef8e93bad62c92ab4a97ed2a84a9633687e4afc35b57de642f43cfc6e459",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7167,18 +7167,18 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.5.0",
-        "releaseDate": "2026-10-17T18:29:27Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.5.0/everyone-unreal.zip"
+        "id": "v0.6.0",
+        "releaseDate": "2026-12-01T17:42:03Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.6.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "13e7490455db0506631623cbdddf17b3f0723749aa557fd3fec91a9ccd345844",
+      "hash": "8eee6020fe6ca865ecb0d4ab97dd304fa2ce1704b78c36c32dcfa1fd06686373",
       "id": "everyone-ue",
       "install": {
         "extract": [
           {
-            "destination": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/dlls",
-            "source": "dlls"
+            "destination": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts",
+            "source": "scripts"
           }
         ],
         "installKind": "PerGame",

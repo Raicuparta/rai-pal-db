@@ -19,7 +19,7 @@ export default defineMod("everyone-ue", async () => {
 		requiredDependencies: [{ modId: "ue4ss" }],
 		install: {
 			installKind: "PerGame",
-			extract: [{ source: "dlls", destination: `${modFolder}/dlls` }],
+			extract: [{ source: "scripts", destination: `${modFolder}/scripts` }],
 			write: [{ content: "", destination: `${modFolder}/enabled.txt` }],
 		},
 		paths: [{ path: modFolder, type: "Folder" }],
