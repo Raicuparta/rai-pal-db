@@ -6974,9 +6974,9 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.7.0",
-        "releaseDate": "2026-12-01T21:25:24Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.7.0/everyone-godot-3.zip"
+        "id": "v0.8.0",
+        "releaseDate": "2026-12-02T15:32:37Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "3b8c2ac94bd5959a1f4d4ca21b9d79330229f863288ba1161c31ac7cbd51c436",
+      "hash": "44704e7ad2fc1b617b408202a25eb64231ce36ecbb677d183610413c6d9c5e0d",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7020,9 +7020,9 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.7.0",
-        "releaseDate": "2026-12-01T21:25:24Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.7.0/everyone-godot-4.zip"
+        "id": "v0.8.0",
+        "releaseDate": "2026-12-02T15:32:37Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -7030,7 +7030,7 @@
           "major": 4
         }
       },
-      "hash": "61fb3176507c27ca1a97cfe4d801f6bb0acbd9fb6c383464e785bb33f6999549",
+      "hash": "ef1b838ea95e805e849e6ed5acbf1c41fc10663d5fa18b94c1104e39f89904ff",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7063,12 +7063,12 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.7.0",
-        "releaseDate": "2026-12-01T21:25:24Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.7.0/everyone-unity-il2cpp.zip"
+        "id": "v0.8.0",
+        "releaseDate": "2026-12-02T15:32:37Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "f214e315d8c66ff3403d6b73425124eba61cfeb7744df5f73615e7b397a4b92f",
+      "hash": "81c153e47f2482de4f72e12c9465242828df22eb52188791ea4f98975c39a84f",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7115,12 +7115,12 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.7.0",
-        "releaseDate": "2026-12-01T21:25:24Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.7.0/everyone-unity-mono.zip"
+        "id": "v0.8.0",
+        "releaseDate": "2026-12-02T15:32:37Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "c1ce3a799556285fd706da54e0c32a7211191083c3b33d3f3f40698165384074",
+      "hash": "7c8c786078f1734f7c8b7021efd362a40a5dd383fc61d76d45dc38172c96eb74",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7167,12 +7167,12 @@
       "author": "Raicuparta",
       "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
       "download": {
-        "id": "v0.7.0",
-        "releaseDate": "2026-12-01T21:25:24Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.7.0/everyone-unreal.zip"
+        "id": "v0.8.0",
+        "releaseDate": "2026-12-02T15:32:37Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "6a518170c049b527f0f1aaada8689f81ed0d15fae71d1450e6dc713cfee3891d",
+      "hash": "8998d87010b42f9718f9fe5b7ff77517f7ca5edabb749d627fd6fbbcfa3ffc0e",
       "id": "everyone-ue",
       "install": {
         "extract": [
