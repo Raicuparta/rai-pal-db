@@ -6972,7 +6972,7 @@
     },
     {
       "author": "Raicuparta",
-      "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+      "description": "Universal multiplayer with proximity voice chat.",
       "download": {
         "id": "v0.8.0",
         "releaseDate": "2026-12-02T15:32:37Z",
@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "44704e7ad2fc1b617b408202a25eb64231ce36ecbb677d183610413c6d9c5e0d",
+      "hash": "c659712b161cfa00de5e4fded32b8c215dcd7172d0dea36696f7ebdf6fc8aa6d",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7018,7 +7018,7 @@
     },
     {
       "author": "Raicuparta",
-      "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+      "description": "Universal multiplayer with proximity voice chat.",
       "download": {
         "id": "v0.8.0",
         "releaseDate": "2026-12-02T15:32:37Z",
@@ -7030,7 +7030,7 @@
           "major": 4
         }
       },
-      "hash": "ef1b838ea95e805e849e6ed5acbf1c41fc10663d5fa18b94c1104e39f89904ff",
+      "hash": "eeda66f1f6ec3ee5e69853932738783e63055cad2ce5624ce3e87b19bff37284",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7061,14 +7061,14 @@
     },
     {
       "author": "Raicuparta",
-      "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+      "description": "Universal multiplayer with proximity voice chat.",
       "download": {
         "id": "v0.8.0",
         "releaseDate": "2026-12-02T15:32:37Z",
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "81c153e47f2482de4f72e12c9465242828df22eb52188791ea4f98975c39a84f",
+      "hash": "74335403cb94190550a33d3485320e5025c4ffdf0dcb6222f4f93b33220ccb05",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7113,14 +7113,14 @@
     },
     {
       "author": "Raicuparta",
-      "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+      "description": "Universal multiplayer with proximity voice chat.",
       "download": {
         "id": "v0.8.0",
         "releaseDate": "2026-12-02T15:32:37Z",
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "7c8c786078f1734f7c8b7021efd362a40a5dd383fc61d76d45dc38172c96eb74",
+      "hash": "c8d6c553a513a31e0e0dc5ac7d0bbb3c4062d27bb1cc20aa457309d4eace2881",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7165,14 +7165,14 @@
     },
     {
       "author": "Raicuparta",
-      "description": "Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+      "description": "Universal multiplayer with proximity voice chat.",
       "download": {
         "id": "v0.8.0",
         "releaseDate": "2026-12-02T15:32:37Z",
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "8998d87010b42f9718f9fe5b7ff77517f7ca5edabb749d627fd6fbbcfa3ffc0e",
+      "hash": "4e4a726a4a6b38254c4967e8a52b3475e1f6ef6f113bb550496713b1055659b5",
       "id": "everyone-ue",
       "install": {
         "extract": [

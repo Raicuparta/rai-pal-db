@@ -7,8 +7,7 @@ export const everyoneBase = {
 	title: "Everyone",
 	author: "Raicuparta",
 	website: "https://github.com/Raicuparta/everyone-client",
-	description:
-		"Adds multiplayerish features. Requires being logged in to Rai Pal. F3 to chat.",
+	description: "Universal multiplayer with proximity voice chat.",
 } satisfies Pick<
 	ModBase,
 	"tags" | "title" | "author" | "website" | "description"
