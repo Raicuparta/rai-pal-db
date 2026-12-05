@@ -1469,7 +1469,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for 140.",
       "download": {
-        "id": "5e70b0f06558",
+        "id": "b1b37e150126",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/140.json"
       },
       "gameIds": {
@@ -1484,7 +1484,7 @@
           "242820"
         ]
       },
-      "hash": "81f5d83cd1cbda8ef08c12169d59694ce9f075b1bcd8903ee063e0602e9410f3",
+      "hash": "e074ff9d9996a3f02861437b0e742753c5c8e713ca515c289407f87a868fc764",
       "id": "config-everyone-140",
       "install": {
         "copy": [
@@ -1511,7 +1511,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for A Short Hike.",
       "download": {
-        "id": "e69a8635aff5",
+        "id": "68ec6209e55e",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/a-short-hike.json"
       },
       "gameIds": {
@@ -1528,7 +1528,7 @@
           "1055540"
         ]
       },
-      "hash": "2b324aac7af6430efe1887aaeff6da75b7d8ceb44d10d9da842c84399ffc8ef3",
+      "hash": "f14dc0f460d937323e56355a0a9882c5483490fd24704da4a23ba6ba3e7b9bed",
       "id": "config-everyone-a-short-hike",
       "install": {
         "copy": [
@@ -1555,7 +1555,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Cuphead.",
       "download": {
-        "id": "61264cd07bc2",
+        "id": "27f2419b7645",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/cuphead.json"
       },
       "gameIds": {
@@ -1575,7 +1575,7 @@
           "2072990"
         ]
       },
-      "hash": "0f490e7d48eba03c4677ba41bd642efb7792e04985d29450dc8cfa2e60328166",
+      "hash": "b38e11643cf58b54b3b071c41bb3ed3028518ec71e44fa9f8edddaa84c9c007d",
       "id": "config-everyone-cuphead",
       "install": {
         "copy": [
@@ -1602,7 +1602,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Disco Elysium.",
       "download": {
-        "id": "2603bf23ca89",
+        "id": "eef36819716e",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/disco-elysium.json"
       },
       "gameIds": {
@@ -1625,7 +1625,7 @@
           "9NTRS771L8HL"
         ]
       },
-      "hash": "e880b115b231813add12cf79ccb458d48ba92fbdf8f93fd5203124f617a0f309",
+      "hash": "a64d546424940429d7cd033fbd51bb2aa1af15e7a975b314f1e135caaf396d71",
       "id": "config-everyone-disco-elysium",
       "install": {
         "copy": [
@@ -1652,7 +1652,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Else Heart.Break().",
       "download": {
-        "id": "7b978b9e5b7e",
+        "id": "b618866a2231",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/else-heart-break.json"
       },
       "gameIds": {
@@ -1666,7 +1666,7 @@
           "400110"
         ]
       },
-      "hash": "5a2d6a950c872848b8b04405274510d8dc267380ba72e140a535d10dbe8a1b48",
+      "hash": "af12a1d1916463319c75f46b4eb7e21cbae0f7be48acc4b502244381ff2c725a",
       "id": "config-everyone-else-heart-break",
       "install": {
         "copy": [
@@ -1693,7 +1693,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Gris.",
       "download": {
-        "id": "31595585471b",
+        "id": "f88b89b13b33",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/gris.json"
       },
       "gameIds": {
@@ -1708,7 +1708,7 @@
           "683320"
         ]
       },
-      "hash": "79d09edef1ca83cbae92e28e8053e542158c9d1097d34fa7f35e199e8ebfcfc0",
+      "hash": "aa386c3fa45c21f578adf4eb1e792f6b5ea1a9c513daf6afe227f10ddf3adcbd",
       "id": "config-everyone-gris",
       "install": {
         "copy": [
@@ -1735,7 +1735,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Grow Home.",
       "download": {
-        "id": "c3615c895302",
+        "id": "99d11d365dbe",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/grow-home.json"
       },
       "gameIds": {
@@ -1749,7 +1749,7 @@
           "323320"
         ]
       },
-      "hash": "3423b36eed9218fc836d3590e888b9989bbe02eda04b58823f8f6b6aa695e241",
+      "hash": "c77ebd347952513ddffa1fb7e6c2c3350e1ec80ad04ca8b17d975061c6dfa3b8",
       "id": "config-everyone-grow-home",
       "install": {
         "copy": [
@@ -1776,7 +1776,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Grow Up.",
       "download": {
-        "id": "bb43546009a2",
+        "id": "99d11d365dbe",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/grow-up.json"
       },
       "gameIds": {
@@ -1790,7 +1790,7 @@
           "426790"
         ]
       },
-      "hash": "aeb035d1588d083764564a0fca11953ce28a9f5ec185b1fb9aad6480617214f9",
+      "hash": "939777f1ad211df1250fe76a0344f88e945dacc513e8a7c5a47fdce4df77b789",
       "id": "config-everyone-grow-up",
       "install": {
         "copy": [
@@ -1817,7 +1817,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Here Comes Niko!.",
       "download": {
-        "id": "53a3fe53e64d",
+        "id": "a5aa462b2e08",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/here-comes-niko.json"
       },
       "gameIds": {
@@ -1828,7 +1828,7 @@
           "925950"
         ]
       },
-      "hash": "c33b133d0ece93ae8747685c535dff602db60bbf984f295f33813e41115bef99",
+      "hash": "9928c96a9f780cb1b0026d12e41cbbf02247b4b0ce5fbca493603d43ffec9421",
       "id": "config-everyone-here-comes-niko",
       "install": {
         "copy": [
@@ -1855,7 +1855,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Hollow Knight.",
       "download": {
-        "id": "537dd4538524",
+        "id": "2c3fb5e51548",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/hollow-knight.json"
       },
       "gameIds": {
@@ -1873,7 +1873,7 @@
           "916000"
         ]
       },
-      "hash": "67eef6f977e475f4765d2b7c25fcd2fba99428a5d1fddbc635b3955109ca155e",
+      "hash": "926394c49041ec86c59c6b5e323d38d3a961122716d60e8c68f51c24f4fe769e",
       "id": "config-everyone-hollow-knight",
       "install": {
         "copy": [
@@ -1900,7 +1900,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for In Sound Mind.",
       "download": {
-        "id": "7b00528c14d6",
+        "id": "c20154d41ef3",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/in-sound-mind.json"
       },
       "gameIds": {
@@ -1924,7 +1924,7 @@
           "1474320"
         ]
       },
-      "hash": "d1e6ca3fbe26c7b95bbfa3d1a91c4597a53ba583131a352f3f04f1c0ef355f21",
+      "hash": "071b60ccf0a4eeda41e579cf15b4dec86f3051f2b34558d7dbf1841653c2cb59",
       "id": "config-everyone-in-sound-mind",
       "install": {
         "copy": [
@@ -1951,7 +1951,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Inside.",
       "download": {
-        "id": "ff2c8d509ddf",
+        "id": "e3ee6feeeda5",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/inside.json"
       },
       "gameIds": {
@@ -1968,7 +1968,7 @@
           "304430"
         ]
       },
-      "hash": "55fab1facb14ec7fc6f25d2256e30d3043dc96047e7bed672b106cf680f384b4",
+      "hash": "29786e9af747a693df512f852d283cac430ea977247c2d235820e61ba6f3d807",
       "id": "config-everyone-inside",
       "install": {
         "copy": [
@@ -1995,7 +1995,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Ittle Dew 2.",
       "download": {
-        "id": "4637db2911ff",
+        "id": "2f3ed0e8d298",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/ittle-dew-2.json"
       },
       "gameIds": {
@@ -2006,7 +2006,7 @@
           "395620"
         ]
       },
-      "hash": "c18a3321c93ea42678529b5d10cea777c9fe41572ab1e009322ed9abce45c425",
+      "hash": "6bc01d439d74af8e45d4b0d1335b1a230a1bb26cc89a4f572573a9a0e99029fb",
       "id": "config-everyone-ittle-dew-2",
       "install": {
         "copy": [
@@ -2033,7 +2033,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Ittle Dew.",
       "download": {
-        "id": "06ae2e8c31ac",
+        "id": "862b338f43b0",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/ittle-dew.json"
       },
       "gameIds": {
@@ -2047,7 +2047,7 @@
           "241320"
         ]
       },
-      "hash": "e77eb3388e5480bf45490bc297a2b3d104e8fd6f1b09a08bfe69fd83d2048561",
+      "hash": "406b4c0848225309ac01535763ad2ebaf2a4ad9c6ee6c5cba5455984c7ef05c3",
       "id": "config-everyone-ittle-dew",
       "install": {
         "copy": [
@@ -2074,7 +2074,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Kentucky Route Zero.",
       "download": {
-        "id": "7b601aff911d",
+        "id": "0292faada449",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/kentucky-route-zero.json"
       },
       "gameIds": {
@@ -2088,7 +2088,7 @@
           "231200"
         ]
       },
-      "hash": "f78ba4ba705f722cad4799d17abb6f80962d6b78fc93ddcebadb9545dbeb4acb",
+      "hash": "b65f1bdd685ff8f6d7964f2c85d0420aae7bfdfa34018a2b5b7528e40b0f3f30",
       "id": "config-everyone-kentucky-route-zero",
       "install": {
         "copy": [
@@ -2115,7 +2115,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Kerbal Space Program.",
       "download": {
-        "id": "1e83a1b56684",
+        "id": "9aab535bb658",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/ksp.json"
       },
       "gameIds": {
@@ -2135,7 +2135,7 @@
           "283740"
         ]
       },
-      "hash": "0de525eb11d7052c575f0b49f4a94cbaacc1fa3ca0970710cb08167e3f49edde",
+      "hash": "46629ca6f069f295d7fd4bb575d2345cc90b5ae3b7b9e901f222028fdd009517",
       "id": "config-everyone-ksp",
       "install": {
         "copy": [
@@ -2162,7 +2162,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Lake Haven - Chrysalis.",
       "download": {
-        "id": "fd53509bb099",
+        "id": "6086a4059a08",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/lake-haven-chrysalis.json"
       },
       "gameIds": {
@@ -2173,7 +2173,7 @@
           "1696960"
         ]
       },
-      "hash": "d49f4f0e346952196ae4487875254376dae35a48cb75851a58c4309a953f68e2",
+      "hash": "32ec493caf5a4bebbe87533bd400637bc12f250fc4ae01d83d1992a74d360be0",
       "id": "config-everyone-lake-haven-chrysalis",
       "install": {
         "copy": [
@@ -2200,7 +2200,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Lil Gator Game.",
       "download": {
-        "id": "8e3445af902c",
+        "id": "d82e5d49b0f5",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/lil-gator-game.json"
       },
       "gameIds": {
@@ -2211,7 +2211,7 @@
           "1586800"
         ]
       },
-      "hash": "07687c3f3d4207433364e350e7258aea49ff38cd2e74c91e4ffb9cbd3a87faa9",
+      "hash": "6b783d79c8e7add5f9728e534a0a084ab98eb1b43f04f176c54d33b0f89d7be8",
       "id": "config-everyone-lil-gator-game",
       "install": {
         "copy": [
@@ -2238,7 +2238,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Mouthwashing.",
       "download": {
-        "id": "288ede01763a",
+        "id": "8f442cc4cf51",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/mouthwashing.json"
       },
       "gameIds": {
@@ -2254,7 +2254,7 @@
           "9MVNCSJ14754"
         ]
       },
-      "hash": "84008921102b546e7e58d5a56476c8c672b1999dd82bc673c86fa54745b9f309",
+      "hash": "445e01f3540eee237737236274c0d9294b760f514a6d07c25f584d005e10beaa",
       "id": "config-everyone-mouthwashing",
       "install": {
         "copy": [
@@ -2281,7 +2281,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Neon White.",
       "download": {
-        "id": "e04c216ae631",
+        "id": "1770ead66dde",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/neon-white.json"
       },
       "gameIds": {
@@ -2292,7 +2292,7 @@
           "1533420"
         ]
       },
-      "hash": "b519b87f1a6714713b24c84bcb2664a98307cd70cd08534d02dfaafd25a72443",
+      "hash": "c4f79ad33472b5c4580200107685f83674687ef0640b6c7b9c94223845f40262",
       "id": "config-everyone-neon-white",
       "install": {
         "copy": [
@@ -2319,7 +2319,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Outer Wilds.",
       "download": {
-        "id": "8f80ac1a2f97",
+        "id": "6b20ed8fcf91",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/outer-wilds.json"
       },
       "gameIds": {
@@ -2334,7 +2334,7 @@
           "1622100"
         ]
       },
-      "hash": "8761431a0a8178dc2a54be10c09c3ea1bbd5d5c19e92a282c55d314ed32ea4fd",
+      "hash": "741f510660e3e8361acdf1596b5134bae940f48040074a9d36a03f74a81ff864",
       "id": "config-everyone-outer-wilds",
       "install": {
         "copy": [
@@ -2361,7 +2361,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Oxenfree.",
       "download": {
-        "id": "9ddee736bcf3",
+        "id": "71f2b72ffe8a",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/oxenfree.json"
       },
       "gameIds": {
@@ -2379,7 +2379,7 @@
           "433430"
         ]
       },
-      "hash": "f236f30c3121cd39a37df112d7ee13728d057b5a3e0ad6bff2206ee527b643c9",
+      "hash": "7653f7367888f9444b501c9a1275c22c29cc6dc3f9563382f951b4114faaab54",
       "id": "config-everyone-oxenfree",
       "install": {
         "copy": [
@@ -2406,7 +2406,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Risk of Rain.",
       "download": {
-        "id": "193b496bcfb7",
+        "id": "77fc48b9de17",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/risk-of-rain.json"
       },
       "gameIds": {
@@ -2420,7 +2420,7 @@
           "248820"
         ]
       },
-      "hash": "dce2fad3ca79557812438bced63e4a55a2d330266193d8fe725b03ce56af3878",
+      "hash": "12db890676a743310aa37f4bd1cde3d733f5dcfbd6685b9fcf61f5b94932570b",
       "id": "config-everyone-risk-of-rain",
       "install": {
         "copy": [
@@ -2447,7 +2447,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Saturnalia.",
       "download": {
-        "id": "38682b2332a6",
+        "id": "638739b2c79d",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/saturnalia.json"
       },
       "gameIds": {
@@ -2465,7 +2465,7 @@
           "916350"
         ]
       },
-      "hash": "b14433fa236f3bb1fff57b33c13fa0aa9c5e00bd9961c5343573053d7834aca0",
+      "hash": "2515b3a1218049f9951dc25a1d5b7d051a10c5227fac7873cbcf299f9703ccc0",
       "id": "config-everyone-saturnalia",
       "install": {
         "copy": [
@@ -2492,7 +2492,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for The Lab.",
       "download": {
-        "id": "d3717af673fe",
+        "id": "2327c9befab9",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/the-lab.json"
       },
       "gameIds": {
@@ -2503,7 +2503,7 @@
           "450390"
         ]
       },
-      "hash": "afbc7c0fd60d059ae02d45c69ecfb2de2fa768a01b9efbf82fd5c5b0094745ba",
+      "hash": "35c95b830695475c70e1b416d370231da165e238e93ddadca149117adf4bed79",
       "id": "config-everyone-the-lab",
       "install": {
         "copy": [
@@ -2530,7 +2530,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for The Stanley Parable: Ultra Deluxe.",
       "download": {
-        "id": "16edd697a0e8",
+        "id": "c9be8bdea7c0",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/the-stanley-parable-ultra-deluxe.json"
       },
       "gameIds": {
@@ -2541,7 +2541,7 @@
           "1703340"
         ]
       },
-      "hash": "7e4fdf5f43aad145617fb5d298481f2672d790cf59b7aaca740375dc4556356c",
+      "hash": "0e296247509f730a38e6607abaf032c7c09b738cb22c365193351f61fda90cb2",
       "id": "config-everyone-the-stanley-parable-ultra-deluxe",
       "install": {
         "copy": [
@@ -2568,7 +2568,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Thomas Was Alone.",
       "download": {
-        "id": "7e74481c46db",
+        "id": "fd901c5c905b",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/thomas-was-alone.json"
       },
       "gameIds": {
@@ -2579,7 +2579,7 @@
           "220780"
         ]
       },
-      "hash": "1803b022aa2376bb5041087350e46854a781802e264cd05081c821690600c3b1",
+      "hash": "eba8badf7c81f81cd9b10b2c6908e70ca1c9033d3a65c9aa78aea7c49b4cd1bc",
       "id": "config-everyone-thomas-was-alone",
       "install": {
         "copy": [
@@ -2606,7 +2606,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for TOEM.",
       "download": {
-        "id": "7d461b6317f5",
+        "id": "008c458d8814",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/toem.json"
       },
       "gameIds": {
@@ -2621,7 +2621,7 @@
           "1655680"
         ]
       },
-      "hash": "3f10e1841ded4667cf8fd1e95eb0460bad372e5a05f53c1babdfcb7437fd1834",
+      "hash": "b1592feceb1ddf7384ab81b99cbb3edfa37e0f59d4ba62b07211e35d876cadc3",
       "id": "config-everyone-toem",
       "install": {
         "copy": [
@@ -2648,7 +2648,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Untitled Goose Game.",
       "download": {
-        "id": "0a76d8e616ff",
+        "id": "8aee60baac83",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/untitled-goose-game.json"
       },
       "gameIds": {
@@ -2662,7 +2662,7 @@
           "837470"
         ]
       },
-      "hash": "eeaa7a0ca6e6783238e7ef938035d34b21851af6a123baafb7d444b905b53e6b",
+      "hash": "3cc60a22df25581e6ce34d17d8f623489b902b6c5a1673c37492bcdc7819ea02",
       "id": "config-everyone-untitled-goose-game",
       "install": {
         "copy": [
@@ -2689,7 +2689,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Wizard of Legend.",
       "download": {
-        "id": "4939c8897faf",
+        "id": "9e9e05870be4",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/wizard-of-legend.json"
       },
       "gameIds": {
@@ -2708,7 +2708,7 @@
           "813840"
         ]
       },
-      "hash": "e899596fe01ec40e75460d9937b22c87c74d775b7cbae52b9ae39ebc23c60b05",
+      "hash": "8653888e34846761cb1faba2e2b4e070ed29de38e397abfe5fb80b0388422074",
       "id": "config-everyone-wizard-of-legend",
       "install": {
         "copy": [
@@ -2735,7 +2735,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Ynglet.",
       "download": {
-        "id": "a9a394a0755f",
+        "id": "75df47be252b",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/ynglet.json"
       },
       "gameIds": {
@@ -2746,7 +2746,7 @@
           "1015920"
         ]
       },
-      "hash": "86d9c20d7fb611be002acbfb186dcf90bc4ab04a5cc105cc667282087e07094f",
+      "hash": "e2f3c274473743aaa51648f89a41f9ff4fe117f783a853141cf3a9d469264d96",
       "id": "config-everyone-ynglet",
       "install": {
         "copy": [
@@ -2773,7 +2773,7 @@
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Yooka-Laylee.",
       "download": {
-        "id": "fe20f5d53188",
+        "id": "6edd5e09635e",
         "url": "{{DatabaseUrlBase}}/config-db/1/everyone/yooka-laylee.json"
       },
       "gameIds": {
@@ -2789,7 +2789,7 @@
           "426750"
         ]
       },
-      "hash": "514053de50de9844e0386330fcede654865510ec423f6f8a8dd16596dd98c23a",
+      "hash": "85eca38bc60b203c6b13a70c070fd185ac91abefcf49a2485999b9aa3f6e5369",
       "id": "config-everyone-yooka-laylee",
       "install": {
         "copy": [
