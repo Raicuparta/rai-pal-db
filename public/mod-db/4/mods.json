@@ -11651,13 +11651,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "112626PR43GTADispatch",
-        "releaseDate": "2026-11-26T17:48:04Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/112626PR43GTADispatch/MONODIBRuevr.zip"
+        "id": "120626ChooseYourEyeStreaming",
+        "releaseDate": "2026-12-05T20:29:24Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/120626ChooseYourEyeStreaming/DIBRMONOuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "1daffd977174ab1fec7e861548ca7a889283c9fd08a9af84677c98c8c26cc63a",
+      "hash": "1ee4b5a745653fa2675c2f630b6ecdbbff43a8d7c91b83f59f402f8852aaf518",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -11713,13 +11713,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "112626PR43GTADispatch",
-        "releaseDate": "2026-11-26T17:45:59Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/112626PR43GTADispatch/uevr.zip"
+        "id": "120626ChooseYourEyeStreaming",
+        "releaseDate": "2026-12-05T20:27:33Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/120626ChooseYourEyeStreaming/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "9a68aa4f3734bb0d459e5f090ae405bd6ae2163d28e345a6660304516016b78b",
+      "hash": "25c85c5f5dbcaa41117c922056151a4e92d2306109a6f4f5fc6c03e78f168694",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
