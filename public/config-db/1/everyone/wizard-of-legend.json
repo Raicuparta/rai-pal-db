@@ -1,5 +1,5 @@
 {
-	"$schema": "https://raw.githubusercontent.com/Raicuparta/rai-pal-db/refs/heads/main/public/config-db/1/everyone/0-schema.json",
+	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
 	"BaseScale": 2,
 	"LocalPlayer": {
 		"Include": [
@@ -8,9 +8,6 @@
 				"ChildPath": "PlayerSprite/HeadPosition"
 			}
 		]
-	},
-	"Text": {
-		"TextScale": 1.5
 	},
 	"RemotePlayer": {
 		"EulerAnglesOffset": "0,130,0"

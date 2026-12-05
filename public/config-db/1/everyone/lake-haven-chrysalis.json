@@ -1,6 +1,5 @@
 {
-	"$schema": "https://raw.githubusercontent.com/Raicuparta/rai-pal-db/refs/heads/main/public/config-db/1/everyone/0-schema.json",
-	"BaseScale": 1,
+	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
 	"LocalPlayer": {
 		"Include": [
 			{
@@ -8,14 +7,6 @@
 				"ChildPath": "ZekeRigged/ZekeArmature/Pelvis/LowerTorso/UpperTorso/Head"
 			}
 		]
-	},
-	"Text": {
-		"TextScale": 1,
-		"FontName": ""
-	},
-	"RemotePlayer": {
-		"PositionOffset": "0,0,0",
-		"EulerAnglesOffset": "0,0,0"
 	},
 	"Rendering": {
 		"ShaderName": "PSX/PSXLit"

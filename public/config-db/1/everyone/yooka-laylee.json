@@ -1,12 +1,12 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Raicuparta/rai-pal-db/refs/heads/main/public/config-db/1/everyone/0-schema.json",
-  "BaseScale": 2,
-  "LocalPlayer": {
-    "Include": [
-      {
-        "Tag": "Player",
-        "ChildPath": "YookaLaylee_combined/ALL_BASE/BASE/BACK/BACK_A/NECK/HEAD"
-      }
-    ]
-  }
+	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
+	"BaseScale": 2,
+	"LocalPlayer": {
+		"Include": [
+			{
+				"Tag": "Player",
+				"ChildPath": "YookaLaylee_combined/ALL_BASE/BASE/BACK/BACK_A/NECK/HEAD"
+			}
+		]
+	}
 }
