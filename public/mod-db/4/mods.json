@@ -11683,13 +11683,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "120726subnautica2luaapi",
-        "releaseDate": "2026-12-06T05:43:31Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/120726subnautica2luaapi/DIBRMONOuevr.zip"
+        "id": "subnautica2compatibilityupdate",
+        "releaseDate": "2026-12-06T19:14:00Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/subnautica2compatibilityupdate/DIBRMONOuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "5759ca2b42f5dba906c903516632103d64fb8cab68fb5b8d08002e47793bbc31",
+      "hash": "38dc95becf0ce1c040ff136f2c969c24416692cd71d8ea63dc4c076ea91c3307",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -11745,13 +11745,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "120726subnautica2luaapi",
-        "releaseDate": "2026-12-06T05:41:53Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/120726subnautica2luaapi/uevr.zip"
+        "id": "subnautica2compatibilityupdate",
+        "releaseDate": "2026-12-06T19:12:06Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/subnautica2compatibilityupdate/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "57bbcf10a922a63e910780c8db5406c93f22147f9954fd58e62bbffe3a8d3182",
+      "hash": "d7d35fe742b795976cd42d3dee8988a0a99f4492966080aa2dbdd18c03baa245",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
