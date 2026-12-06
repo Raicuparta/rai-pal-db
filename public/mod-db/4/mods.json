@@ -6974,9 +6974,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.0",
-        "releaseDate": "2026-12-06T16:09:06Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.0/everyone-godot-3.zip"
+        "id": "v1.0.1",
+        "releaseDate": "2026-12-06T16:38:12Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "cbba542c06ba83a010939adb7560613568d2658161b4986a001a22b75569ff61",
+      "hash": "44defd03c5a4687e1aa245425562beae2d52c9519124b748bc5f650bd6993757",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7028,9 +7028,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.0",
-        "releaseDate": "2026-12-06T16:09:06Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.0/everyone-godot-4.zip"
+        "id": "v1.0.1",
+        "releaseDate": "2026-12-06T16:38:12Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -7038,7 +7038,7 @@
           "major": 4
         }
       },
-      "hash": "6b26efa0416d04412335f60e7c2d297aceb16d78f239bbc1f3f9312edc690686",
+      "hash": "c65eb628e25d8e4e7ff4cd0325dcbafa453160babd7c7aeabbc9637588aa8e9e",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7079,12 +7079,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.0",
-        "releaseDate": "2026-12-06T16:09:06Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.0/everyone-unity-il2cpp.zip"
+        "id": "v1.0.1",
+        "releaseDate": "2026-12-06T16:38:12Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "2de122054e9bf8611a201ffe2510a20ecae124ace02eddab231cebf93e5c53c7",
+      "hash": "c36f27ced44ee960e97f6c7a83009336b22fe1ebc4e9d4b5b8ec035791766999",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7135,12 +7135,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.0",
-        "releaseDate": "2026-12-06T16:09:06Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.0/everyone-unity-mono.zip"
+        "id": "v1.0.1",
+        "releaseDate": "2026-12-06T16:38:12Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "02a7038c308c0f8d2742f3bd1f850c8ec69e781a9e36a5bb7b13361893594ca4",
+      "hash": "bd3005dd6414ed381532cc23dce078e78d8d4fc214fee8eb455e18f36b9bf6fb",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7191,12 +7191,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.0",
-        "releaseDate": "2026-12-06T16:09:06Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.0/everyone-unreal.zip"
+        "id": "v1.0.1",
+        "releaseDate": "2026-12-06T16:38:12Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "2c92b3e56410f511a22915246e7d06dfa74661a3b1e64ab813c400acd619dab7",
+      "hash": "8fcd4dd4d1caab21351d1d00dca9cef15fa37dfa7d982570e518d6d10cc8aee3",
       "id": "everyone-ue",
       "install": {
         "extract": [
