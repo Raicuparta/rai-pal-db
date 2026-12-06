@@ -6987,7 +6987,7 @@
           "major": 3
         }
       },
-      "hash": "c659712b161cfa00de5e4fded32b8c215dcd7172d0dea36696f7ebdf6fc8aa6d",
+      "hash": "71fd6be9cc0a613f8167d620124a3ff0d3433f008ef12a3c99a76cb3ddbd3070",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7002,6 +7002,14 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone/raicuparta.everyone.json",
+          "type": "File"
+        },
+        {
+          "path": "{{SharedModsPath}}/everyone/global-settings.json",
+          "type": "File"
         }
       ],
       "requiredDependencies": [
@@ -7030,7 +7038,7 @@
           "major": 4
         }
       },
-      "hash": "eeda66f1f6ec3ee5e69853932738783e63055cad2ce5624ce3e87b19bff37284",
+      "hash": "757ba064d30fb7908289b5505e781dbcc1f928a4c8c515ec9290458f6296f4ea",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7045,6 +7053,14 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone/raicuparta.everyone.json",
+          "type": "File"
+        },
+        {
+          "path": "{{SharedModsPath}}/everyone/global-settings.json",
+          "type": "File"
         }
       ],
       "requiredDependencies": [
@@ -7068,7 +7084,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "74335403cb94190550a33d3485320e5025c4ffdf0dcb6222f4f93b33220ccb05",
+      "hash": "6f8d38a4d690c2cf2ab394d5960c1707bc7aed4c1ebcb72afd127fa0c22f45cd",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7096,6 +7112,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
           "type": "File"
+        },
+        {
+          "path": "{{SharedModsPath}}/everyone/global-settings.json",
+          "type": "File"
         }
       ],
       "requiredDependencies": [
@@ -7120,7 +7140,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "c8d6c553a513a31e0e0dc5ac7d0bbb3c4062d27bb1cc20aa457309d4eace2881",
+      "hash": "0ff347cdf11dcc788ba3426dacb874f711399b637180d64bc643181062c12a8e",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7148,6 +7168,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
           "type": "File"
+        },
+        {
+          "path": "{{SharedModsPath}}/everyone/global-settings.json",
+          "type": "File"
         }
       ],
       "requiredDependencies": [
@@ -7172,7 +7196,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v0.8.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "4e4a726a4a6b38254c4967e8a52b3475e1f6ef6f113bb550496713b1055659b5",
+      "hash": "de286c9ba7c08c904008a67dc210c627b443ae132ce3344b009da63b1574ec4a",
       "id": "everyone-ue",
       "install": {
         "extract": [
@@ -7193,6 +7217,14 @@
         {
           "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts/raicuparta.everyone.json",
+          "type": "File"
+        },
+        {
+          "path": "{{SharedModsPath}}/everyone/global-settings.json",
+          "type": "File"
         }
       ],
       "requiredDependencies": [
@@ -11651,13 +11683,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "120626ChooseYourEyeStreaming",
-        "releaseDate": "2026-12-05T20:29:24Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/120626ChooseYourEyeStreaming/DIBRMONOuevr.zip"
+        "id": "120726subnautica2luaapi",
+        "releaseDate": "2026-12-06T05:43:31Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/120726subnautica2luaapi/DIBRMONOuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "1ee4b5a745653fa2675c2f630b6ecdbbff43a8d7c91b83f59f402f8852aaf518",
+      "hash": "5759ca2b42f5dba906c903516632103d64fb8cab68fb5b8d08002e47793bbc31",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -11713,13 +11745,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "120626ChooseYourEyeStreaming",
-        "releaseDate": "2026-12-05T20:27:33Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/120626ChooseYourEyeStreaming/uevr.zip"
+        "id": "120726subnautica2luaapi",
+        "releaseDate": "2026-12-06T05:41:53Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/120726subnautica2luaapi/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "25c85c5f5dbcaa41117c922056151a4e92d2306109a6f4f5fc6c03e78f168694",
+      "hash": "57bbcf10a922a63e910780c8db5406c93f22147f9954fd58e62bbffe3a8d3182",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [

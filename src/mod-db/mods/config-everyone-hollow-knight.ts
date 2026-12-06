@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-hollow-knight", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "hollow-knight",
 		gameName: "Hollow Knight",
 		gameIds: {

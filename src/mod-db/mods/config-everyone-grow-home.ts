@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-grow-home", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "grow-home",
 		gameName: "Grow Home",
 		gameIds: {

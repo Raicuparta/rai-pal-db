@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-risk-of-rain", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "risk-of-rain",
 		gameName: "Risk of Rain",
 		gameIds: {

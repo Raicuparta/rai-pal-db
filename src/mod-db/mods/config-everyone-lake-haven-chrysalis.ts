@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-lake-haven-chrysalis", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "lake-haven-chrysalis",
 		gameName: "Lake Haven - Chrysalis",
 		gameIds: {

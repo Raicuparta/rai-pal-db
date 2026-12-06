@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-disco-elysium", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "disco-elysium",
 		gameName: "Disco Elysium",
 		gameIds: {

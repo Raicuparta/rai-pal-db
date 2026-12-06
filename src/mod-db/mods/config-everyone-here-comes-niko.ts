@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-here-comes-niko", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "here-comes-niko",
 		gameName: "Here Comes Niko!",
 		gameIds: {

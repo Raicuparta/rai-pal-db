@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-else-heart-break", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "else-heart-break",
 		gameName: "Else Heart.Break()",
 		gameIds: {

@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-untitled-goose-game", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "untitled-goose-game",
 		gameName: "Untitled Goose Game",
 		gameIds: {

@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-lil-gator-game", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "lil-gator-game",
 		gameName: "Lil Gator Game",
 		gameIds: {

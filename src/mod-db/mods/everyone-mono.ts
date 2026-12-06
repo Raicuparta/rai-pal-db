@@ -1,5 +1,5 @@
 import { bepinexModBase } from "../helpers/bepinex-mods.ts";
-import { everyoneBase } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 import { getLatestFromGitHub } from "../helpers/github.ts";
 import { defineMod } from "../mod.ts";
 
@@ -13,7 +13,7 @@ export default defineMod("everyone-mono", async () => {
 
 	return {
 		...base.base,
-		...everyoneBase,
+		...everyone.base,
 		unityBackend: "Mono",
 		optionalDependencies: [{ tag: "everyone-config" }],
 		download: mono,
@@ -23,8 +23,9 @@ export default defineMod("everyone-mono", async () => {
 		},
 		paths: [
 			base.paths.plugin(),
-			base.paths.config("raicuparta.everyone.json"),
+			{ path: everyone.paths.unityConfig(), type: "File" },
 			base.paths.logOutput(),
+			everyone.paths.sharedSettings(),
 		],
 	};
 });

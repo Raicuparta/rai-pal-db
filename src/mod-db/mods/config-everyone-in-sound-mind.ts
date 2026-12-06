@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-in-sound-mind", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "in-sound-mind",
 		gameName: "In Sound Mind",
 		gameIds: {

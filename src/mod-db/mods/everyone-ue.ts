@@ -1,4 +1,4 @@
-import { everyoneBase } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 import { getLatestFromGitHub } from "../helpers/github.ts";
 import { defineMod } from "../mod.ts";
 import { token } from "../replacement-tokens.ts";
@@ -6,6 +6,7 @@ import { token } from "../replacement-tokens.ts";
 export default defineMod("everyone-ue", async () => {
 	const id = "everyone-ue";
 	const modFolder = `${token.GameInstalledModsPath}/ue4ss/Mods/${id}`;
+	const configPath = everyone.paths.unrealConfig(modFolder);
 
 	const { unreal } = await getLatestFromGitHub(
 		{ owner: "raicuparta", repo: "everyone-client" },
@@ -13,7 +14,7 @@ export default defineMod("everyone-ue", async () => {
 	);
 
 	return {
-		...everyoneBase,
+		...everyone.base,
 		engine: "Unreal",
 		download: unreal,
 		requiredDependencies: [{ modId: "ue4ss" }],
@@ -22,6 +23,10 @@ export default defineMod("everyone-ue", async () => {
 			extract: [{ source: "scripts", destination: `${modFolder}/scripts` }],
 			write: [{ content: "", destination: `${modFolder}/enabled.txt` }],
 		},
-		paths: [{ path: modFolder, type: "Folder" }],
+		paths: [
+			{ path: modFolder, type: "Folder" },
+			{ path: configPath, type: "File" },
+			everyone.paths.sharedSettings(),
+		],
 	};
 });

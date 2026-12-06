@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-thomas-was-alone", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "thomas-was-alone",
 		gameName: "Thomas Was Alone",
 		gameIds: {

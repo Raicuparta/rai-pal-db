@@ -1,8 +1,8 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod("config-everyone-yooka-laylee", () =>
-	everyoneConfig({
+	everyone.config({
 		gameSlug: "yooka-laylee",
 		gameName: "Yooka-Laylee",
 		gameIds: {

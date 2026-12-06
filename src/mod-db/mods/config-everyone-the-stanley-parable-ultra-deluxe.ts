@@ -1,10 +1,10 @@
 import { defineMod } from "../mod.ts";
-import { everyoneConfig } from "../helpers/everyone.ts";
+import { everyone } from "../helpers/everyone.ts";
 
 export default defineMod(
 	"config-everyone-the-stanley-parable-ultra-deluxe",
 	() =>
-		everyoneConfig({
+		everyone.config({
 			gameSlug: "the-stanley-parable-ultra-deluxe",
 			gameName: "The Stanley Parable: Ultra Deluxe",
 			gameIds: {
