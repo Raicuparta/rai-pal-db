@@ -1769,44 +1769,6 @@
       "website": "https://github.com/Raicuparta/everyone-client"
     },
     {
-      "author": "3nigma",
-      "description": "Recommended Everyone config for Escape from Duckov.",
-      "download": {
-        "id": "2e11f44fcb15",
-        "url": "{{DatabaseUrlBase}}/config-db/1/everyone/escape-from-duckov.json"
-      },
-      "gameIds": {
-        "NormalizedExecutable": [
-          "duckov"
-        ],
-        "Steam": [
-          "3167020"
-        ]
-      },
-      "hash": "5dafad10d053d80fcd26de2d08e0801d21fc0d30e577542a376d78922781bb15",
-      "id": "config-everyone-escape-from-duckov",
-      "install": {
-        "copy": [
-          {
-            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json"
-          }
-        ],
-        "dependencyOnly": true,
-        "installKind": "PerGame"
-      },
-      "paths": [
-        {
-          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json",
-          "type": "File"
-        }
-      ],
-      "tags": [
-        "everyone-config"
-      ],
-      "title": "Everyone Config for Escape from Duckov",
-      "website": "https://github.com/Raicuparta/everyone-client"
-    },
-    {
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Gris.",
       "download": {
@@ -7091,9 +7053,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.1",
-        "releaseDate": "2026-12-06T16:38:12Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-godot-3.zip"
+        "id": "v1.1.0",
+        "releaseDate": "2026-12-07T18:52:21Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.1.0/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -7104,7 +7066,7 @@
           "major": 3
         }
       },
-      "hash": "44defd03c5a4687e1aa245425562beae2d52c9519124b748bc5f650bd6993757",
+      "hash": "4792b6922b0a54ead60feba6bdda4ebc23fc5478b4f52303a2261a17d9a0c483",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -7145,9 +7107,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.1",
-        "releaseDate": "2026-12-06T16:38:12Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-godot-4.zip"
+        "id": "v1.1.0",
+        "releaseDate": "2026-12-07T18:52:21Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.1.0/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -7155,7 +7117,7 @@
           "major": 4
         }
       },
-      "hash": "c65eb628e25d8e4e7ff4cd0325dcbafa453160babd7c7aeabbc9637588aa8e9e",
+      "hash": "dd999b6e84f85a484b0996999a2a79dc32ab025d9929b94aedcdfb746f9fddda",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -7196,12 +7158,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.1",
-        "releaseDate": "2026-12-06T16:38:12Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unity-il2cpp.zip"
+        "id": "v1.1.0",
+        "releaseDate": "2026-12-07T18:52:21Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.1.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "c36f27ced44ee960e97f6c7a83009336b22fe1ebc4e9d4b5b8ec035791766999",
+      "hash": "ba5f61abf6512d9abefd7fcc1fca1bf689e6bb094844e8086a7afb0dbb767814",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -7252,12 +7214,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.1",
-        "releaseDate": "2026-12-06T16:38:12Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unity-mono.zip"
+        "id": "v1.1.0",
+        "releaseDate": "2026-12-07T18:52:21Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.1.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "bd3005dd6414ed381532cc23dce078e78d8d4fc214fee8eb455e18f36b9bf6fb",
+      "hash": "20273fc06de5f5394612ec6bf43b1d5091e22f8d7c7cf1679759ad525d278e25",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -7308,12 +7270,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v1.0.1",
-        "releaseDate": "2026-12-06T16:38:12Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.0.1/everyone-unreal.zip"
+        "id": "v1.1.0",
+        "releaseDate": "2026-12-07T18:52:21Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v1.1.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "8fcd4dd4d1caab21351d1d00dca9cef15fa37dfa7d982570e518d6d10cc8aee3",
+      "hash": "62616b2db3ab10d6833f197160fa64b37bc0e602b389e34445ede2d0ea99b3d6",
       "id": "everyone-ue",
       "install": {
         "extract": [
