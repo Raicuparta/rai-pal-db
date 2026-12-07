@@ -41,12 +41,14 @@ export const everyone = {
 		gameSlug,
 		gameName,
 		gameIds,
-	}: ConfigModOptions): Promise<ModData> {
+		author = "Raicuparta",
+	}: ConfigModOptions & { author?: string }): Promise<ModData> {
 		const destination = everyone.paths.unityConfig();
 
 		return {
 			...everyone.base,
 			tags: ["everyone-config"],
+			author,
 			gameIds,
 			title: `Everyone Config for ${gameName}`,
 			description: `Recommended Everyone config for ${gameName}.`,

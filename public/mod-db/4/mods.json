@@ -1690,6 +1690,44 @@
       "website": "https://github.com/Raicuparta/everyone-client"
     },
     {
+      "author": "3nigma",
+      "description": "Recommended Everyone config for Escape from Duckov.",
+      "download": {
+        "id": "2e11f44fcb15",
+        "url": "{{DatabaseUrlBase}}/config-db/1/everyone/escape-from-duckov.json"
+      },
+      "gameIds": {
+        "NormalizedExecutable": [
+          "duckov"
+        ],
+        "Steam": [
+          "3167020"
+        ]
+      },
+      "hash": "5dafad10d053d80fcd26de2d08e0801d21fc0d30e577542a376d78922781bb15",
+      "id": "config-everyone-escape-from-duckov",
+      "install": {
+        "copy": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json"
+          }
+        ],
+        "dependencyOnly": true,
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "everyone-config"
+      ],
+      "title": "Everyone Config for Escape from Duckov",
+      "website": "https://github.com/Raicuparta/everyone-client"
+    },
+    {
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Gris.",
       "download": {
@@ -9366,13 +9404,13 @@
       "author": "BrianGilbert",
       "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs.",
       "download": {
-        "id": "v2026.11.27",
-        "releaseDate": "2026-11-27T00:31:55Z",
-        "url": "https://github.com/BrianGilbert/bepinex-ogs-ts/releases/download/v2026.11.27/bepinex_ogs_telemetry-2026.11.27-win64.zip"
+        "id": "v2026.12.07.29",
+        "releaseDate": "2026-12-07T10:45:36Z",
+        "url": "https://github.com/BrianGilbert/bepinex-ogs-ts/releases/download/v2026.12.07.29/bepinex_ogs_telemetry-2026.12.07.29-win64.zip"
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "0e794e15847820ddc2540c5a5dd3b1b58c0ba61318b2fe184098e6eef1a8dc9a",
+      "hash": "2f1c5d4fccbd6f4019d6ad3fecb5f57951b507846a3d19301dc05dfcb1d471ff",
       "id": "ogs-bepinex-il2cpp",
       "install": {
         "extract": [
@@ -9414,13 +9452,13 @@
       "author": "BrianGilbert",
       "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs.",
       "download": {
-        "id": "v2026.11.27",
-        "releaseDate": "2026-11-27T00:31:55Z",
-        "url": "https://github.com/BrianGilbert/bepinex-ogs-ts/releases/download/v2026.11.27/bepinex_ogs_telemetry-2026.11.27-win64.zip"
+        "id": "v2026.12.07.29",
+        "releaseDate": "2026-12-07T10:45:36Z",
+        "url": "https://github.com/BrianGilbert/bepinex-ogs-ts/releases/download/v2026.12.07.29/bepinex_ogs_telemetry-2026.12.07.29-win64.zip"
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "b77b68b420fc519fe5a3606d9164c35577b14e0217333b99ce8dd10452206752",
+      "hash": "a9a659f16c551daa543ecba8d288a2fbf96c54651cbe33a8a5a8d2bab7131f8d",
       "id": "ogs-bepinex-mono",
       "install": {
         "extract": [
@@ -9462,13 +9500,13 @@
       "author": "BrianGilbert",
       "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UE4SS injects.",
       "download": {
-        "id": "v2026.11.27",
-        "releaseDate": "2026-11-27T00:32:42Z",
-        "url": "https://github.com/BrianGilbert/ue4ss-ogs-ts/releases/download/v2026.11.27/ue4ss_ogs_telemetry-2026.11.27-win64.zip"
+        "id": "v2026.12.07.29",
+        "releaseDate": "2026-12-07T10:48:30Z",
+        "url": "https://github.com/BrianGilbert/ue4ss-ogs-ts/releases/download/v2026.12.07.29/ue4ss_ogs_telemetry-2026.12.07.29-win64.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "2c75321bc88d1cee014c7b449341094be2edc4f3f74879ed7c31a3ca2d88c97c",
+      "hash": "7b28f2c25ec0bf5aa820df0814132228e222d1aa101078e035a907b584c8514a",
       "id": "ogs-ue4ss",
       "install": {
         "extract": [
@@ -9505,13 +9543,13 @@
       "author": "BrianGilbert",
       "description": "Publishes motion telemetry (pose and body dynamics) on the local network for motion rigs, from any Unreal game UEVR injects.",
       "download": {
-        "id": "v2026.11.27",
-        "releaseDate": "2026-11-27T00:31:42Z",
-        "url": "https://github.com/BrianGilbert/uevr-ogs-ts/releases/download/v2026.11.27/uevr_ogs_telemetry-2026.11.27-win64.zip"
+        "id": "v2026.12.07.28",
+        "releaseDate": "2026-12-07T10:48:11Z",
+        "url": "https://github.com/BrianGilbert/uevr-ogs-ts/releases/download/v2026.12.07.28/uevr_ogs_telemetry-2026.12.07.28-win64.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "96fc958fde455355375e29bebb8221052466299b12ae3c9fd29505d86ef174af",
+      "hash": "985ae1ee094f3750720b1ea6bd180c905ad10e7be85f66e5b22d3eab4eaa5ad0",
       "id": "ogs-uevr",
       "install": {
         "extract": [

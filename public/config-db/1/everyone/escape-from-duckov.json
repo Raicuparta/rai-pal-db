@@ -1,0 +1,15 @@
+{
+	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
+	"BaseScale": 2,
+	"LocalPlayer": {
+		"Include": [
+			{
+				"Component": "CharacterModel",
+				"ObjectName": "0_CharacterModel_Custom_Template(Clone)"
+			}
+		]
+	},
+	"RemotePlayer": {
+		"PositionOffset": "0,1,0"
+	}
+}
