@@ -1,0 +1,14 @@
+{
+	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
+	"LocalPlayer": {
+		"Include": [
+			{
+				"Tag": "Player",
+				"Component": "EggCoreData"
+			},
+			{
+				"Tag": "Player"
+			}
+		]
+	}
+}

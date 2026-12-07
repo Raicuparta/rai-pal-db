@@ -1649,6 +1649,47 @@
       "website": "https://github.com/Raicuparta/everyone-client"
     },
     {
+      "author": "3nigma",
+      "description": "Recommended Everyone config for Egging On.",
+      "download": {
+        "id": "341e0faaa7e6",
+        "url": "{{DatabaseUrlBase}}/config-db/1/everyone/egging-on.json"
+      },
+      "gameIds": {
+        "NormalizedExecutable": [
+          "eggingon"
+        ],
+        "Steam": [
+          "2897610"
+        ],
+        "Xbox": [
+          "9PDKDBQGG2N2"
+        ]
+      },
+      "hash": "e4d1dc4fd257a381952fdbcbc1c48b40b5a0305fd38c1d7917bd699839902ddd",
+      "id": "config-everyone-egging-on",
+      "install": {
+        "copy": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json"
+          }
+        ],
+        "dependencyOnly": true,
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "everyone-config"
+      ],
+      "title": "Everyone Config for Egging On",
+      "website": "https://github.com/Raicuparta/everyone-client"
+    },
+    {
       "author": "Raicuparta",
       "description": "Recommended Everyone config for Else Heart.Break().",
       "download": {
@@ -1687,6 +1728,44 @@
         "everyone-config"
       ],
       "title": "Everyone Config for Else Heart.Break()",
+      "website": "https://github.com/Raicuparta/everyone-client"
+    },
+    {
+      "author": "3nigma",
+      "description": "Recommended Everyone config for Escape from Duckov.",
+      "download": {
+        "id": "2e11f44fcb15",
+        "url": "{{DatabaseUrlBase}}/config-db/1/everyone/escape-from-duckov.json"
+      },
+      "gameIds": {
+        "NormalizedExecutable": [
+          "duckov"
+        ],
+        "Steam": [
+          "3167020"
+        ]
+      },
+      "hash": "5dafad10d053d80fcd26de2d08e0801d21fc0d30e577542a376d78922781bb15",
+      "id": "config-everyone-escape-from-duckov",
+      "install": {
+        "copy": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json"
+          }
+        ],
+        "dependencyOnly": true,
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/raicuparta.everyone.json",
+          "type": "File"
+        }
+      ],
+      "tags": [
+        "everyone-config"
+      ],
+      "title": "Everyone Config for Escape from Duckov",
       "website": "https://github.com/Raicuparta/everyone-client"
     },
     {
