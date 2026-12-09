@@ -1,7 +1,0 @@
-{
-	"$schema": "https://raw.githubusercontent.com/everyone-is-here/everyone-client/refs/heads/main/projects/library/schema/everyone-config-schema.json",
-	"BaseScale": 3,
-	"Rendering": {
-		"RenderQueue": 5000
-	}
-}

@@ -1,9 +1,7 @@
-import type { ModBase, ModData, ModPath } from "../mod.ts";
+import type { ModBase, ModPath } from "../mod.ts";
 import { sharedModFolder } from "../paths.ts";
-import { bepinexConfigPath } from "./bepinex-paths.ts";
-import { configDownload, type ConfigModOptions } from "./config-database.ts";
 
-const configFileName = "raicuparta.everyone.json";
+const configFileName = "my-config.json";
 
 const sharedSettingsPath: ModPath = {
 	path: `${sharedModFolder("everyone")}/global-settings.json`,
@@ -23,42 +21,17 @@ export const everyone = {
 	>,
 
 	paths: {
-		unityConfig(): string {
-			return bepinexConfigPath(configFileName);
+		unityConfig(modFolder: string, clientFolder: string): string {
+			return `${modFolder}/${clientFolder}/native/${configFileName}`;
 		},
 		godotConfig(modFolder: string): string {
-			return `${modFolder}/${configFileName}`;
+			return `${modFolder}/native/${configFileName}`;
 		},
 		unrealConfig(modFolder: string): string {
-			return `${modFolder}/scripts/${configFileName}`;
+			return `${modFolder}/scripts/native/${configFileName}`;
 		},
 		sharedSettings(): ModPath {
 			return sharedSettingsPath;
 		},
-	},
-
-	async config({
-		gameSlug,
-		gameName,
-		gameIds,
-		author = "Raicuparta",
-	}: ConfigModOptions & { author?: string }): Promise<ModData> {
-		const destination = everyone.paths.unityConfig();
-
-		return {
-			...everyone.base,
-			tags: ["everyone-config"],
-			author,
-			gameIds,
-			title: `Everyone Config for ${gameName}`,
-			description: `Recommended Everyone config for ${gameName}.`,
-			download: await configDownload(`everyone/${gameSlug}.json`),
-			install: {
-				installKind: "PerGame",
-				dependencyOnly: true,
-				copy: [{ destination }],
-			},
-			paths: [{ path: destination, type: "File" }],
-		};
 	},
 };

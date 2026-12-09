@@ -15,7 +15,6 @@ export default defineMod("everyone-il2cpp", async () => {
 		...base.base,
 		...everyone.base,
 		unityBackend: "Il2Cpp",
-		optionalDependencies: [{ tag: "everyone-config" }],
 		download: il2cpp,
 		install: {
 			installKind: base.installKind,
@@ -23,7 +22,7 @@ export default defineMod("everyone-il2cpp", async () => {
 		},
 		paths: [
 			base.paths.plugin(),
-			{ path: everyone.paths.unityConfig(), type: "File" },
+			{ path: everyone.paths.unityConfig(base.pluginFolder, "EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR"), type: "File" },
 			base.paths.logOutput(),
 			everyone.paths.sharedSettings(),
 		],

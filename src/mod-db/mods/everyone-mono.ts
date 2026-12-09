@@ -15,7 +15,6 @@ export default defineMod("everyone-mono", async () => {
 		...base.base,
 		...everyone.base,
 		unityBackend: "Mono",
-		optionalDependencies: [{ tag: "everyone-config" }],
 		download: mono,
 		install: {
 			installKind: base.installKind,
@@ -23,7 +22,7 @@ export default defineMod("everyone-mono", async () => {
 		},
 		paths: [
 			base.paths.plugin(),
-			{ path: everyone.paths.unityConfig(), type: "File" },
+			{ path: everyone.paths.unityConfig(base.pluginFolder, "EveryoneClient.BepInEx5.Mono"), type: "File" },
 			base.paths.logOutput(),
 			everyone.paths.sharedSettings(),
 		],

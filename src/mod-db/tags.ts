@@ -57,10 +57,6 @@ export const tags = {
 		title: "BepInEx Config",
 		description: "Default BepInEx config.",
 	},
-	"everyone-config": {
-		title: "Everyone Config",
-		description: "Recommended Everyone config for a specific game.",
-	},
 	"uuvr-config": {
 		title: "UUVR Config",
 		description: "Recommended UUVR config for a specific game.",

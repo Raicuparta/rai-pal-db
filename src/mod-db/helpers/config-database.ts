@@ -17,7 +17,7 @@ export type ConfigModOptions = {
  * Builds the download info for a config file in the config database.
  * The download id is a hash of the file contents, so clients know when it changed.
  *
- * @param path Path of the file within the config database, e.g. `everyone/ksp.json`.
+ * @param path Path of the file within the config database, e.g. `uuvr/ksp.cfg`.
  */
 export async function configDownload(path: string): Promise<ModDownload> {
 	const configPath = `config-db/${CONFIG_DATABASE_VERSION}/${path}`;
