@@ -6423,7 +6423,7 @@
           "major": 3
         }
       },
-      "hash": "ef679ae3ef0bb434e87eb9b837b07cff68ee4ead4519948578ff7a2f94c95987",
+      "hash": "f750216038c90539aaaad54b9e15bd6f8e03d80a97327a60d4f2588e665be11b",
       "id": "godot-loader-3",
       "install": {
         "extract": [
@@ -6435,7 +6435,7 @@
         "installKind": "PerGame",
         "write": [
           {
-            "content": "[autoload]\nModLoaderStore=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-3/script-loader.gd\"\n",
+            "content": "[autoload]\nModLoaderStore=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-3/script-loader.gd\"\n\n[logging]\nfile_logging/enable_file_logging=true\nfile_logging/enable_file_logging.pc=true\nfile_logging/log_path=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-3/godot.log\"\nfile_logging/max_log_files=0\n",
             "destination": "{{GameExecutableFolderPath}}/override.cfg"
           }
         ]
@@ -6444,6 +6444,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-3",
           "type": "Folder"
+        },
+        {
+          "path": "{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-3/godot.log",
+          "type": "File"
         }
       ],
       "tags": [
@@ -6465,7 +6469,7 @@
           "major": 4
         }
       },
-      "hash": "7ccf31c90bac33b9a527895c1c1077501bc5b5c7fbd9e9599d9fcb3265a72bc6",
+      "hash": "de577891b3f516a11130ef81fd40c625194ca4b8d4e3ab988ec47020f5797cc8",
       "id": "godot-loader-4",
       "install": {
         "extract": [
@@ -6477,7 +6481,7 @@
         "installKind": "PerGame",
         "write": [
           {
-            "content": "[autoload]\nModLoaderStore=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-4/script-loader.gd\"\n",
+            "content": "[autoload]\nModLoaderStore=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-4/script-loader.gd\"\n\n[debug]\nfile_logging/enable_file_logging=true\nfile_logging/enable_file_logging.pc=true\nfile_logging/log_path=\"{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-4/godot.log\"\nfile_logging/max_log_files=0\n",
             "destination": "{{GameExecutableFolderPath}}/override.cfg"
           }
         ]
@@ -6486,6 +6490,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-4",
           "type": "Folder"
+        },
+        {
+          "path": "{{MaybeWineRoot}}{{GameInstalledModsPath}}/godot-loader-4/godot.log",
+          "type": "File"
         }
       ],
       "tags": [

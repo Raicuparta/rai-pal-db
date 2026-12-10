@@ -12,6 +12,8 @@ export function godotLoader(major: 3 | 4): ModData {
 	const id = `godot-loader-${major}`;
 	const modFolder = `${token.GameInstalledModsPath}/${id}`;
 	const scriptLoaderGdPath = `${modFolder}/script-loader.gd`;
+	const godotLogPath = `${token.MaybeWineRoot}${modFolder}/godot.log`;
+	const loggingSection = major === 3 ? "logging" : "debug";
 
 	return {
 		tags: ["godot-loader"],
@@ -40,6 +42,12 @@ export function godotLoader(major: 3 | 4): ModData {
 				{
 					content: `[autoload]
 ModLoaderStore="${token.MaybeWineRoot}${scriptLoaderGdPath}"
+
+[${loggingSection}]
+file_logging/enable_file_logging=true
+file_logging/enable_file_logging.pc=true
+file_logging/log_path="${godotLogPath}"
+file_logging/max_log_files=0
 `,
 					destination: `${token.GameExecutableFolderPath}/override.cfg`,
 				},
@@ -49,6 +57,10 @@ ModLoaderStore="${token.MaybeWineRoot}${scriptLoaderGdPath}"
 			{
 				type: "Folder",
 				path: modFolder,
+			},
+			{
+				type: "File",
+				path: godotLogPath,
 			},
 		],
 	};
