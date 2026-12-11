@@ -5627,9 +5627,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v2.0.0",
-        "releaseDate": "2026-12-09T12:27:38Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.0.0/everyone-godot-3.zip"
+        "id": "v2.1.0",
+        "releaseDate": "2026-12-10T23:30:29Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-godot-3.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -5640,7 +5640,7 @@
           "major": 3
         }
       },
-      "hash": "d8d139bab96922295843ac4df75408c84b5ada6719b56d4d2311c22fbd640dce",
+      "hash": "65d29b895a32f26b153bf166def123fe2f8c06cc67f831c5131a92a74e2eeefe",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -5681,9 +5681,9 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v2.0.0",
-        "releaseDate": "2026-12-09T12:27:38Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.0.0/everyone-godot-4.zip"
+        "id": "v2.1.0",
+        "releaseDate": "2026-12-10T23:30:29Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-godot-4.zip"
       },
       "engine": "Godot",
       "engineVersionRange": {
@@ -5691,7 +5691,7 @@
           "major": 4
         }
       },
-      "hash": "e302139d9f9d48fc72a93da23195709400a5a99a1303460c213a7818ed8f79e0",
+      "hash": "7dbdf3b49410c75af87ae6a3d76a9cb28da0e674889784d763db19194793d2b9",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -5732,12 +5732,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v2.0.0",
-        "releaseDate": "2026-12-09T12:27:38Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.0.0/everyone-unity-il2cpp.zip"
+        "id": "v2.1.0",
+        "releaseDate": "2026-12-10T23:30:29Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "3255126c508f85b1d213c0356bd8247c18b684fd237384c92bd8a8497bd0e1f2",
+      "hash": "238dbadbeb31e1af97c227e854d51c0b35f48d9c21fcda1dcddf880608e6bfb0",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -5783,12 +5783,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v2.0.0",
-        "releaseDate": "2026-12-09T12:27:38Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.0.0/everyone-unity-mono.zip"
+        "id": "v2.1.0",
+        "releaseDate": "2026-12-10T23:30:29Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "e63badfcfb42649a29dc7986fd20d90294f2e254d09890cfe3db8e0676ee82c7",
+      "hash": "2e201c636e1850330c136d5d3b3514a3ce7f405fe525fd880abc45cd02693051",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -5834,12 +5834,12 @@
       "author": "Raicuparta",
       "description": "Universal multiplayer with proximity voice chat.",
       "download": {
-        "id": "v2.0.0",
-        "releaseDate": "2026-12-09T12:27:38Z",
-        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.0.0/everyone-unreal.zip"
+        "id": "v2.1.0",
+        "releaseDate": "2026-12-10T23:30:29Z",
+        "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "c40607efe78f812b4a0c58b83e70c1e67d331b59e35ab14a3c94466abc8155c9",
+      "hash": "3fb376fe4ff454b290f0442dc6635d9fac71c506590ac82b0a38ef5ce4f00651",
       "id": "everyone-ue",
       "install": {
         "extract": [
@@ -10334,13 +10334,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "subnautica2compatibilityupdate",
-        "releaseDate": "2026-12-06T19:14:00Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/subnautica2compatibilityupdate/DIBRMONOuevr.zip"
+        "id": "121126protonwinepatches_pr46",
+        "releaseDate": "2026-12-11T01:52:57Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121126protonwinepatches_pr46/DIBRMONOuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "38dc95becf0ce1c040ff136f2c969c24416692cd71d8ea63dc4c076ea91c3307",
+      "hash": "624e1f236c393ac874209b330ebffc3dcb522542dcb771e0b1eef463faf7aef3",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -10396,13 +10396,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "subnautica2compatibilityupdate",
-        "releaseDate": "2026-12-06T19:12:06Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/subnautica2compatibilityupdate/uevr.zip"
+        "id": "121126protonwinepatches_pr46",
+        "releaseDate": "2026-12-11T01:50:35Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121126protonwinepatches_pr46/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "d7d35fe742b795976cd42d3dee8988a0a99f4492966080aa2dbdd18c03baa245",
+      "hash": "fd1c1ed255a5c98e0bbb6dc954afe28c54ea138a543103b80b3ae13517984531",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
