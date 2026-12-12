@@ -1,11 +1,11 @@
-import { everyone } from "../helpers/everyone.ts";
+import { everyoneModBase } from "../helpers/everyone.ts";
 import { getLatestFromGitHub } from "../helpers/github.ts";
 import { defineMod } from "../mod.ts";
 import { token } from "../replacement-tokens.ts";
 
 export default defineMod("everyone-godot-4", async () => {
 	const modFolder = `${token.GameInstalledModsPath}/godot-loader-4/mods/everyone`;
-	const configPath = everyone.paths.godotConfig(modFolder);
+	const everyoneBase = everyoneModBase(`${modFolder}/native`);
 
 	const { godot4 } = await getLatestFromGitHub(
 		{ owner: "raicuparta", repo: "everyone-client" },
@@ -13,7 +13,7 @@ export default defineMod("everyone-godot-4", async () => {
 	);
 
 	return {
-		...everyone.base,
+		...everyoneBase.base,
 		engine: "Godot",
 		engineVersionRange: {
 			minimum: { major: 4 },
@@ -26,8 +26,9 @@ export default defineMod("everyone-godot-4", async () => {
 		},
 		paths: [
 			{ path: modFolder, type: "Folder" },
-			{ path: configPath, type: "File" },
-			everyone.paths.sharedSettings(),
+			everyoneBase.paths.config,
+			everyoneBase.paths.sceneDumps,
+			everyoneBase.paths.sharedSettings,
 		],
 	};
 });

@@ -1,5 +1,5 @@
 import { bepinexModBase } from "../helpers/bepinex-mods.ts";
-import { everyone } from "../helpers/everyone.ts";
+import { everyoneModBase } from "../helpers/everyone.ts";
 import { getLatestFromGitHub } from "../helpers/github.ts";
 import { defineMod } from "../mod.ts";
 
@@ -9,22 +9,26 @@ export default defineMod("everyone-il2cpp", async () => {
 		{ il2cpp: (assetName) => assetName.includes("unity-il2cpp") },
 	);
 
-	const base = bepinexModBase("everyone-il2cpp");
+	const bepinexBase = bepinexModBase("everyone-il2cpp");
+	const everyoneBase = everyoneModBase(
+		`${bepinexBase.pluginFolder}/EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR/native`,
+	);
 
 	return {
-		...base.base,
-		...everyone.base,
+		...bepinexBase.base,
+		...everyoneBase.base,
 		unityBackend: "Il2Cpp",
 		download: il2cpp,
 		install: {
-			installKind: base.installKind,
-			extract: [base.extract.plugin()],
+			installKind: bepinexBase.installKind,
+			extract: [bepinexBase.extract.plugin()],
 		},
 		paths: [
-			base.paths.plugin(),
-			{ path: everyone.paths.unityConfig(base.pluginFolder, "EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR"), type: "File" },
-			base.paths.logOutput(),
-			everyone.paths.sharedSettings(),
+			bepinexBase.paths.plugin(),
+			everyoneBase.paths.config,
+			everyoneBase.paths.sceneDumps,
+			bepinexBase.paths.logOutput(),
+			everyoneBase.paths.sharedSettings,
 		],
 	};
 });

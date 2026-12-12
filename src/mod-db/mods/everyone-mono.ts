@@ -1,5 +1,5 @@
 import { bepinexModBase } from "../helpers/bepinex-mods.ts";
-import { everyone } from "../helpers/everyone.ts";
+import { everyoneModBase } from "../helpers/everyone.ts";
 import { getLatestFromGitHub } from "../helpers/github.ts";
 import { defineMod } from "../mod.ts";
 
@@ -9,22 +9,26 @@ export default defineMod("everyone-mono", async () => {
 		{ mono: (assetName) => assetName.includes("unity-mono") },
 	);
 
-	const base = bepinexModBase("everyone-mono");
+	const bepinexBase = bepinexModBase("everyone-mono");
+	const everyoneBase = everyoneModBase(
+		`${bepinexBase.pluginFolder}/EveryoneClient.BepInEx5.Mono/native`,
+	);
 
 	return {
-		...base.base,
-		...everyone.base,
+		...bepinexBase.base,
+		...everyoneBase.base,
 		unityBackend: "Mono",
 		download: mono,
 		install: {
-			installKind: base.installKind,
-			extract: [base.extract.plugin()],
+			installKind: bepinexBase.installKind,
+			extract: [bepinexBase.extract.plugin()],
 		},
 		paths: [
-			base.paths.plugin(),
-			{ path: everyone.paths.unityConfig(base.pluginFolder, "EveryoneClient.BepInEx5.Mono"), type: "File" },
-			base.paths.logOutput(),
-			everyone.paths.sharedSettings(),
+			bepinexBase.paths.plugin(),
+			everyoneBase.paths.config,
+			everyoneBase.paths.sceneDumps,
+			bepinexBase.paths.logOutput(),
+			everyoneBase.paths.sharedSettings,
 		],
 	};
 });

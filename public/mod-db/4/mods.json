@@ -5640,7 +5640,7 @@
           "major": 3
         }
       },
-      "hash": "65d29b895a32f26b153bf166def123fe2f8c06cc67f831c5131a92a74e2eeefe",
+      "hash": "e5b8c5a67f854ded15625d8784536b621e8a7cac01e4f058cc14948e60e3f6d5",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -5659,6 +5659,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone/native/my-config.json",
           "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone/native/scene-dumps",
+          "type": "Folder"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",
@@ -5691,7 +5695,7 @@
           "major": 4
         }
       },
-      "hash": "7dbdf3b49410c75af87ae6a3d76a9cb28da0e674889784d763db19194793d2b9",
+      "hash": "a0b40ce1d7f72904e977727c196e0cdb7ffad128774b99a5676b3e583f87bf79",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -5710,6 +5714,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone/native/my-config.json",
           "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone/native/scene-dumps",
+          "type": "Folder"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",
@@ -5737,7 +5745,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "238dbadbeb31e1af97c227e854d51c0b35f48d9c21fcda1dcddf880608e6bfb0",
+      "hash": "f0dbabdd995623151ec5435055d1e148f2488cbc3f84d521e76c67bb93a10a76",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -5756,6 +5764,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-il2cpp/EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR/native/my-config.json",
           "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-il2cpp/EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR/native/scene-dumps",
+          "type": "Folder"
         },
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
@@ -5788,7 +5800,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "2e201c636e1850330c136d5d3b3514a3ce7f405fe525fd880abc45cd02693051",
+      "hash": "74a53ab075b0860c9d13a0a3f747ff486fa28825f47b2ae7d85b491906bdd045",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -5807,6 +5819,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-mono/EveryoneClient.BepInEx5.Mono/native/my-config.json",
           "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-mono/EveryoneClient.BepInEx5.Mono/native/scene-dumps",
+          "type": "Folder"
         },
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
@@ -5839,7 +5855,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v2.1.0/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "3fb376fe4ff454b290f0442dc6635d9fac71c506590ac82b0a38ef5ce4f00651",
+      "hash": "4974fb6671afa46e98af9a6c273b89ffe4cbdaf027f7aeae3e0886264af97e8b",
       "id": "everyone-ue",
       "install": {
         "extract": [
@@ -5864,6 +5880,10 @@
         {
           "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts/native/my-config.json",
           "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts/native/scene-dumps",
+          "type": "Folder"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",
