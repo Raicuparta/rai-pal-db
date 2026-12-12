@@ -445,14 +445,14 @@
           "minor": 4
         }
       },
-      "hash": "328a95e37ccdecf4df145a1b508b328a9857baa456e99f364710085affc383ca",
+      "hash": "eec44b7e1a2c6c11d8b3ad038b555b5a57380e94b9690fc1ca0159cef16d0549",
       "id": "bepinex-config-legacy",
       "install": {
         "dependencyOnly": true,
         "installKind": "PerGame",
         "write": [
           {
-            "content": "[Logging.Console]\nEnabled = true\nForceBepInExTTYDriver = true\n[Preloader.Entrypoint]\nAssembly = UnityEngine.dll\nType = MonoBehaviour\nMethod = .cctor",
+            "content": "[Logging.Console]\nEnabled = true\nForceBepInExTTYDriver = true\n[Logging.Disk]\nWriteUnityLog = true\n[Preloader.Entrypoint]\nAssembly = UnityEngine.dll\nType = MonoBehaviour\nMethod = .cctor",
             "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/BepInEx.cfg"
           }
         ]
@@ -479,14 +479,14 @@
           "minor": 5
         }
       },
-      "hash": "a591bcf0970ba8f36dea4b4e88adf873f2e28964c8909bcea6a331c030a62711",
+      "hash": "36709f0ffe39957862739ced1514c0b9b38ef7b1f2e51ca5a2efac4d0b359fed",
       "id": "bepinex-config-modern",
       "install": {
         "dependencyOnly": true,
         "installKind": "PerGame",
         "write": [
           {
-            "content": "[Logging.Console]\nEnabled = true\nForceBepInExTTYDriver = true",
+            "content": "[Logging.Console]\nEnabled = true\nForceBepInExTTYDriver = true\n[Logging.Disk]\nWriteUnityLog = true",
             "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/BepInEx.cfg"
           }
         ]

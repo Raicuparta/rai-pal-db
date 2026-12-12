@@ -13,6 +13,8 @@ export default defineMod("bepinex-config-legacy", () =>
 		content: `[Logging.Console]
 Enabled = true
 ForceBepInExTTYDriver = true
+[Logging.Disk]
+WriteUnityLog = true
 [Preloader.Entrypoint]
 Assembly = UnityEngine.dll
 Type = MonoBehaviour

@@ -12,6 +12,8 @@ export default defineMod("bepinex-config-modern", () =>
 		},
 		content: `[Logging.Console]
 Enabled = true
-ForceBepInExTTYDriver = true`,
+ForceBepInExTTYDriver = true
+[Logging.Disk]
+WriteUnityLog = true`,
 	}),
 );
