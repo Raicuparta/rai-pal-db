@@ -27,12 +27,22 @@ export default defineMod("ultrakill-vrtrakill", async () => {
 
 	const base = bepinexModBase("VRTRAKILL");
 
+	// The settings file can sit next to the dll. Leaving it out keeps the
+	// player's settings when the mod updates.
+	const modExtracts = (
+		await zipFolderExtractEntries(
+			download,
+			"BepInEx/plugins/VRTRAKILL",
+			base.pluginFolder,
+		)
+	).filter(({ source }) => !source.endsWith("/VRTRAKILL_Config.json"));
+
 	return {
 		...base.base,
 		tags: ["game-specific-vr"],
 		gameIds: {
-			Steam: ["1229490", "1230260"],
-			Gog: ["1476171749", "1096258712"],
+			Steam: ["1229490"],
+			Gog: ["1476171749"],
 		},
 		title: "VRTRAKILL",
 		author: "NathanKneT",
@@ -45,7 +55,7 @@ export default defineMod("ultrakill-vrtrakill", async () => {
 		install: {
 			installKind: base.installKind,
 			extract: [
-				base.extract.plugin("BepInEx/plugins"),
+				...modExtracts,
 				base.extract.patcher("BepInEx/patchers"),
 				...managedExtracts,
 				...pluginExtracts,
