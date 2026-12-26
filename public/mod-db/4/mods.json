@@ -302,6 +302,22 @@
       "website": "https://github.com/mutars/anvilengine2vr"
     },
     {
+      "author": "junglejuz",
+      "description": "Assassin's Creed IV Black Flag VR mod.",
+      "gameIds": {
+        "Steam": [
+          "242050"
+        ]
+      },
+      "hash": "d62d2e27e1e576ba205d88f12e39db8e1849f3dc95954a4472b967f3879e45e8",
+      "id": "assassins-creed-iv-black-flag-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Assassin's Creed IV Black Flag VR",
+      "website": "https://github.com/junglejuz/Assassins-Creed-IV-Black-Flag-VR"
+    },
+    {
       "author": "Astienth",
       "description": "Astrodogs VR mod.",
       "gameIds": {
@@ -412,6 +428,22 @@
       ],
       "title": "Mount & Blade II: Bannerlord VR",
       "website": "https://github.com/NotLooky/BannerlordVR"
+    },
+    {
+      "author": "junglejuz",
+      "description": "Batman: Arkham Knight VR mod.",
+      "gameIds": {
+        "Steam": [
+          "208650"
+        ]
+      },
+      "hash": "a1e6722529196b4f1013d9f42385cd130a4ac761e83d67fea94b75913735df1f",
+      "id": "batman-arkham-knight-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Batman: Arkham Knight VR",
+      "website": "https://github.com/junglejuz/Batman-Arkham-Knight-VR"
     },
     {
       "author": "StrikeZoneVR / Team Beef",
@@ -1125,6 +1157,22 @@
       "website": "https://github.com/Efraim2704/BladeOfDarknessVR"
     },
     {
+      "author": "DrGonzaga",
+      "description": "Far Cry 3 Blood Dragon VR mod.",
+      "gameIds": {
+        "Steam": [
+          "233270"
+        ]
+      },
+      "hash": "78222ae198a6db4f6d369f46b1010ab7d687349660b987c61a2694c6054e22ca",
+      "id": "blood-dragon-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Far Cry 3 Blood Dragon VR",
+      "website": "https://github.com/DrGonzaga/blood-dragon-vr"
+    },
+    {
       "author": "Game Or Die",
       "description": "Blood VR mod with full motion controls.",
       "gameIds": {
@@ -1204,6 +1252,22 @@
       "website": "https://github.com/AstienVR/Bomb_Rush_Cyberfunk_VR"
     },
     {
+      "author": "Trilex",
+      "description": "Borderlands 3 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "397540"
+        ]
+      },
+      "hash": "ceb312dcbf2f917f0febf59321f806f76715de98f7ccea1de350dcce31a13e75",
+      "id": "borderlands-3-trilex-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Borderlands 3 VR",
+      "website": "https://github.com/trilex07/TrilexModInstaller"
+    },
+    {
       "author": "Mastersellz",
       "description": "Borderlands GOTY Enhanced VR mod with full motion controls.",
       "gameIds": {
@@ -1250,6 +1314,22 @@
       ],
       "title": "GeneralsVR",
       "website": "https://github.com/Gonzorro/GeneralsVR"
+    },
+    {
+      "author": "lambda-gab",
+      "description": "Call of Duty 2 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2630"
+        ]
+      },
+      "hash": "b83d9d41e76aec2eea619bd388c4a15fb0124c53a9a9be5e6a5b5651f01c03c6",
+      "id": "call-of-duty-2-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Call of Duty 2 VR",
+      "website": "https://github.com/lambda-gab/cod2-vr"
     },
     {
       "author": "lambda-gab",
@@ -5426,6 +5506,38 @@
       "website": "https://github.com/praydog/REFramework"
     },
     {
+      "author": "BerZerker96 / praydog",
+      "description": "Dragon's Dogma 2 VR (DD2VR) mod.",
+      "gameIds": {
+        "Steam": [
+          "2054970"
+        ]
+      },
+      "hash": "0a872ae8cceffae2d4d933cd27e2ab445156f3c92edbb95057c362ff853a770b",
+      "id": "dragons-dogma-2-dd2vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Dragon's Dogma 2 VR (DD2VR)",
+      "website": "https://github.com/BerZerker96/Dragons-Dogma-2-VR"
+    },
+    {
+      "author": "Braxus",
+      "description": "Dragon's Dogma: Dark Arisen VR mod.",
+      "gameIds": {
+        "Steam": [
+          "367500"
+        ]
+      },
+      "hash": "be81640281d11e5d13a3f1bf89e9472477a746d981f1642e5998a54c1a8b6bdc",
+      "id": "dragons-dogma-dark-arisen-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Dragon's Dogma: Dark Arisen VR",
+      "website": "https://github.com/Braxusx/DDDAVR"
+    },
+    {
       "author": "xen-42",
       "description": "Dredge VR mod with full motion controls.",
       "gameIds": {
@@ -5532,6 +5644,22 @@
       "website": "https://discord.com/channels/1001138422972432597/1449484957671227555/1449484957671227555"
     },
     {
+      "author": "bymodify-ux",
+      "description": "Dying Light VR mod.",
+      "gameIds": {
+        "Steam": [
+          "239140"
+        ]
+      },
+      "hash": "6fc0edaec49d81e07c6c44506ccde92b01b80ff3699c1b47c5ebab8958521fc2",
+      "id": "dying-light-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Dying Light VR",
+      "website": "https://github.com/bymodify-ux/Dying-Light-VR"
+    },
+    {
       "author": "momotori01",
       "description": "EARTH DEFENSE FORCE 6 VR mod with full motion controls.",
       "gameIds": {
@@ -5562,6 +5690,22 @@
       ],
       "title": "Echo Generation 2 VR",
       "website": "https://discord.com/channels/1001138422972432597/1521547069804908565/1521547128973955296"
+    },
+    {
+      "author": "King-EJ",
+      "description": "Echo Generation VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1072300"
+        ]
+      },
+      "hash": "e9c3256b9779497c6b349bd9c7dbec114f366a584ba485110c466dfa749a5b81",
+      "id": "echo-generation-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Echo Generation VR",
+      "website": "https://github.com/King-EJ/Echo-Generation"
     },
     {
       "author": "Hotbite / Ilyamez",
@@ -6132,6 +6276,57 @@
       "website": "https://github.com/fholger/farcry_vrmod"
     },
     {
+      "author": "NeuroLoc",
+      "description": "F.E.A.R. Extraction Point VR mod.",
+      "gameIds": {
+        "Steam": [
+          "21110"
+        ]
+      },
+      "hash": "e37d833ae2ef332b4c67e75d16ecf32f7c73a70b387f952a002c71a8e81875cd",
+      "id": "fear-extraction-point-neuroloc-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "F.E.A.R. Extraction Point VR",
+      "website": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate"
+    },
+    {
+      "author": "NeuroLoc",
+      "description": "F.E.A.R. VR mod by NeuroLoc, based on TheFreeMike's work.",
+      "gameIds": {
+        "Gog": [
+          "1423058413"
+        ],
+        "Steam": [
+          "21090"
+        ]
+      },
+      "hash": "2a0855d135aea06a4a33887d06cd03fda0c35ec4b6cbbf49f5981405be7307c0",
+      "id": "fear-neuroloc-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "F.E.A.R. VR (NeuroLoc)",
+      "website": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate"
+    },
+    {
+      "author": "NeuroLoc",
+      "description": "F.E.A.R. Perseus Mandate VR mod.",
+      "gameIds": {
+        "Steam": [
+          "21120"
+        ]
+      },
+      "hash": "844abbc380a7706e0d68ffedf2d8cb5c00014e575a04512dde3791ef65fcb5b9",
+      "id": "fear-perseus-mandate-neuroloc-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "F.E.A.R. Perseus Mandate VR",
+      "website": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate"
+    },
+    {
       "author": "Luke Ross",
       "description": "FF VII Rebirth VR mod.",
       "gameIds": {
@@ -6203,6 +6398,25 @@
       ],
       "title": "Final Fantasy XIV VR",
       "website": "https://github.com/WesleyLuk90/ffxiv-vr"
+    },
+    {
+      "author": "Saikava",
+      "description": "FlatOut 2 VR mod.",
+      "gameIds": {
+        "Gog": [
+          "1207660523"
+        ],
+        "Steam": [
+          "2990"
+        ]
+      },
+      "hash": "2ff97b13c51f07a257a6f33f2f347a6f5e2e454873ef4f08d9c87e123ac6065a",
+      "id": "flatout-2-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "FlatOut 2 VR",
+      "website": "https://github.com/Saikava/flatout2-vr"
     },
     {
       "author": "jeffMeador",
@@ -6375,6 +6589,38 @@
       "website": "https://discord.com/channels/747967102895390741/1566108844201873458"
     },
     {
+      "author": "Talemann",
+      "description": "Gears of War: Reloaded VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2523720"
+        ]
+      },
+      "hash": "fa526e9b9cca3482ecd087a638ba5c45c0defe62d4a32b02746953cebcd8d430",
+      "id": "gears-of-war-reloaded-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Gears of War: Reloaded VR",
+      "website": "https://talemann-vr.com/GearsOfWar/index.html"
+    },
+    {
+      "author": "endynamoo",
+      "description": "Ghost of Tsushima DIRECTOR'S CUT VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2215430"
+        ]
+      },
+      "hash": "780b40b32d44216f8afa57508ecdb40b037e46e0a9a6d4b673de08cc10b213a6",
+      "id": "ghost-of-tsushima-tsushimavr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Ghost of Tsushima DIRECTOR'S CUT VR",
+      "website": "https://github.com/endynamoo/tsushimavr"
+    },
+    {
       "author": "Luke Ross",
       "description": "Ghost of Tsushima VR mod.",
       "gameIds": {
@@ -6405,6 +6651,22 @@
       ],
       "title": "Ghost Recon Wildlands VR",
       "website": "https://github.com/Firejumper93/GhostReconWildlandsVR"
+    },
+    {
+      "author": "ObjectivismV / Toxicly",
+      "description": "Ghostbusters: The Video Game Remastered VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1449280"
+        ]
+      },
+      "hash": "c41087fce79475357b2ab333c53e6be613b2f237741955f0185544137b649598",
+      "id": "ghostbusters-remastered-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Ghostbusters: The Video Game Remastered VR",
+      "website": "https://github.com/ObjectivismV/GBVR"
     },
     {
       "author": "praydog",
@@ -6605,6 +6867,22 @@
       ],
       "title": "Gothic II VR",
       "website": "https://discord.com/channels/747967102895390741/1549536264657576046"
+    },
+    {
+      "author": "mark-mon",
+      "description": "Granblue Fantasy: Relink VR mod.",
+      "gameIds": {
+        "Steam": [
+          "881020"
+        ]
+      },
+      "hash": "2145e232b7f1e664834446d9a8914cc0a71a892126b97cc63fe6d613badf6a13",
+      "id": "granblue-fantasy-relink-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Granblue Fantasy: Relink VR",
+      "website": "https://github.com/mark-mon/GranblueFantasyRelink-VR"
     },
     {
       "author": "DeployAbi / Luke Ross",
@@ -7403,6 +7681,22 @@
       "website": "https://github.com/Kvasir94/Killing-Floor-2-VR"
     },
     {
+      "author": "mikulasdump",
+      "description": "Kingdom Come: Deliverance II Motion VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1771300"
+        ]
+      },
+      "hash": "080759d1f5a671eb3e9be995d38a07353cc5403ba9743e5b89d2beb6cd12da31",
+      "id": "kingdom-come-deliverance-ii-kcd2vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Kingdom Come: Deliverance II Motion VR",
+      "website": "https://github.com/mikulasdump/KCD2VR"
+    },
+    {
       "author": "Luke Ross",
       "description": "Kingdom Come: Deliverance II VR mod.",
       "gameIds": {
@@ -7433,6 +7727,22 @@
       ],
       "title": "Kingdom Come: Deliverance VR",
       "website": "https://github.com/farmerarmor/KCD1VR"
+    },
+    {
+      "author": "mark-mon",
+      "description": "Kingdoms of Amalur: Re-Reckoning VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1041720"
+        ]
+      },
+      "hash": "bf38625c8eef364cfca878b611cbb2faf61eabf526b084f6baf78316b57ade12",
+      "id": "kingdoms-of-amalur-re-reckoning-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Kingdoms of Amalur: Re-Reckoning VR",
+      "website": "https://github.com/mark-mon/KoA-ReReckoning-VR"
     },
     {
       "author": "praydog",
@@ -7481,6 +7791,22 @@
       ],
       "title": "Lethal Company VR",
       "website": "https://thunderstore.io/c/lethal-company/p/DaXcess/LethalCompanyVR/"
+    },
+    {
+      "author": "kornacious / JadenKorn",
+      "description": "Liberty City VR mod.",
+      "gameIds": {
+        "Steam": [
+          "12100"
+        ]
+      },
+      "hash": "78d763478f081caba388914bae1a8114574aed6d9d60bd5ca281de387008b2ee",
+      "id": "liberty-city-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Liberty City VR",
+      "website": "https://github.com/kornacious/liberty-city-vr"
     },
     {
       "author": "TrevTV",
@@ -7711,6 +8037,22 @@
       "website": "https://www.patreon.com/dhalcyon/posts/mass-effect-vr-167394663"
     },
     {
+      "author": "evilSheep",
+      "description": "Max Payne 1 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "12140"
+        ]
+      },
+      "hash": "e9d988d31635654c9e3b206564bbe10178e43aa05e09cf68c6479d72e94709af",
+      "id": "max-payne-1-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Max Payne 1 VR",
+      "website": "https://github.com/evilSheep/max-payne-1-vr"
+    },
+    {
       "author": "evilSheep / betotron",
       "description": "Max Payne 2 VR mod with full motion controls.",
       "gameIds": {
@@ -7785,6 +8127,70 @@
       "website": "https://github.com/LivingFray/HellsingerVR"
     },
     {
+      "author": "RippeR37",
+      "description": "Metro Exodus VR mod.",
+      "gameIds": {
+        "Steam": [
+          "412020"
+        ]
+      },
+      "hash": "1aeee4c0361186f3338be498876c92a8faf491a9bcd8c64aefcc92d89eb224ed",
+      "id": "metro-exodus-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Metro Exodus VR",
+      "website": "https://github.com/RippeR37/MetroExodusVR"
+    },
+    {
+      "author": "Shiffo0",
+      "description": "Metal Gear Solid 2 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2131640"
+        ]
+      },
+      "hash": "ff60b74494c42f8232a2e4671e10c3de98ffe8133a6d2cbae4e630dcaa6aecbf",
+      "id": "mgs2-pcvr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Metal Gear Solid 2 VR",
+      "website": "https://github.com/Shiffo0/MGS2-PCVR"
+    },
+    {
+      "author": "Shiffo0",
+      "description": "Metal Gear Solid 4 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2492670"
+        ]
+      },
+      "hash": "43f8cac7ad1716f8fdc5dd7b21089085b8cc8125de9321ec6a66341b69db9f3b",
+      "id": "mgs4-pcvr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Metal Gear Solid 4 VR",
+      "website": "https://github.com/Shiffo0/MGS4-PCVR"
+    },
+    {
+      "author": "Palmmass",
+      "description": "MIMESIS VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2827200"
+        ]
+      },
+      "hash": "59bd3a3123a3c71de40658b13996ac1c51f3245c45151565cd562b8fab94ae3f",
+      "id": "mimesis-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "MIMESIS VR",
+      "website": "https://thunderstore.io/c/mimesis/p/Palmmass/MIMESIS_VR/"
+    },
+    {
       "author": "Astienth",
       "description": "Mirage Feathers VR mod.",
       "gameIds": {
@@ -7857,6 +8263,22 @@
       "website": "https://github.com/Glitchtest51/MiSide_VR"
     },
     {
+      "author": "lesan0622 / Sian",
+      "description": "Call of Duty: Modern Warfare Remastered VR mod.",
+      "gameIds": {
+        "Steam": [
+          "393080"
+        ]
+      },
+      "hash": "c287406b41d9a7e3a271d7d629f83879644c1c323ff5734d43e29df5cac9aceb",
+      "id": "modern-warfare-remastered-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Call of Duty: Modern Warfare Remastered VR",
+      "website": "https://github.com/lesan0622/MWR-VR"
+    },
+    {
       "author": "praydog",
       "description": "Monster Hunter Rise VR mod.",
       "gameIds": {
@@ -7903,6 +8325,22 @@
       ],
       "title": "Monster Hunter Wilds VR",
       "website": "https://github.com/praydog/REFramework"
+    },
+    {
+      "author": "VEEERRR77",
+      "description": "Moon Sweepers VR mod.",
+      "gameIds": {
+        "Steam": [
+          "5335510"
+        ]
+      },
+      "hash": "40c8cd1407132ec34dc95170fe2dca68b572c1c3d49cd04e7108d9ee00d70b52",
+      "id": "moon-sweepers-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Moon Sweepers VR",
+      "website": "https://github.com/VEEERRR77/Moon-Sweepers-VR"
     },
     {
       "author": "Astienth",
@@ -8044,6 +8482,38 @@
       ],
       "title": "New Star GP VR",
       "website": "https://discord.com/channels/1001138422972432597/1522836877101629490/1522836922676940812"
+    },
+    {
+      "author": "sqofer",
+      "description": "Need for Speed: Hot Pursuit Remastered VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1328660"
+        ]
+      },
+      "hash": "886f70f4913c16a1e3547fb7dbbe78942ded102fc18847f842484445f5f1605b",
+      "id": "nfs-hot-pursuit-remastered-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Need for Speed: Hot Pursuit Remastered VR",
+      "website": "https://github.com/sqofer/NFS-Hot-Pursuit-Remastered-VR"
+    },
+    {
+      "author": "sqofer",
+      "description": "Need for Speed: Most Wanted (2012) VR – sqofer VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1262560"
+        ]
+      },
+      "hash": "dc0189021ebd7695346eda9096d7b555c502eacf2e6d1442eead698916743ea5",
+      "id": "nfsmw-2012-sqofer-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Need for Speed: Most Wanted (2012) VR – sqofer",
+      "website": "https://github.com/sqofer/NFS-Most-Wanted-VR"
     },
     {
       "author": "InfernoSuperNova",
@@ -8275,6 +8745,22 @@
       ],
       "title": "Onimusha 2 VR",
       "website": "https://github.com/praydog/REFramework"
+    },
+    {
+      "author": "scubasteve2365",
+      "description": "Ori and the Blind Forest: Definitive Edition VR mod.",
+      "gameIds": {
+        "Steam": [
+          "387290"
+        ]
+      },
+      "hash": "02977900e7b5006904f9a77c26e9a64ef44c4a771d369878e2d6ce7a3a2599c1",
+      "id": "ori-blind-forest-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Ori and the Blind Forest: Definitive Edition VR",
+      "website": "https://github.com/scubasteve2365/OriVR"
     },
     {
       "author": "Destroyjevski",
@@ -8570,6 +9056,22 @@
       ],
       "title": "Penumbra: Requiem VR",
       "website": "https://github.com/rubocopter/penumbra_vr_framework"
+    },
+    {
+      "author": "Halcyon",
+      "description": "Persona 5 Royal VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1687950"
+        ]
+      },
+      "hash": "ec9c50477ec394fa029eea126b0203b851df3d0e2baf7b8cb968acdb44148d7f",
+      "id": "persona-5-royal-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Persona 5 Royal VR",
+      "website": "https://github.com/jrush64/Persona5Royal-VR"
     },
     {
       "author": "StrataSource",
@@ -9835,6 +10337,22 @@
       "website": "https://github.com/Okabintaro/SubmersedVR"
     },
     {
+      "author": "NathanKneT",
+      "description": "SULFUR: Sanctum VR mod.",
+      "gameIds": {
+        "Steam": [
+          "2124120"
+        ]
+      },
+      "hash": "0dfc3b97d165cf82c69015a7e562dddb5e1f557281f71e83a531db6eee6ce024",
+      "id": "sulfur-sanctum-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "SULFUR: Sanctum VR",
+      "website": "https://github.com/NathanKneT/SulfurSanctumVR"
+    },
+    {
       "author": "Astienth",
       "description": "Sunrise GP VR mod.",
       "gameIds": {
@@ -9883,6 +10401,22 @@
       "website": "https://github.com/Xenira/TechtonicaVR"
     },
     {
+      "author": "BamaSuperman / Hoshi82",
+      "description": "The Coin Game VR mod.",
+      "gameIds": {
+        "Steam": [
+          "598980"
+        ]
+      },
+      "hash": "6c40f4f39431d77dbcae462996c120de3234542d8a7ee8c5beb3bd6944e8b615",
+      "id": "the-coin-game-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "The Coin Game VR",
+      "website": "https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls"
+    },
+    {
       "author": "Trilex",
       "description": "The Darkness II VR mod with full motion controls.",
       "gameIds": {
@@ -9897,6 +10431,22 @@
       ],
       "title": "The Darkness II VR",
       "website": "https://github.com/trilex07/TrilexModInstaller"
+    },
+    {
+      "author": "Talemann",
+      "description": "The Evil Within 2 VR mod.",
+      "gameIds": {
+        "Steam": [
+          "601430"
+        ]
+      },
+      "hash": "fe10f016dfc5a8af417ab37b94f871c531cd026f22dc6166e973db8317a68d0d",
+      "id": "the-evil-within-2-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "The Evil Within 2 VR",
+      "website": "https://talemann-vr.com/TEW2/index.html"
     },
     {
       "author": "Flat2VR community",
@@ -9931,6 +10481,22 @@
       "website": "https://github.com/vaas993/theHunterCotW-VR"
     },
     {
+      "author": "Rubim",
+      "description": "Thief II: The Metal Age VR mod.",
+      "gameIds": {
+        "Steam": [
+          "211740"
+        ]
+      },
+      "hash": "894e135b23c0aa1e333a5697abd4af0e35dd89b765308c96e53c374b7b5661a3",
+      "id": "thief-2-darkproject-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Thief II: The Metal Age VR",
+      "website": "https://github.com/jrubimf/DarkProjectVR"
+    },
+    {
       "author": "farmerarmor",
       "description": "Thief (2014) VR mod.",
       "gameIds": {
@@ -9957,6 +10523,22 @@
       ],
       "title": "Thief (2014) VR",
       "website": "https://github.com/farmerarmor/ThiefVR"
+    },
+    {
+      "author": "Rubim",
+      "description": "Thief Gold VR mod.",
+      "gameIds": {
+        "Steam": [
+          "211600"
+        ]
+      },
+      "hash": "f495deac975c5af002091eaafa158b160bcd15fd77ca87fb44b194a40a328586",
+      "id": "thief-gold-darkproject-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Thief Gold VR",
+      "website": "https://github.com/jrubimf/DarkProjectVR"
     },
     {
       "author": "Trilex",
@@ -10135,6 +10717,22 @@
       "website": "https://github.com/jiink/TrackManiaForeverOpenXR#usage"
     },
     {
+      "author": "liper76",
+      "description": "Transformers: War for Cybertron VR mod.",
+      "gameIds": {
+        "Steam": [
+          "42650"
+        ]
+      },
+      "hash": "b93b1bab52a3a46c4a78f76ce4d1b1d9d9a1961603317e2a6d92f5933e4427cf",
+      "id": "transformers-war-for-cybertron-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Transformers: War for Cybertron VR",
+      "website": "https://github.com/liper76/TWFC-VR"
+    },
+    {
       "author": "VinceCrusty",
       "description": "Turok VR mod with full motion controls.",
       "gameIds": {
@@ -10149,6 +10747,22 @@
       ],
       "title": "Turok VR",
       "website": "https://discord.com/channels/747967102895390741/1103720023379410974/threads/1552423429104345108"
+    },
+    {
+      "author": "King-EJ",
+      "description": "Twisted Tower VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1575990"
+        ]
+      },
+      "hash": "ce2b073b018cf0e67f04053a35945a068529a7a16a0d95fca693bda25cff87c5",
+      "id": "twisted-tower-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Twisted Tower VR",
+      "website": "https://github.com/King-EJ/Twisted-Tower-VR-Mod"
     },
     {
       "architecture": "X64",
@@ -10732,9 +11346,9 @@
       "author": "NathanKneT",
       "description": "ULTRAKILL VR mod with full motion controls. Works on the current Steam version, no downgrade.",
       "download": {
-        "id": "v2.0.5",
-        "releaseDate": "2026-12-15T08:15:46Z",
-        "url": "https://github.com/NathanKneT/VRTRAKILL/releases/download/v2.0.5/VRTRAKILL-2.0.5-modonly.zip"
+        "id": "v2.0.6",
+        "releaseDate": "2026-12-23T02:14:36Z",
+        "url": "https://github.com/NathanKneT/VRTRAKILL/releases/download/v2.0.6/VRTRAKILL-2.0.6-modonly.zip"
       },
       "engine": "Unity",
       "gameIds": {
@@ -10747,7 +11361,7 @@
           "1230260"
         ]
       },
-      "hash": "00c0c4f8cf601bc683508926dca2b1a16440bb7df1a0ae399245f90c70c4bea3",
+      "hash": "57e2f67fe44c3d5a65ddc653f578aa45172b9b44f6c062d696e7ac67ce4412d5",
       "id": "ultrakill-vrtrakill",
       "install": {
         "extract": [
@@ -10835,6 +11449,22 @@
       "title": "VRTRAKILL",
       "unityBackend": "Mono",
       "website": "https://github.com/NathanKneT/VRTRAKILL"
+    },
+    {
+      "author": "CactusVRStudios",
+      "description": "Uncharted: Legacy of Thieves Motion VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1659420"
+        ]
+      },
+      "hash": "0c432f1cf7467a164a77fa5252ac6b16d53c18d3439662904c26c3feb82569b9",
+      "id": "uncharted-kharvox-thief-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Uncharted: Legacy of Thieves Motion VR",
+      "website": "https://github.com/CactusVRStudios/KHARVOX-THIEF"
     },
     {
       "author": "Luke Ross",
@@ -11317,6 +11947,22 @@
       "website": "https://github.com/kyanite-rock/White_Knuckle_VR"
     },
     {
+      "author": "BerZerker96",
+      "description": "The Witcher 2: Assassins of Kings VR mod.",
+      "gameIds": {
+        "Steam": [
+          "20920"
+        ]
+      },
+      "hash": "265ba489809b80ac9727ee07fff7816125c111ca78974656673f07bae8ea906c",
+      "id": "witcher-2-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "The Witcher 2: Assassins of Kings VR",
+      "website": "https://github.com/BerZerker96/Witcher2-VR"
+    },
+    {
       "author": "tig3rmast3r",
       "description": "Witcher 3 VR mod.",
       "gameIds": {
@@ -11333,6 +11979,22 @@
       "website": "https://github.com/tig3rmast3r/witcher3-vr"
     },
     {
+      "author": "King-EJ",
+      "description": "Wobbly Life VR mod.",
+      "gameIds": {
+        "Steam": [
+          "1211020"
+        ]
+      },
+      "hash": "e40ecfe27df5e8f1b17c438503979b1f3f32afb457a9a40f90f5b546c2079b5a",
+      "id": "wobbly-life-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Wobbly Life VR",
+      "website": "https://github.com/King-EJ/Wobbly-Life-VR"
+    },
+    {
       "author": "Ben McLean",
       "description": "Wolfenstein 3D VR mod with full motion controls.",
       "gameIds": {
@@ -11347,6 +12009,22 @@
       ],
       "title": "Wolfenstein 3D VR",
       "website": "https://benmclean.itch.io/wolfsharp"
+    },
+    {
+      "author": "jplakon",
+      "description": "Call of Duty: World at War VR (Portable) mod.",
+      "gameIds": {
+        "Steam": [
+          "10090"
+        ]
+      },
+      "hash": "d58440af9bf3e091f896325241405a2853a43604391a7a67ce2448f7fb9ea4e6",
+      "id": "world-at-war-worldwarvr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Call of Duty: World at War VR (Portable)",
+      "website": "https://github.com/jplakon/WorldWarVR"
     },
     {
       "author": "MatteKarla",
@@ -11395,6 +12073,22 @@
       ],
       "title": "World War II GI VR",
       "website": "https://github.com/GameOrDie007/RazeXR-PCVR"
+    },
+    {
+      "author": "Neitey",
+      "description": "Star Wars: X-Wing Alliance VR mod.",
+      "gameIds": {
+        "Steam": [
+          "361670"
+        ]
+      },
+      "hash": "a201ade15f7e636e054b5dce0a7a50b4d9b5601ddf285700d9ff528a79cdab5e",
+      "id": "x-wing-alliance-vr",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Star Wars: X-Wing Alliance VR",
+      "website": "https://github.com/neitey/OpenXWA-Quest"
     },
     {
       "author": "ToffelsKater",
