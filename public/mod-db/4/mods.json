@@ -1158,14 +1158,68 @@
     },
     {
       "author": "DrGonzaga",
-      "description": "Far Cry 3 Blood Dragon VR mod.",
+      "description": "Far Cry 3 Blood Dragon VR mod with stereo rendering and head tracking.",
+      "download": {
+        "id": "v0.75.1",
+        "releaseDate": "2026-12-14T22:30:03Z",
+        "url": "https://github.com/DrGonzaga/blood-dragon-vr/releases/download/v0.75.1/BloodDragonVR-v0.75.1-BETA.zip"
+      },
       "gameIds": {
         "Steam": [
           "233270"
         ]
       },
-      "hash": "78222ae198a6db4f6d369f46b1010ab7d687349660b987c61a2694c6054e22ca",
+      "hash": "035269ecad7a47bdfb4223469e3f8054e8ef11f2346fcb9b2a88b237ca160d4c",
       "id": "blood-dragon-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-pictures",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-pictures"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-French.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-French.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-German.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-German.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-Italian.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-Italian.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-Polish.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-Polish.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-Russian.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-Russian.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts-Spanish.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts-Spanish.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bdvr-prompts.txt",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/bdvr-prompts.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dinput8.dll",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/dinput8.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/fc3vr.ini",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/fc3vr.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "BloodDragonVR-v0.75.1-BETA/Manual install/bin/openxr_loader.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -1317,14 +1371,48 @@
     },
     {
       "author": "lambda-gab",
-      "description": "Call of Duty 2 VR mod.",
+      "description": "Call of Duty 2 VR mod with motion controls.",
+      "download": {
+        "id": "v1.0.6",
+        "releaseDate": "2026-11-06T10:13:26Z",
+        "url": "https://github.com/lambda-gab/cod2-vr/releases/download/v1.0.6/cod2-vr-manual-install.zip"
+      },
       "gameIds": {
         "Steam": [
           "2630"
         ]
       },
-      "hash": "b83d9d41e76aec2eea619bd388c4a15fb0124c53a9a9be5e6a5b5651f01c03c6",
+      "hash": "cbd947bbde6184310965e6a73c6ee440a12899e2a848581f74290279767a51fa",
       "id": "call-of-duty-2-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/Call of Duty 2 VR.exe",
+            "source": "Call of Duty 2 VR.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/cod2_vr.ini",
+            "source": "cod2_vr.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/d3d9.dll",
+            "source": "d3d9.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/supporters.ini",
+            "source": "supporters.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "runForGame": {
+        "os": "Windows",
+        "path": "{{GameExecutableFolderPath}}/Call of Duty 2 VR.exe"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -5506,15 +5594,37 @@
       "website": "https://github.com/praydog/REFramework"
     },
     {
-      "author": "BerZerker96 / praydog",
-      "description": "Dragon's Dogma 2 VR (DD2VR) mod.",
+      "author": "BerZerker96",
+      "description": "DD2VR motion controls mod for Dragon's Dogma 2 with first-person stereo and head aiming.",
+      "download": {
+        "id": "v1.2",
+        "releaseDate": "2026-12-02T18:20:05Z",
+        "url": "https://github.com/BerZerker96/Dragons-Dogma-2-VR/releases/download/v1.2/DD2VR-1.0.0-beta70-mod.zip"
+      },
       "gameIds": {
         "Steam": [
           "2054970"
         ]
       },
-      "hash": "0a872ae8cceffae2d4d933cd27e2ab445156f3c92edbb95057c362ff853a770b",
+      "hash": "f312df765b5ead7b597aa1d7e174afb7249eae75e22b87c6e4f3d23979ea6955",
       "id": "dragons-dogma-2-dd2vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/DD2VR",
+            "source": "mod/DD2VR"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dxgi.dll",
+            "source": "mod/dxgi.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/reframework",
+            "source": "mod/reframework"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -5523,14 +5633,44 @@
     },
     {
       "author": "Braxus",
-      "description": "Dragon's Dogma: Dark Arisen VR mod.",
+      "description": "Dragon's Dogma: Dark Arisen VR mod with stereo views and gamepad controls.",
+      "download": {
+        "id": "v0.8.6",
+        "releaseDate": "2026-12-01T21:47:36Z",
+        "url": "https://github.com/Braxusx/DDDAVR/releases/download/v0.8.6/DragonsDogmaVR-0.8.6.zip"
+      },
       "gameIds": {
         "Steam": [
           "367500"
         ]
       },
-      "hash": "be81640281d11e5d13a3f1bf89e9472477a746d981f1642e5998a54c1a8b6bdc",
+      "hash": "77b8ec461eb37a6042a41a18dc51d3905a75a051c67c29c787485c76ebf99db5",
       "id": "dragons-dogma-dark-arisen-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/d3d9.dll",
+            "source": "manual_install/d3d9.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/d3d9_dxvk.dll",
+            "source": "manual_install/d3d9_dxvk.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ddda_vr.ini",
+            "source": "manual_install/ddda_vr.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ddda_vr_dlss",
+            "source": "manual_install/ddda_vr_dlss"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "manual_install/openxr_loader.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -5692,19 +5832,55 @@
       "website": "https://discord.com/channels/1001138422972432597/1521547069804908565/1521547128973955296"
     },
     {
+      "architecture": "X64",
       "author": "King-EJ",
-      "description": "Echo Generation VR mod.",
+      "description": "Echo Generation VR mod with motion controls and first-person view.",
+      "download": {
+        "id": "EchoGenerationVR",
+        "releaseDate": "2026-11-21T00:46:00Z",
+        "url": "https://github.com/King-EJ/Echo-Generation/releases/download/EchoGenerationVR/EchoGenerationVR.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Steam": [
           "1072300"
         ]
       },
-      "hash": "e9c3256b9779497c6b349bd9c7dbec114f366a584ba485110c466dfa749a5b81",
+      "hash": "40474f7e826e2628d588c375962b43d8551bca61714db9d44867cee0396f6d73",
       "id": "echo-generation-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/echo-generation-vr",
+            "source": "BepInEx/plugins/EchoVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/echo-generation-vr",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/echogeneration.vr.cfg",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "Echo Generation VR",
+      "unityBackend": "Il2Cpp",
       "website": "https://github.com/King-EJ/Echo-Generation"
     },
     {
@@ -6401,7 +6577,12 @@
     },
     {
       "author": "Saikava",
-      "description": "FlatOut 2 VR mod.",
+      "description": "FlatOut 2 VR mod with head tracking and OpenXR support.",
+      "download": {
+        "id": "v1.6.14",
+        "releaseDate": "2026-11-12T22:06:10Z",
+        "url": "https://github.com/Saikava/flatout2-vr/releases/download/v1.6.14/FlatOut2-VR-1.6.14.zip"
+      },
       "gameIds": {
         "Gog": [
           "1207660523"
@@ -6410,8 +6591,37 @@
           "2990"
         ]
       },
-      "hash": "2ff97b13c51f07a257a6f33f2f347a6f5e2e454873ef4f08d9c87e123ac6065a",
+      "hash": "c20fbb9e94e7e11cad7772aa16de53a534556d762e19165de7a843f700a016b2",
       "id": "flatout-2-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/winmm.dll",
+            "source": "winmm.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/scripts/FO2VR.asi",
+            "source": "scripts/FO2VR.asi"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/scripts/FO2VR.ini",
+            "source": "scripts/FO2VR.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/scripts/dxvk_d3d9.dll",
+            "source": "scripts/dxvk_d3d9.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/scripts/openxr_loader.dll",
+            "source": "scripts/openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/scripts/wineopenxr.dll",
+            "source": "scripts/wineopenxr.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -6654,14 +6864,36 @@
     },
     {
       "author": "ObjectivismV / Toxicly",
-      "description": "Ghostbusters: The Video Game Remastered VR mod.",
+      "description": "Ghostbusters: The Video Game Remastered VR mod with first-person motion controls.",
+      "download": {
+        "id": "VRRR",
+        "releaseDate": "2026-11-06T19:59:13Z",
+        "url": "https://github.com/ObjectivismV/GBVR/releases/download/VRRR/Ghostbusters_VR_V1.3.zip"
+      },
       "gameIds": {
         "Steam": [
           "1449280"
         ]
       },
-      "hash": "c41087fce79475357b2ab333c53e6be613b2f237741955f0185544137b649598",
+      "hash": "44961202b9ce18f43a0e84d6e24c896c24ea4289ed6612649de434646541e32b",
       "id": "ghostbusters-remastered-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/bin/d3d11.dll",
+            "source": "bin/d3d11.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bin/gbvr_menu_music.mp3",
+            "source": "bin/gbvr_menu_music.mp3"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/bin/openvr_api.dll",
+            "source": "bin/openvr_api.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -6870,14 +7102,32 @@
     },
     {
       "author": "mark-mon",
-      "description": "Granblue Fantasy: Relink VR mod.",
+      "description": "Granblue Fantasy: Relink VR mod with head tracking and stereo rendering.",
+      "download": {
+        "id": "v1.0.2",
+        "releaseDate": "2026-10-24T11:47:38Z",
+        "url": "https://github.com/mark-mon/GranblueFantasyRelink-VR/releases/download/v1.0.2/GranblueVR-1.0.2.zip"
+      },
       "gameIds": {
         "Steam": [
           "881020"
         ]
       },
-      "hash": "2145e232b7f1e664834446d9a8914cc0a71a892126b97cc63fe6d613badf6a13",
+      "hash": "752ad384868546b69260122f65d9743e8b7aebfada9d3426ba680531a5fd05d9",
       "id": "granblue-fantasy-relink-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/config.txt",
+            "source": "config.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dinput8.dll",
+            "source": "dinput8.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -7682,14 +7932,36 @@
     },
     {
       "author": "mikulasdump",
-      "description": "Kingdom Come: Deliverance II Motion VR mod.",
+      "description": "KCD2VR mod for Kingdom Come: Deliverance II with tracked arms and physical combat.",
+      "download": {
+        "id": "nexusversion",
+        "releaseDate": "2026-11-23T14:46:56Z",
+        "url": "https://github.com/mikulasdump/KCD2VR/releases/download/nexusversion/Kcd2vr.Beta.Version.dll.and.ini.and.pak.3607.5.2026-11-10T18-45Z.uGzguTHdn.zip"
+      },
       "gameIds": {
         "Steam": [
           "1771300"
         ]
       },
-      "hash": "080759d1f5a671eb3e9be995d38a07353cc5403ba9743e5b89d2beb6cd12da31",
+      "hash": "dda4f5e73699946332be08974cefbda8ab89f8ca3eb39b740365f2241112a740",
       "id": "kingdom-come-deliverance-ii-kcd2vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/KCD2VR.ini",
+            "source": "Bin/Win64MasterMasterSteamPGO/KCD2VR.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dinput8.dll",
+            "source": "Bin/Win64MasterMasterSteamPGO/dinput8.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/../../Mods/KCD2VR",
+            "source": "Mods/KCD2VR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -7730,14 +8002,36 @@
     },
     {
       "author": "mark-mon",
-      "description": "Kingdoms of Amalur: Re-Reckoning VR mod.",
+      "description": "Kingdoms of Amalur: Re-Reckoning VR mod with native stereo rendering.",
+      "download": {
+        "id": "v0.2.1",
+        "releaseDate": "2026-11-23T13:32:39Z",
+        "url": "https://github.com/mark-mon/KoA-ReReckoning-VR/releases/download/v0.2.1/KoA-ReReckoning-VR-v0.2.1.zip"
+      },
       "gameIds": {
         "Steam": [
           "1041720"
         ]
       },
-      "hash": "bf38625c8eef364cfca878b611cbb2faf61eabf526b084f6baf78316b57ade12",
+      "hash": "69b7e23f1936bf5359ced8bc3308a2825040d01eb81cb356e96ff758e391da98",
       "id": "kingdoms-of-amalur-re-reckoning-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/AmalurVR_XrHost.exe",
+            "source": "AmalurVR_XrHost.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/config.txt",
+            "source": "config.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dinput8.dll",
+            "source": "dinput8.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -8128,14 +8422,32 @@
     },
     {
       "author": "RippeR37",
-      "description": "Metro Exodus VR mod.",
+      "description": "Metro Exodus VR mod with motion controls and physical interactions.",
+      "download": {
+        "id": "v0.9.5",
+        "releaseDate": "2026-12-23T12:47:49Z",
+        "url": "https://github.com/RippeR37/MetroExodusVR/releases/download/v0.9.5/MetroExodusVR-0.9.5.zip"
+      },
       "gameIds": {
         "Steam": [
           "412020"
         ]
       },
-      "hash": "1aeee4c0361186f3338be498876c92a8faf491a9bcd8c64aefcc92d89eb224ed",
+      "hash": "7b9246bf0f14dfb5791c0e41c9e12fe15ac0814c42538b026bcfa5e59340663b",
       "id": "metro-exodus-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/MetroExodusVR",
+            "source": "MetroExodusVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "runForGame": {
+        "os": "Windows",
+        "path": "{{GameExecutableFolderPath}}/MetroExodusVR/MetroExodusVR.exe"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -8144,14 +8456,52 @@
     },
     {
       "author": "Shiffo0",
-      "description": "Metal Gear Solid 2 VR mod.",
+      "description": "MGS2-PCVR mod for Metal Gear Solid 2: Sons of Liberty Master Collection.",
+      "download": {
+        "id": "v0.6.5",
+        "releaseDate": "2026-12-04T15:03:49Z",
+        "url": "https://github.com/Shiffo0/MGS2-PCVR/releases/download/v0.6.5/MGS2-PCVR-v0.6.5.zip"
+      },
       "gameIds": {
         "Steam": [
           "2131640"
         ]
       },
-      "hash": "ff60b74494c42f8232a2e4671e10c3de98ffe8133a6d2cbae4e630dcaa6aecbf",
+      "hash": "c6e0c590c6bb33251a665265cfb7f91243f0fa4657801555bc9ea1c1fb942843",
       "id": "mgs2-pcvr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/dg_hook.asi",
+            "source": "dg_hook.asi"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dg_hook.on",
+            "source": "dg_hook.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dg_present.on",
+            "source": "dg_present.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dg_xr.on",
+            "source": "dg_xr.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs2_optics.pose",
+            "source": "mgs2_optics.pose"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/winmm.dll",
+            "source": "winmm.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -8160,14 +8510,140 @@
     },
     {
       "author": "Shiffo0",
-      "description": "Metal Gear Solid 4 VR mod.",
+      "description": "MGS4-PCVR mod for Metal Gear Solid 4: Guns of the Patriots Master Collection.",
+      "download": {
+        "id": "v0.3.0",
+        "releaseDate": "2026-11-05T22:03:34Z",
+        "url": "https://github.com/Shiffo0/MGS4-PCVR/releases/download/v0.3.0/MGS4-PCVR-v0.3.0-win64.zip"
+      },
       "gameIds": {
         "Steam": [
           "2492670"
         ]
       },
-      "hash": "43f8cac7ad1716f8fdc5dd7b21089085b8cc8125de9321ec6a66341b69db9f3b",
+      "hash": "4946facf8be1f68fb40e8dc98931a862afe68ec07473e7784d5ba5807fcad452",
       "id": "mgs4-pcvr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/manifest.json",
+            "source": "manifest.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr.asi",
+            "source": "mgs4vr.asi"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr.ini",
+            "source": "mgs4vr.ini"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_armsrc.on",
+            "source": "mgs4vr_armsrc.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_camo.on",
+            "source": "mgs4vr_camo.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_cqc.on",
+            "source": "mgs4vr_cqc.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_cqcfp.on",
+            "source": "mgs4vr_cqcfp.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_grasp.txt",
+            "source": "mgs4vr_grasp.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_headbob.on",
+            "source": "mgs4vr_headbob.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_hudhide.on",
+            "source": "mgs4vr_hudhide.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_laser.on",
+            "source": "mgs4vr_laser.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_lens.on",
+            "source": "mgs4vr_lens.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_muzzle.on",
+            "source": "mgs4vr_muzzle.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_overlay.on",
+            "source": "mgs4vr_overlay.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_pad.on",
+            "source": "mgs4vr_pad.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_pistol.on",
+            "source": "mgs4vr_pistol.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_poses.txt",
+            "source": "mgs4vr_poses.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_punch.on",
+            "source": "mgs4vr_punch.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_rocket.on",
+            "source": "mgs4vr_rocket.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_rumble.on",
+            "source": "mgs4vr_rumble.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_scope.on",
+            "source": "mgs4vr_scope.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_selabel.on",
+            "source": "mgs4vr_selabel.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_slidetint.on",
+            "source": "mgs4vr_slidetint.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_twoeye.on",
+            "source": "mgs4vr_twoeye.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_vrmenu.on",
+            "source": "mgs4vr_vrmenu.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_weapons.txt",
+            "source": "mgs4vr_weapons.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/mgs4vr_wrist.on",
+            "source": "mgs4vr_wrist.on"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/winmm.dll",
+            "source": "winmm.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -8264,14 +8740,52 @@
     },
     {
       "author": "lesan0622 / Sian",
-      "description": "Call of Duty: Modern Warfare Remastered VR mod.",
+      "description": "Call of Duty: Modern Warfare Remastered VR mod with tracked hands and physical reloading.",
+      "download": {
+        "id": "v0.1-beta12-hotfix1",
+        "releaseDate": "2026-12-03T11:25:31Z",
+        "url": "https://github.com/lesan0622/MWR-VR/releases/download/v0.1-beta12-hotfix1/MWR-VR-Beta-12-Hotfix-1.zip"
+      },
       "gameIds": {
         "Steam": [
           "393080"
         ]
       },
-      "hash": "c287406b41d9a7e3a271d7d629f83879644c1c323ff5734d43e29df5cac9aceb",
+      "hash": "ccf896390872e1da63f73261640a97346a9f8bbb2207a072940987a4454fa305",
       "id": "modern-warfare-remastered-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/overlord-mwr",
+            "source": "overlord-mwr"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/overlord.exe",
+            "source": "overlord.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/overlord.vrmanifest",
+            "source": "overlord.vrmanifest"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/steamvr",
+            "source": "steamvr"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/vr_input",
+            "source": "vr_input"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "runForGame": {
+        "os": "Windows",
+        "path": "{{GameExecutableFolderPath}}/overlord.exe"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -8747,19 +9261,55 @@
       "website": "https://github.com/praydog/REFramework"
     },
     {
+      "architecture": "X86",
       "author": "scubasteve2365",
-      "description": "Ori and the Blind Forest: Definitive Edition VR mod.",
+      "description": "Ori and the Blind Forest: Definitive Edition VR mod with native stereo.",
+      "download": {
+        "id": "v1.4.1",
+        "releaseDate": "2026-12-22T11:47:44Z",
+        "url": "https://github.com/scubasteve2365/OriVR/releases/download/v1.4.1/OriVR-1.4.1.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Steam": [
           "387290"
         ]
       },
-      "hash": "02977900e7b5006904f9a77c26e9a64ef44c4a771d369878e2d6ce7a3a2599c1",
+      "hash": "131a7f39ba72e3d870389adb08865fb6000c157e6c846e6b7ad0abee5a79d62e",
       "id": "ori-blind-forest-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/ori-blind-forest-vr",
+            "source": "OriVR/files/BepInEx/plugins/OriVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/ori-blind-forest-vr",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/com.scubasteve2365.orivr.cfg",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "Ori and the Blind Forest: Definitive Edition VR",
+      "unityBackend": "Mono",
       "website": "https://github.com/scubasteve2365/OriVR"
     },
     {
@@ -9059,14 +9609,44 @@
     },
     {
       "author": "Halcyon",
-      "description": "Persona 5 Royal VR mod.",
+      "description": "Persona 5 Royal VR mod with stereo rendering and head tracking.",
+      "download": {
+        "id": "v0.1.0-wip",
+        "releaseDate": "2026-11-05T23:00:47Z",
+        "url": "https://github.com/jrush64/Persona5Royal-VR/releases/download/v0.1.0-wip/P5R-VR-WIP-20261105.zip"
+      },
       "gameIds": {
         "Steam": [
           "1687950"
         ]
       },
-      "hash": "ec9c50477ec394fa029eea126b0203b851df3d0e2baf7b8cb968acdb44148d7f",
+      "hash": "c7037b9b0ebfaefdf376b151b7d6ea4230effb87a16ef364a315501b6fae1580",
       "id": "persona-5-royal-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/MEVR_P5RProbe.asi",
+            "source": "MEVR_P5RProbe.asi"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/P5R-VR.bat",
+            "source": "P5R-VR.bat"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/dinput8.dll",
+            "source": "dinput8.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
+            "source": "openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/p5r_camera.ini",
+            "source": "p5r_camera.ini"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -10337,19 +10917,95 @@
       "website": "https://github.com/Okabintaro/SubmersedVR"
     },
     {
+      "architecture": "X64",
       "author": "NathanKneT",
-      "description": "SULFUR: Sanctum VR mod.",
+      "description": "SULFUR: Sanctum VR mod with tracked hands and motion controls.",
+      "download": {
+        "id": "v0.6.3",
+        "releaseDate": "2026-12-24T12:48:14Z",
+        "url": "https://github.com/NathanKneT/SulfurSanctumVR/releases/download/v0.6.3/SulfurVR-v0.6.3.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Steam": [
           "2124120"
         ]
       },
-      "hash": "0dfc3b97d165cf82c69015a7e562dddb5e1f557281f71e83a531db6eee6ce024",
+      "hash": "580d8065ba64dbdab09dcdf5695bffad42c4b498fb579d792ac15feefd9c1520",
       "id": "sulfur-sanctum-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/sulfur-sanctum-vr",
+            "source": "BepInEx/plugins/SulfurVR"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/Plugins/x86_64/XRSDKOpenVR.dll",
+            "source": "Sulfur_Data/Plugins/x86_64/XRSDKOpenVR.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/Plugins/x86_64/openvr_api.dll",
+            "source": "Sulfur_Data/Plugins/x86_64/openvr_api.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/OpenVRSettings.asset",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/OpenVRSettings.asset"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/actions.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/actions.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/bindings_frame_controller.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/bindings_frame_controller.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/bindings_knuckles.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/bindings_knuckles.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/bindings_oculus_touch.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/bindings_pico_controller.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/bindings_pico_controller.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/StreamingAssets/SteamVR/bindings_playstation_vr2_sense.json",
+            "source": "Sulfur_Data/StreamingAssets/SteamVR/bindings_playstation_vr2_sense.json"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/Sulfur_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json",
+            "source": "Sulfur_Data/UnitySubsystems/XRSDKOpenVR/UnitySubsystemsManifest.json"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/sulfur-sanctum-vr",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/NathanKneT.SulfurVR.cfg",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "SULFUR: Sanctum VR",
+      "unityBackend": "Mono",
       "website": "https://github.com/NathanKneT/SulfurSanctumVR"
     },
     {
@@ -10749,19 +11405,55 @@
       "website": "https://discord.com/channels/747967102895390741/1103720023379410974/threads/1552423429104345108"
     },
     {
+      "architecture": "X64",
       "author": "King-EJ",
-      "description": "Twisted Tower VR mod.",
+      "description": "Twisted Tower VR mod with motion controls and OpenXR support.",
+      "download": {
+        "id": "TwistedTowerVRModa_updated",
+        "releaseDate": "2026-10-07T20:49:57Z",
+        "url": "https://github.com/King-EJ/Twisted-Tower-VR-Mod/releases/download/TwistedTowerVRModa_updated/TwistedTowerVRMod-a.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Steam": [
           "1575990"
         ]
       },
-      "hash": "ce2b073b018cf0e67f04053a35945a068529a7a16a0d95fca693bda25cff87c5",
+      "hash": "6612e2d63d0629672a3bcd476897956fb44810eb1f3b7013b90798d20ee12c46",
       "id": "twisted-tower-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/twisted-tower-vr",
+            "source": "BepInEx/plugins/TTVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/twisted-tower-vr",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/twistedtower.vr.cfg",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "Twisted Tower VR",
+      "unityBackend": "Il2Cpp",
       "website": "https://github.com/King-EJ/Twisted-Tower-VR-Mod"
     },
     {
@@ -11452,14 +12144,32 @@
     },
     {
       "author": "CactusVRStudios",
-      "description": "Uncharted: Legacy of Thieves Motion VR mod.",
+      "description": "KHARVOX THIEF mod for Uncharted: Legacy of Thieves Collection with first-person motion controls.",
+      "download": {
+        "id": "v1.5",
+        "releaseDate": "2026-12-13T10:10:56Z",
+        "url": "https://github.com/CactusVRStudios/KHARVOX-THIEF/releases/download/v1.5/KHARVOX-THIEF-1.5.zip"
+      },
       "gameIds": {
         "Steam": [
           "1659420"
         ]
       },
-      "hash": "0c432f1cf7467a164a77fa5252ac6b16d53c18d3439662904c26c3feb82569b9",
+      "hash": "79a50529a8cadec94868b62b17b7eaabb4941910758d4137937a70428f7884b6",
       "id": "uncharted-kharvox-thief-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/KHARVOX-THIEF",
+            "source": "KHARVOX-THIEF"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "runForGame": {
+        "os": "Windows",
+        "path": "{{GameExecutableFolderPath}}/KHARVOX-THIEF/ThiefLauncher.exe"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -11948,14 +12658,56 @@
     },
     {
       "author": "BerZerker96",
-      "description": "The Witcher 2: Assassins of Kings VR mod.",
+      "description": "The Witcher 2 VR mod with stereo rendering, head tracking and first-person view.",
+      "download": {
+        "id": "v1.1.8",
+        "releaseDate": "2026-11-19T19:02:25Z",
+        "url": "https://github.com/BerZerker96/Witcher2-VR/releases/download/v1.1.8/W2VR_1.1.8.zip"
+      },
       "gameIds": {
         "Steam": [
           "20920"
         ]
       },
-      "hash": "265ba489809b80ac9727ee07fff7816125c111ca78974656673f07bae8ea906c",
+      "hash": "a89f6afc3af9a3986412b2c1049d845038dfcfd682a3999ab9370f9218a48a7e",
       "id": "witcher-2-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/W2VR_Launch.bat",
+            "source": "W2VR_1.1.8/mod/W2VR_Launch.bat"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/W2VR_SkipLauncher.exe",
+            "source": "W2VR_1.1.8/mod/W2VR_SkipLauncher.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/W2VR_SkipLauncher_Install.bat",
+            "source": "W2VR_1.1.8/mod/W2VR_SkipLauncher_Install.bat"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/W2VR_SkipLauncher_Uninstall.bat",
+            "source": "W2VR_1.1.8/mod/W2VR_SkipLauncher_Uninstall.bat"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/XrBridgeHost.exe",
+            "source": "W2VR_1.1.8/mod/XrBridgeHost.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/steam_appid.txt",
+            "source": "W2VR_1.1.8/mod/steam_appid.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/w2vr_config.txt",
+            "source": "W2VR_1.1.8/mod/w2vr_config.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/xinput1_3.dll",
+            "source": "W2VR_1.1.8/mod/xinput1_3.dll"
+          }
+        ],
+        "installKind": "PerGame"
+      },
       "tags": [
         "game-specific-vr"
       ],
@@ -11979,19 +12731,55 @@
       "website": "https://github.com/tig3rmast3r/witcher3-vr"
     },
     {
+      "architecture": "X64",
       "author": "King-EJ",
-      "description": "Wobbly Life VR mod.",
+      "description": "Wobbly Life VR mod with tracked hands and first-person view.",
+      "download": {
+        "id": "WobblyLifeVR",
+        "releaseDate": "2026-10-07T20:55:32Z",
+        "url": "https://github.com/King-EJ/Wobbly-Life-VR/releases/download/WobblyLifeVR/WobblyLifeVR.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Steam": [
           "1211020"
         ]
       },
-      "hash": "e40ecfe27df5e8f1b17c438503979b1f3f32afb457a9a40f90f5b546c2079b5a",
+      "hash": "f3092f22c22c5732d503bfa4c25bfb2ac19b285582f1c38bbb483ed3e372fa71",
       "id": "wobbly-life-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/wobbly-life-vr",
+            "source": "BepInEx/plugins/WobVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/wobbly-life-vr",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/config/wobblylife.vr.cfg",
+          "type": "File"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "Wobbly Life VR",
+      "unityBackend": "Mono",
       "website": "https://github.com/King-EJ/Wobbly-Life-VR"
     },
     {
@@ -12076,14 +12864,125 @@
     },
     {
       "author": "Neitey",
-      "description": "Star Wars: X-Wing Alliance VR mod.",
+      "description": "OpenXWA VR port for Star Wars: X-Wing Alliance using your own game data.",
+      "download": {
+        "id": "v1.1.2",
+        "releaseDate": "2026-11-02T13:59:28Z",
+        "url": "https://github.com/neitey/OpenXWA-Quest/releases/download/v1.1.2/OpenXWA-PCVR-1.1.2-win64.zip"
+      },
       "gameIds": {
         "Steam": [
           "361670"
         ]
       },
-      "hash": "a201ade15f7e636e054b5dce0a7a50b4d9b5601ddf285700d9ff528a79cdab5e",
+      "hash": "9c7bd8a154455fc7c4d1d6d918f4d8149bd31c58d06b656828c739c1880a3565",
       "id": "x-wing-alliance-vr",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/BUILD-INFO.txt",
+            "source": "OpenXWA-PCVR-1.1.2-win64/BUILD-INFO.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/LICENSE.txt",
+            "source": "OpenXWA-PCVR-1.1.2-win64/LICENSE.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/OpenXWA VR.bat",
+            "source": "OpenXWA-PCVR-1.1.2-win64/OpenXWA VR.bat"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/OpenXWA.exe",
+            "source": "OpenXWA-PCVR-1.1.2-win64/OpenXWA.exe"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/README-PCVR.txt",
+            "source": "OpenXWA-PCVR-1.1.2-win64/README-PCVR.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/SDL3.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/SDL3.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/THIRD-PARTY-NOTICES.txt",
+            "source": "OpenXWA-PCVR-1.1.2-win64/THIRD-PARTY-NOTICES.txt"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/avcodec-62.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/avcodec-62.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/avformat-62.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/avformat-62.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/avutil-60.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/avutil-60.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/libc++.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/libc++.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/libunwind.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/libunwind.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/libzstd.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/libzstd.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/licenses",
+            "source": "OpenXWA-PCVR-1.1.2-win64/licenses"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/onnxruntime.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/onnxruntime.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/openxr_loader.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/openxr_loader.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/resources",
+            "source": "OpenXWA-PCVR-1.1.2-win64/resources"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/shaders",
+            "source": "OpenXWA-PCVR-1.1.2-win64/shaders"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/sherpa-onnx-c-api.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/sherpa-onnx-c-api.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/swresample-6.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/swresample-6.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/swscale-9.dll",
+            "source": "OpenXWA-PCVR-1.1.2-win64/swscale-9.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/voice",
+            "source": "OpenXWA-PCVR-1.1.2-win64/voice"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/vr",
+            "source": "OpenXWA-PCVR-1.1.2-win64/vr"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "runForGame": {
+        "args": [
+          "--xr",
+          "--game-data",
+          ".."
+        ],
+        "os": "Windows",
+        "path": "{{GameExecutableFolderPath}}/OpenXWA-PCVR/OpenXWA.exe"
+      },
       "tags": [
         "game-specific-vr"
       ],
