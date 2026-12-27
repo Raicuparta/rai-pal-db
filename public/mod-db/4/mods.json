@@ -9269,9 +9269,9 @@
       "author": "scubasteve2365",
       "description": "Ori and the Blind Forest: Definitive Edition VR mod with native stereo.",
       "download": {
-        "id": "v1.4.1",
-        "releaseDate": "2026-12-22T11:47:44Z",
-        "url": "https://github.com/scubasteve2365/OriVR/releases/download/v1.4.1/OriVR-1.4.1.zip"
+        "id": "v1.5",
+        "releaseDate": "2026-12-27T16:13:16Z",
+        "url": "https://github.com/scubasteve2365/OriVR/releases/download/v1.5/OriVR-1.5.zip"
       },
       "engine": "Unity",
       "gameIds": {
@@ -9279,7 +9279,7 @@
           "387290"
         ]
       },
-      "hash": "131a7f39ba72e3d870389adb08865fb6000c157e6c846e6b7ad0abee5a79d62e",
+      "hash": "791ab4e43f8145fbc543af5ba8a39b1ee60ef6af9a7633b65e63b835c28b2d21",
       "id": "ori-blind-forest-vr",
       "install": {
         "extract": [
