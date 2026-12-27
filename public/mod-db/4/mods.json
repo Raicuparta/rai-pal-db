@@ -8742,19 +8742,23 @@
       "author": "lesan0622 / Sian",
       "description": "Call of Duty: Modern Warfare Remastered VR mod with tracked hands and physical reloading.",
       "download": {
-        "id": "v0.1-beta12-hotfix1",
-        "releaseDate": "2026-12-03T11:25:31Z",
-        "url": "https://github.com/lesan0622/MWR-VR/releases/download/v0.1-beta12-hotfix1/MWR-VR-Beta-12-Hotfix-1.zip"
+        "id": "v0.1-beta13",
+        "releaseDate": "2026-12-27T10:26:14Z",
+        "url": "https://github.com/lesan0622/MWR-VR/releases/download/v0.1-beta13/MWR-VR-Beta-13.zip"
       },
       "gameIds": {
         "Steam": [
           "393080"
         ]
       },
-      "hash": "ccf896390872e1da63f73261640a97346a9f8bbb2207a072940987a4454fa305",
+      "hash": "3318b8974a56d1723afa66ef582f6f67b900a8e2797e75bf18a89736a7a3c378",
       "id": "modern-warfare-remastered-vr",
       "install": {
         "extract": [
+          {
+            "destination": "{{GameExecutableFolderPath}}/nvngx_dlss.dll",
+            "source": "nvngx_dlss.dll"
+          },
           {
             "destination": "{{GameExecutableFolderPath}}/openxr_loader.dll",
             "source": "openxr_loader.dll"
