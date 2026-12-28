@@ -5635,16 +5635,16 @@
       "author": "Braxus",
       "description": "Dragon's Dogma: Dark Arisen VR mod with stereo views and gamepad controls.",
       "download": {
-        "id": "v0.8.6",
-        "releaseDate": "2026-12-01T21:47:36Z",
-        "url": "https://github.com/Braxusx/DDDAVR/releases/download/v0.8.6/DragonsDogmaVR-0.8.6.zip"
+        "id": "v0.8.7",
+        "releaseDate": "2026-12-28T17:39:48Z",
+        "url": "https://github.com/Braxusx/DDDAVR/releases/download/v0.8.7/DragonsDogmaVR-0.8.7.zip"
       },
       "gameIds": {
         "Steam": [
           "367500"
         ]
       },
-      "hash": "77b8ec461eb37a6042a41a18dc51d3905a75a051c67c29c787485c76ebf99db5",
+      "hash": "6d01d201345d401e5850578c0e77a6b734ba6665a050c578fed57706d7670a08",
       "id": "dragons-dogma-dark-arisen-vr",
       "install": {
         "extract": [
