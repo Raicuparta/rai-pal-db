@@ -11710,13 +11710,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "123026VulkanVi",
-        "releaseDate": "2026-12-29T19:25:56Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/123026VulkanVi/MONODIBRuevr.zip"
+        "id": "123126ue6andbeyond",
+        "releaseDate": "2026-12-31T17:22:54Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/123126ue6andbeyond/MONODIBRuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "a5e33bebb1c0921a53ebab4a6b458f19a243acd5d37aac78d8e4e09e74aaf731",
+      "hash": "69462a311d6f194bd55abf507b16b50a2ee71fd58c3dadf6caa489bad329a196",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -11772,13 +11772,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "123026VulkanVi",
-        "releaseDate": "2026-12-29T19:23:05Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/123026VulkanVi/uevr.zip"
+        "id": "123126ue6andbeyond",
+        "releaseDate": "2026-12-31T17:20:55Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/123126ue6andbeyond/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "071039cddd13e692d997211a35b6f72bebaa746561f3656a1697f41a979b5808",
+      "hash": "d254604e1dff7d53e641ca6960f6e3cba85d8bb4a9353191687d329f9ce54b6d",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
